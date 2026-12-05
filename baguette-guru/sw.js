@@ -1,16 +1,16 @@
-// Baguette Guru Industrial Service Worker v12.0
-const CACHE_NAME = 'baguette-guru-v12.0';
+// Baguette Guru Industrial Service Worker v12.1
+const CACHE_NAME = 'baguette-guru-v12.1';
 const ASSETS = [
   './',
   './index.html',
-  './manifest.json?v=12.0',
-  './favicon.svg?v=12.0',
-  './icon-192.png?v=12.0',
-  './icon-512.png?v=12.0',
-  './apple-touch-icon.png?v=12.0',
-  './style.css?v=12.0',
-  './app.js?v=12.0',
-  './knowledge_data.js?v=12.0'
+  './manifest.json?v=12.1',
+  './favicon.svg?v=12.1',
+  './icon-192.png?v=12.1',
+  './icon-512.png?v=12.1',
+  './apple-touch-icon.png?v=12.1',
+  './style.css?v=12.1',
+  './app.js?v=12.1',
+  './knowledge_data.js?v=12.1'
 ];
 
 self.addEventListener('install', (event) => {
