@@ -1,19 +1,17 @@
-// Baguette Guru LCARS Service Worker
-const CACHE_NAME = 'baguette-guru-v9.4';
+// Baguette Guru LCARS Service Worker v10.0
+const CACHE_NAME = 'baguette-guru-v10.0';
 const ASSETS = [
   './',
   './index.html',
-  './style.css?v=1.0',
-  './app.js',
-  './knowledge_data.js',
-  './manifest.json'
+  './manifest.json',
+  './style.css?v=10.0',
+  './app.js?v=10.0',
+  './knowledge_data.js?v=10.0'
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(ASSETS);
-    })
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
   );
   self.skipWaiting();
 });
@@ -30,26 +28,45 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  // Pass Gemini API calls directly to network
-  if (event.request.url.includes('generativelanguage.googleapis.com')) {
+  const url = event.request.url;
+
+  // Pass Gemini API calls and non-GET requests directly to network
+  if (event.request.method !== 'GET' || url.includes('generativelanguage.googleapis.com')) {
+    return;
+  }
+
+  // Only handle same-origin requests with Network-First + Cache Fallback
+  if (!url.startsWith(self.location.origin)) {
     return;
   }
 
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        return cachedResponse;
-      }
-      return fetch(event.request).then((response) => {
-        if (!response || response.status !== 200 || response.type !== 'basic') {
-          return response;
+    fetch(event.request)
+      .then((response) => {
+        if (response && response.status === 200 && response.type === 'basic') {
+          const responseToCache = response.clone();
+          caches.open(CACHE_NAME).then((cache) => {
+            cache.put(event.request, responseToCache).catch(() => {});
+          });
         }
-        const responseToCache = response.clone();
-        caches.open(CACHE_NAME).then((cache) => {
-          cache.put(event.request, responseToCache);
-        });
         return response;
-      });
+      })
+      .catch(() => caches.match(event.request).then((cached) => cached || caches.match('./index.html')))
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clientList) => {
+      for (const client of clientList) {
+        if ('focus' in client) {
+          return client.focus();
+        }
+      }
+      if (self.clients.openWindow) {
+        return self.clients.openWindow('./');
+      }
     })
   );
 });

@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="manifest" href="manifest.json">
-    <link rel="stylesheet" href="style.css?v=9.4">
+    <link rel="stylesheet" href="style.css?v=10.0">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥖</text></svg>">
 </head>
 <body>
@@ -88,6 +88,22 @@
             </div>
             <div class="telemetry-pill model-badge">
                 <span id="active-model-display" class="val">GEMINI FLASH</span>
+            </div>
+        </div>
+
+        <!-- PERSISTENT ACTIVE BAKE BANNER -->
+        <div id="active-bake-banner" class="active-bake-banner hidden">
+            <div class="ab-info">
+                <span class="bm-live-indicator"></span>
+                <div class="ab-text">
+                    <div id="ab-recipe-title" class="ab-recipe-title">Active Bake</div>
+                    <div id="ab-step-label" class="ab-step-label">Step 1 of 10 • Autolyse</div>
+                </div>
+            </div>
+            <div class="ab-actions">
+                <span id="ab-timer-readout" class="ab-timer-readout">30:00</span>
+                <button id="btn-resume-bake" class="ab-btn-resume">Resume Bake</button>
+                <button id="btn-end-bake-banner" class="ab-btn-end" title="End Active Bake">End</button>
             </div>
         </div>
 
@@ -355,8 +371,11 @@
                     </div>
                 </div>
                 <div class="bm-header-right">
-                    <button id="bm-sound-toggle" class="icon-btn" title="Toggle Alarm Chime" aria-label="Toggle Sound">🔔</button>
-                    <button id="bm-close-btn" class="icon-btn bm-close" title="Exit Baking Mode" aria-label="Exit Baking Mode">&times;</button>
+                    <button id="bm-wakelock-toggle" class="bm-utility-pill" title="Keep Screen Awake" aria-label="Keep Screen Awake">☀️ Awake</button>
+                    <button id="bm-notify-toggle" class="bm-utility-pill" title="Enable System Alerts" aria-label="Enable System Alerts">🔔 Alerts</button>
+                    <button id="bm-sound-toggle" class="icon-btn" title="Toggle Alarm Chime" aria-label="Toggle Sound">🔊</button>
+                    <button id="bm-minimize-btn" class="bm-utility-pill" title="Minimize (Keep Timer Running)" aria-label="Minimize Baking Mode">— Minimize</button>
+                    <button id="bm-close-btn" class="bm-utility-pill bm-end-btn" title="End Bake Session" aria-label="End Bake Session">End</button>
                 </div>
             </header>
 
@@ -394,6 +413,7 @@
                 <div class="bm-timer-card">
                     <div class="bm-timer-label">STEP TIMER & ALARM</div>
                     <div id="bm-timer-display" class="bm-timer-display">20:00</div>
+                    <div id="bm-timer-eta" class="bm-timer-eta">Ready</div>
                     <div id="bm-timer-status" class="bm-timer-status">Timer Ready • Alarm Enabled</div>
 
                     <!-- TIMER CONTROLS -->
@@ -402,6 +422,10 @@
                         <button id="bm-btn-toggle-timer" class="bm-btn-primary">START TIMER</button>
                         <button id="bm-btn-add5" class="bm-btn-secondary">+5 Min</button>
                         <button id="bm-btn-reset-timer" class="bm-btn-secondary">Reset</button>
+                    </div>
+
+                    <div class="bm-timer-utility-row">
+                        <button id="bm-btn-calendar-alarm" class="bm-btn-calendar">📅 Add Phone Alarm / Calendar Reminder (.ics)</button>
                     </div>
                 </div>
             </div>
@@ -419,7 +443,10 @@
                 <div class="bm-alarm-bell">🔔</div>
                 <h2 id="bm-alarm-title">Step Complete!</h2>
                 <p id="bm-alarm-desc">Check on your dough and proceed to the next step.</p>
-                <button id="bm-btn-dismiss-alarm" class="action-btn primary-action">Acknowledge Alarm & Next Step ▶</button>
+                <div class="bm-alarm-actions">
+                    <button id="bm-btn-alarm-next" class="action-btn primary-action">Complete & Next Step ▶</button>
+                    <button id="bm-btn-dismiss-alarm" class="action-btn secondary-action">Stay on This Step</button>
+                </div>
             </div>
         </div>
     </div>
@@ -465,7 +492,7 @@
         </div>
     </div>
 
-    <script src="knowledge_data.js?v=9.4"></script>
-    <script src="app.js?v=9.4"></script>
+    <script src="knowledge_data.js?v=10.0"></script>
+    <script src="app.js?v=10.0"></script>
 </body>
 </html>

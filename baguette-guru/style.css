@@ -1527,7 +1527,49 @@ html, body {
 .bm-header-right {
     display: flex;
     align-items: center;
-    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+.bm-utility-pill {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    padding: 6px 10px;
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    font-weight: 600;
+    font-family: var(--font-sans);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+}
+
+.bm-utility-pill:hover {
+    border-color: var(--border-amber);
+    color: var(--text-primary);
+}
+
+.bm-utility-pill.active {
+    background-color: rgba(16, 185, 129, 0.14);
+    border-color: rgba(16, 185, 129, 0.45);
+    color: #34d399;
+}
+
+.bm-utility-pill.inactive {
+    opacity: 0.75;
+}
+
+.bm-utility-pill.bm-end-btn {
+    border-color: rgba(239, 68, 68, 0.35);
+    color: #fca5a5;
+}
+
+.bm-utility-pill.bm-end-btn:hover {
+    background-color: rgba(239, 68, 68, 0.15);
+    border-color: rgba(239, 68, 68, 0.65);
+    color: #fecaca;
 }
 
 .bm-close {
@@ -1553,19 +1595,13 @@ html, body {
 
 /* Step Nav Strip */
 .bm-step-nav-strip {
-    overflow-x: auto;
-    scrollbar-width: none;
     padding-bottom: 4px;
-}
-
-.bm-step-nav-strip::-webkit-scrollbar {
-    display: none;
 }
 
 .bm-step-pills {
     display: flex;
-    gap: 8px;
-    white-space: nowrap;
+    flex-wrap: wrap;
+    gap: 6px;
 }
 
 .bm-step-pill-btn {
@@ -1713,6 +1749,23 @@ html, body {
     margin: 8px 0;
 }
 
+.bm-timer-eta {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--amber-300, #fcd34d);
+    background-color: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+}
+
+.bm-timer-eta.is-overdue {
+    color: #fecaca;
+    background-color: rgba(239, 68, 68, 0.18);
+    border-color: rgba(239, 68, 68, 0.5);
+}
+
 .bm-timer-status {
     font-size: 12px;
     color: var(--text-secondary);
@@ -1724,6 +1777,31 @@ html, body {
     gap: 8px;
     width: 100%;
     margin-top: 10px;
+}
+
+.bm-timer-utility-row {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.bm-btn-calendar {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px dashed var(--border-strong);
+    color: var(--text-secondary);
+    padding: 9px 12px;
+    border-radius: var(--radius-md);
+    font-size: 12px;
+    font-weight: 600;
+    font-family: var(--font-sans);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.bm-btn-calendar:hover {
+    background-color: rgba(245, 158, 11, 0.1);
+    border-color: var(--border-amber);
+    color: var(--amber-400);
 }
 
 .bm-btn-secondary {
@@ -1837,11 +1915,122 @@ html, body {
     color: var(--text-primary);
 }
 
-.bm-alarm-card button {
+.bm-alarm-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
     width: 100%;
-    margin-top: 8px;
-    padding: 14px 20px;
-    font-size: 15px;
+    margin-top: 6px;
+}
+
+.bm-alarm-actions button {
+    width: 100%;
+    margin-top: 0;
+    padding: 13px 18px;
+    font-size: 14px;
+    justify-content: center;
+}
+
+/* ==========================================================================
+   PERSISTENT ACTIVE BAKE BANNER
+   ========================================================================== */
+.active-bake-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 18px;
+    background: linear-gradient(90deg, rgba(245, 158, 11, 0.16), rgba(245, 158, 11, 0.06));
+    border-bottom: 1px solid var(--border-amber);
+    flex-wrap: wrap;
+}
+
+.active-bake-banner.is-overdue {
+    background: linear-gradient(90deg, rgba(239, 68, 68, 0.24), rgba(239, 68, 68, 0.08));
+    border-bottom-color: rgba(239, 68, 68, 0.65);
+}
+
+.ab-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1 1 220px;
+}
+
+.ab-text {
+    min-width: 0;
+}
+
+.ab-recipe-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ab-step-label {
+    font-size: 11px;
+    color: var(--amber-400);
+    font-weight: 600;
+}
+
+.active-bake-banner.is-overdue .ab-step-label {
+    color: #fca5a5;
+}
+
+.ab-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.ab-timer-readout {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--amber-400);
+    background-color: rgba(0, 0, 0, 0.35);
+    border: 1px solid var(--border-amber);
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+}
+
+.active-bake-banner.is-overdue .ab-timer-readout {
+    color: #fecaca;
+    border-color: rgba(239, 68, 68, 0.7);
+}
+
+.ab-btn-resume {
+    background: linear-gradient(135deg, var(--amber-500), var(--amber-600));
+    color: #ffffff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: var(--radius-md);
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--font-sans);
+    cursor: pointer;
+}
+
+.ab-btn-end {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-subtle);
+    padding: 6px 10px;
+    border-radius: var(--radius-md);
+    font-size: 12px;
+    font-weight: 600;
+    font-family: var(--font-sans);
+    cursor: pointer;
+}
+
+.ab-btn-end:hover {
+    border-color: rgba(239, 68, 68, 0.6);
+    color: #fca5a5;
 }
 
 /* ==========================================================================

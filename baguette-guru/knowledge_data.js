@@ -1,5 +1,5 @@
-// LCARS Bread Formulation & Modernist Knowledge Database (Unified v9.4)
-// Auto-generated & calibrated with dynamic ingredient gram scaling
+// LCARS Bread Formulation & Modernist Knowledge Database (Unified v10.0)
+// Audited & calibrated with complete prep, preheat, per-fold & two-stage bake timers
 
 const BAGUETTE_KB = {
   "00_MASTER_RECIPES_BIO_WHITE_FLOUR.md": "# MASTER BAGUETTES FOR BIO WHITE FLOUR: THE THREE PARADIGMS\n### Calibrated specifically for Organic / Bio White Wheat Flour (T65 / Artisan Unbleached ~11.0–11.8% Protein)\n\n---\n\n## Technical Calibration for Bio (Organic) White Flour\n\nWhen baking baguettes with **bio white flour** (organic French T65 or organic unbleached all-purpose/bread flour blend), three scientific realities must be addressed:\n\n1. **No Chemical Oxidizers or Conditioners:** Conventional commercial flours often contain ascorbic acid, potassium bromate, or bleaching agents that artificially cross-link gluten. Bio flour relies entirely on mechanical alignment, thermal regulation, and natural atmospheric oxidation during fermentation. Over-mixing will shear the gluten bonds; gentle folding (*pétrissage lent*) and time build superior tensile strength.\n2. **Native Enzymatic Dynamics:** Organic grain retains natural amylases and proteases without fungal spike additives. Autolyse is highly effective, but prolonged warm autolyses (>75 min) can degrade gluten elasticity. We calibrate autolyse to **45–60 minutes** at controlled temperatures.\n3. **Hydration Sweet Spot (68%–72%):** Bio white flour reaches optimal extensibility and structure without slumping at **69%–71% total hydration**. Adding water via **bassinage** (retaining 4–5% water until late in mixing) guarantees complete gluten sheath formation before the dough is relaxed by free water.\n\n---\n\n# PARADIGM 1: 100% PURE SOURDOUGH BAGUETTE (LEVAIN LIQUIDE)\n*Synthesis of Maurizio Leo (The Perfect Loaf), Jean-Marie Lanio (All About Baguette), and Addie Roberts (Secrets of Open Crumb)*\n\nThis version yields an open, gelatinized custard-like crumb with irregular alveoli, a blistered mahogany crust, and a sweet-whey, mild yogurt lactic aroma (preventing sharp acetic punch).\n\n### Batch Yield: 3 Baguettes (~310g raw dough each)\n\n### 1. Baker’s Percentages & Formula\n| Ingredient | Baker's % | Weight (g) | Notes |\n| :--- | :--- | :--- | :--- |\n| **Bio White Flour** | 100.0% | 500g | Total flour (460g in main dough + 40g in levain) |\n| **Water** | 70.0% | 350g | Total water (310g main + 40g in levain) |\n| *Water 1 (Autolyse)* | 56.0% | 280g | Filtered, temp-adjusted |\n| *Water 2 (Bassinage)* | 6.0% | 30g | Added with salt |\n| **Fine Sea Salt** | 2.0% | 10g | Non-iodized |\n| **Liquid Levain (100% Hydr.)** | 16.0% | 80g | Built young (4–5 hours from feeding) |\n\n### 2. Leavening Architecture (Young Liquid Levain)\n* Build 5–6 hours before mixing:\n  * 16g active sourdough starter (100% hydration)\n  * 40g bio white flour\n  * 40g tepid water (26°C / 79°F)\n* Ferment at 24°–26°C (75°–79°F) until aerated, domed, and sweet-fruity (pH ~4.0–4.2, NOT exhausted/acidic).\n\n### 3. Step-by-Step Workflow & Timetable\n1. **Autolyse (60 min):**\n   * Mix 460g bio white flour with 280g Water 1 until no dry flour remains.\n   * Target dough temp after autolyse: 23°–24°C (73°–75°F). Rest covered for 60 min.\n2. **Incorporate Levain (5 min):**\n   * Spread 80g young liquid levain over the autolysed dough. Knead gently using the Rubaud method or gentle bowl folds for 3 minutes until smooth and integrated. Rest 20 min.\n3. **Bassinage & Salt Addition (5 min):**\n   * Sprinkle 10g fine salt and pour remaining 30g Water 2 over dough. Squeeze and fold until water and salt are fully absorbed and dough regains tension.\n4. **Bulk Fermentation & Strengthening (3.5 – 4.5 hours @ 24°C / 75°F):**\n   * Perform **3 sets of Coil Folds** (or gentle stretch-and-folds) spaced 30 minutes apart during the first 1.5 hours.\n   * Let rest undisturbed for the remainder of bulk until volume increases by **35%–45%**, edges dome, and underside reveals trapped gas bubbles. *Do not let it double*, as high acidity will dissolve gluten during cold shaping.\n5. **Cold Retardation (Pointage au Bac - 12 to 16 hours @ 4°–5°C):**\n   * Transfer dough container into refrigerator (4°C / 39°F) overnight. This solidifies the dough lipids, retards yeast, develops maltose, and makes shaping cold, extensible dough effortless.\n6. **Dividing & Preshaping (Day 2):**\n   * Tip cold dough onto lightly floured surface. Divide into 3 equal pieces (~310g each).\n   * Gently pat into rectangles without crushing gas. Fold top third down and bottom third up (letter fold) to create a relaxed cylinder.\n   * Rest uncovered for 20–25 minutes (*Détente* / Bench rest).\n7. **Final Shaping (Classical French Elongation):**\n   * Flatten cylinder lightly with fingers into a 12x18cm rectangle.\n   * Fold top edge down 1/3 and seal with thumb heel. Fold bottom edge up 1/3 and seal.\n   * Fold top completely over to meet bottom edge, using fingertips and thumb to trap an internal longitudinal air pocket and seal the bottom seam (*la soudure*).\n   * Roll outward with even pressure from center to ends, keeping hands angled to taper the tips (*bouts effilés*). Target length: 35–38cm (to fit home baking stones).\n8. **Proofing on Couche (60–90 min @ 22°–24°C):**\n   * Place baguettes seam-side UP in floured linen couche pleats. Cover with damp cloth or plastic.\n   * Proof until puffy and resilient (finger poke leaves slow rebound).\n9. **Scoring & Baking:**\n   * Transfer to peel seam-side DOWN.\n   * Score 5 slashes along the central longitudinal axis at a **20°–30° blade angle**, overlapping each cut by 1/3.\n   * Bake @ 245°C (475°F) with intense steam for 10 minutes. Remove steam source, vent oven, lower to 230°C (445°F), and bake 12–15 min until deep golden amber.\n\n---\n\n# PARADIGM 2: THE HYBRID BAGUETTE (LEVAIN + COMMERCIAL PINCH / TARTINE STYLE)\n*Synthesis of Chad Robertson (Tartine Bread) and Jean-Marie Lanio (French Tradition Hybrid)*\n\nThis method represents the apex of modern Parisian boulangerie baking: the complex aroma and longevity of sourdough combined with the explosive oven spring, distinct ears (*grignes*), and open, honeycomb alveolation provided by a controlled commercial yeast assist.\n\n### Batch Yield: 3 Baguettes (~315g raw dough each)\n\n### 1. Baker’s Percentages & Formula\n| Ingredient | Baker's % | Weight (g) | Notes |\n| :--- | :--- | :--- | :--- |\n| **Bio White Flour** | 100.0% | 500g | Total flour (440g main + 30g levain + 30g poolish) |\n| **Water** | 71.0% | 355g | Total water (295g main + 30g levain + 30g poolish) |\n| *Water 1 (Autolyse)* | 54.0% | 270g | 22°C (72°F) |\n| *Water 2 (Bassinage)* | 5.0% | 25g | Dissolve yeast & salt |\n| **Fine Sea Salt** | 2.0% | 10g | 2% standard |\n| **Liquid Levain (100%)** | 12.0% | 60g | Young, sweet sourdough leaven |\n| **Poolish (100%)** | 12.0% | 60g | Over-fermented poolish (sweet wheat aroma) |\n| **Instant Dry Yeast (IDY)** | 0.2% | 1.0g | Micro-pinch (approx 1/4 tsp) |\n\n### 2. Dual Pre-Ferment Strategy\n* **The Poolish (12h prior or 4h warm):** 30g bio white flour + 30g water + 0.1g yeast (tiny speck). Ferment until bubbly and just beginning to recede.\n* **The Young Levain (5h prior):** 10g starter + 25g bio white flour + 25g water. Use at peak float stage.\n\n### 3. Step-by-Step Workflow & Timetable\n1. **Autolyse (45 min):** Mix 440g bio white flour and 270g Water 1. Rest 45 min.\n2. **Mix & Inoculate:** Add 60g Poolish and 60g Levain. Work with hands for 3 minutes.\n3. **Bassinage & Inoculation:** Add 1.0g Instant Yeast dissolved in 25g Water 2 along with 10g salt. Mix until dough forms a cohesive, glossy mass.\n4. **Bulk Fermentation (2.5 – 3 hours @ 24°C / 75°F):**\n   * Fold at 30, 60, and 90 minutes.\n   * Because both leavens are present, fermentation is vigorous yet controlled. Dough should feel light, airy, and billowy with a 50% volume expansion.\n5. **Optional Retardation:** Can either be shaped same-day or placed in fridge (4°C) for 10–14 hours.\n6. **Dividing, Preshaping & Shaping:**\n   * Divide into 315g portions. Preshap into loose cylinders. Bench rest 20 min.\n   * Shape using the Lanio 3-step roll: Fold top over, fold bottom up, create tension seam, roll gently outward from center to 38cm length.\n7. **Couche Proofing (45–60 min @ 23°C):**\n   * Hybrid dough proofs faster than pure levain. Monitor with gentle indentation test.\n8. **Scoring & Baking:**\n   * 5 overlapping cuts at 25° angle.\n   * Bake @ 245°C (475°F) on preheated stone/steel with heavy steam for 10 min.\n   * Vent steam, bake 12–14 min more until golden brown with crisp singing crust (*le chant du pain*).\n\n---\n\n# PARADIGM 3: ARTISANAL OVERNIGHT POOLISH BAGUETTE (COMMERCIAL YEAST TRADITION)\n*Synthesis of Jean-Marie Lanio (*Pointage Retardé*), King Arthur Big Book of Bread, and Ken Forkish (FWSY)*\n\nThe purist Parisian classic that highlights the natural sweetness of organic wheat through slow enzymatic conversion without any sourdough acidity. Thin, shattering crust with an irregular, glossy, pearl-colored interior.\n\n### Batch Yield: 3 Baguettes (~310g raw dough each)\n\n### 1. Baker’s Percentages & Formula\n| Ingredient | Baker's % | Weight (g) | Notes |\n| :--- | :--- | :--- | :--- |\n| **Bio White Flour** | 100.0% | 500g | Total flour (350g main + 150g in poolish) |\n| **Water** | 70.0% | 350g | Total water (200g main + 150g in poolish) |\n| *Water 1 (Main Mix)* | 35.0% | 175g | Adjusted by Base Temp formula |\n| *Water 2 (Bassinage)* | 5.0% | 25g | Added with salt |\n| **Fine Sea Salt** | 2.0% | 10g | 2% standard |\n| **Instant Dry Yeast (IDY)** | 0.3% | 1.5g | Total (0.2g in poolish + 1.3g in final dough) |\n\n### 2. The Overnight Poolish (100% Hydration, 30% Pre-fermented Flour)\n* 14–16 hours before dough mix:\n  * 150g Bio White Flour\n  * 150g Cold Water (18°C / 64°F)\n  * 0.2g Instant Dry Yeast (a tiny pinch between two fingers)\n* Ferment at cool room temperature (18°–20°C / 64°–68°F). Poolish should be fully expanded, frothy with surface craters, and have a rich hazelnut aroma.\n\n### 3. Step-by-Step Workflow & Timetable\n1. **Autolyse (30 min):**\n   * In mixing bowl, combine 350g bio white flour, 175g Water 1, and all 300g of mature Poolish.\n   * Mix until no dry flour remains. Rest covered for 30 minutes.\n2. **Final Mix & Bassinage:**\n   * Sprinkle 10g fine salt and 1.3g Instant Dry Yeast over dough. Add 25g Water 2.\n   * Mix on medium speed (or hand slap-and-fold) for 4–5 minutes until smooth, extensible, and pulling away cleanly from the bowl edges. Desired dough temperature: **23°–24°C**.\n3. **Pointage Retardé (Cold Bulk Fermentation - Professional Method):**\n   * Let dough rest at room temperature for 45 minutes with 1 set of folds at 30 min.\n   * Transfer to an oiled container, seal, and place immediately into **4°C (39°F) refrigeration for 14 to 18 hours**.\n   * *Science:* Cold enzymatic conversion breaks starches into maltose while yeast activity is dormant, maximizing browning sugars and crust blister formation.\n4. **Dividing & Preshaping (Cold Process):**\n   * Turn cold dough onto bench. Divide into three 310g portions.\n   * Gently fold into rectangular rolls. Rest 25 minutes covered.\n5. **Final Shaping:**\n   * Extend to 36–38cm with light hand pressure, preserving trapped gas columns inside the gluten sheath.\n6. **Final Proof on Linen Couche:**\n   * Proof in couche pleats for **60 minutes at room temperature (22°–24°C)**.\n   * Dough should be buoyant, light, and hold gentle indentation.\n7. **Scoring & Baking:**\n   * Transfer with a transfer board (*planche à enfourner*) to parchment or peel.\n   * Score with 5 swift, shallow slashes along the center line.\n   * Bake at **245°C (475°F)** with heavy steam for 10 min. Vent steam and bake at **225°C (435°F)** for 12–14 min until deeply golden and resonant when tapped on the bottom.\n\n---\n\n## Master Comparison Matrix for Bio White Flour Baguettes\n\n| Attribute | 1. Pure Sourdough (Levain) | 2. Hybrid (Levain + Yeast) | 3. Overnight Poolish (Artisanal) |\n| :--- | :--- | :--- | :--- |\n| **Total Hydration** | 70% (64% + 6% bassinage) | 71% (66% + 5% bassinage) | 70% (65% + 5% bassinage) |\n| **Pre-fermented Flour**| 16% (Young Levain) | 24% (12% Levain + 12% Poolish) | 30% (Poolish) |\n| **Yeast Addition** | 0.0% | 0.2% Instant (1g) | 0.3% Instant (0.2g + 1.3g) |\n| **Flavor Profile** | Complex, creamy, mild yogurt-like tang | Balanced, nutty, toasted wheat, clean finish | Sweet wheat, hazelnut, zero sourness |\n| **Crumb Texture** | Custard-like, wild irregular alveoli | Open honeycomb, light, aerated | Glossy, webbed, light and airy |\n| **Crust Character** | Thicker, deeply caramelized, crackled | Thin, crisp, blistered, prominent ears | Ultra-thin, shattering crisp, golden blisters |\n| **Process Length** | ~24 hours (with overnight retard) | ~18–20 hours (or 5h direct same-day) | ~18–20 hours (14h poolish + cold bulk) |\n| **Difficulty Level** | Advanced (tight fermentation window) | Intermediate (forgiving & high yield) | Beginner–Intermediate (highly reliable) |\n",
@@ -229,74 +229,102 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Toasted Corn Prep",
+        "title": "Build Overnight Poolish",
+        "time": "12h",
+        "timer_seconds": 43200,
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 18°C–20°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
+      },
+      {
+        "title": "Build Young Liquid Levain",
+        "time": "4h",
+        "timer_seconds": 14400,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Toast Corn Flour & Cool",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Toast finely milled corn flour [{corn_flour|11g}] at 175°C (350°F) for 20 min until golden and fragrant. Cool completely before mixing.",
-        "cues": "Hazelnut aroma, warm caramel tone."
+        "text": "Toast finely milled corn flour [{corn_flour}] in a dry skillet or 175°C oven for 15–20 min until golden-brown and nutty. Cool completely to room temp before mixing.",
+        "cues": "Warm hazelnut aroma and toasted caramel color; completely cool to touch."
       },
       {
         "title": "Autolyse Rest",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Combine main flour [{flour_main|409g}], toasted corn flour [{corn_flour|11g}], base water [{water_base|229g}], poolish [{poolish|75g}], and young levain [{levain|108g}]. Rest 30 min covered.",
-        "cues": "Rough shaggy mass, no dry flour pockets."
+        "text": "Combine main flour [{flour_main}], cooled toasted corn flour [{corn_flour}], base water [{water_base}], poolish [{poolish}], and young levain [{levain}]. Mix just until shaggy; rest 30 min covered.",
+        "cues": "Rough shaggy mass with zero dry flour pockets."
       },
       {
-        "title": "Mix & Bassinage",
+        "title": "Mix Salt, Yeast & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add fine sea salt [{salt|10g}], instant yeast [{yeast|2.5g}], and bassinage water [{water_bassinage|33g}]. Mix gently until water is completely emulsified.",
-        "cues": "Dough pulls away cleanly from bowl wall."
+        "text": "Sprinkle fine sea salt [{salt}] and instant dry yeast [{yeast}] over dough, then trickle in bassinage water [{water_bassinage}] in stages while kneading gently until completely emulsified.",
+        "cues": "Slick dough tightens and pulls cleanly away from bowl walls."
       },
       {
-        "title": "Bulk Fermentation (Fold #1)",
+        "title": "Bulk Fold #1 of 3",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Perform a 4-edge stretch and fold. Check dough temperature (target 21°C–22°C).",
-        "cues": "Resistance builds along gluten strands."
+        "text": "Ferment dough covered at 21°C–22°C. After 45 min, perform 4-edge stretch and fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Bulk Fermentation (Fold #2)",
+        "title": "Bulk Fold #2 of 3",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Perform second stretch and fold. Dough will feel silkier and hold a domed shape.",
-        "cues": "Surface smoothing, subtle blister formation."
+        "text": "Perform 4-edge stretch and fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Bulk Fermentation (Fold #3)",
+        "title": "Bulk Fold #3 of 3",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Perform a gentle coil fold. Rest remaining bulk time until aerated by 35%.",
-        "cues": "Aerated, jiggles when container is shaken."
+        "text": "Perform 4-edge stretch and fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Divide & Preshape",
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 21°C–22°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Aerated by 35% with domed edges and silky skin."
+      },
+      {
+        "title": "Divide & Preshape Cylinders",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Divide dough into 3 equal pieces [{piece_weight|~293g}]. Gently fold into loose cylinders. Bench rest 20 min covered.",
-        "cues": "Smooth seam on bottom, gluten relaxed."
+        "text": "Turn dough onto lightly floured bench and divide into [{loaf_count}] equal pieces ([{piece_weight}] each). Gently letter-fold into loose cylinders; bench rest 20 min covered.",
+        "cues": "Smooth surface tension, relaxed gluten ready for final rolling."
       },
       {
         "title": "Final Elongation & Shaping",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Fold top down 1/3, bottom up 1/3, seal seam with thumb heel, roll gently outward to 36cm with pointed ends.",
-        "cues": "Even cylindrical thickness, intact skin."
+        "text": "Fold top down 1/3, bottom up 1/3, seal seam firmly with thumb heel, and roll gently outward to 36 cm with tapered ends. Set seam-side UP in floured linen couche pleats.",
+        "cues": "Even cylindrical thickness with intact taut skin."
       },
       {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Transfer seam-side UP into floured linen couche pleats. Proof at 21°C until aerated.",
-        "cues": "Finger dent springs back slowly halfway."
+        "text": "FIRST, set oven to 240°C with baking stone/steel on middle rack and metal steam pan below (50–60 min preheat). Meanwhile, proof covered baguettes in couche at 21°C for 50–60 min.",
+        "cues": "Finger dent springs back slowly halfway; oven & stone blazing hot."
       },
       {
         "title": "Score & Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "5 overlapping slashes at 25° angle along central axis. Bake at 240°C with saturated steam for 10 min. Vent steam completely; bake 15 min dry at 230°C.",
-        "cues": "Singed ears, deep mahogany blistered crust."
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 overlapping slashes at 25° angle along central axis. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "hybrid"
@@ -348,74 +376,109 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Young Levain Build",
+        "title": "Build Young Levain (1:2.5:2.5)",
         "time": "4h",
         "timer_seconds": 14400,
-        "text": "Feed levain at 1:2.5:2.5 ratio with active flour to produce mature levain [{levain|100g}]. Use when bubbly, domed, and smells like fresh yogurt.",
-        "cues": "Bubbly surface, passes float test."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Mix main flour [{flour_main|450g}] and base water [{water_base|260g}] until fully combined. Rest covered 45 min.",
-        "cues": "Enzymatic softening, noticeable gluten extensibility."
+        "text": "Mix main flour [{flour_main}] and base water [{water_base}] until no dry flour remains. Cover and autolyse 45 min.",
+        "cues": "Noticeably softer, extensible gluten strands."
       },
       {
-        "title": "Incorporate Levain",
+        "title": "Incorporate Levain (Rubaud)",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Spread young levain [{levain|100g}] over dough. Work in using Rubaud method for 3-4 minutes. Rest 20 min.",
-        "cues": "Smooth cohesive paste."
+        "text": "Spread young levain [{levain}] over dough and work in using the Rubaud scooping method for 3–4 min. Cover and rest 20 min.",
+        "cues": "Smooth, streaked-free cohesive paste."
       },
       {
-        "title": "Bassinage & Salt",
+        "title": "Add Salt & Bassinage Water",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Add salt [{salt|10g}] and bassinage water [{water_bassinage|50g}]. Squeeze and fold until fully absorbed.",
-        "cues": "Slick surface becomes supple and cohesive."
+        "text": "Add fine sea salt [{salt}] and bassinage water [{water_bassinage}]. Squeeze and pincer-fold until completely absorbed and dough regains elasticity.",
+        "cues": "Slick mass tightens into supple, cohesive dough."
       },
       {
-        "title": "Bulk Fermentation (4 Coil Folds)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Perform 4 gentle coil folds spaced 45 minutes apart at 23°C–24°C.",
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 23°C–24°C. After 45 min, perform gentle coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 23°C–24°C for the remaining 30 min of bulk fermentation until aerated.",
         "cues": "Pillowy aerated structure, domed edges."
       },
       {
-        "title": "Cold Retard (Pointage au Bac)",
+        "title": "Cold Bulk Retard (Pointage au Bac)",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Transfer bulk dough into oiled tub and refrigerate overnight at 4°C.",
-        "cues": "Firm chilled mass, slow lactic development."
+        "text": "Transfer bulk dough into a lightly oiled covered tub and refrigerate overnight (12–16 hours) at 4°C.",
+        "cues": "Firm chilled mass with slow lactic aroma and fine surface bubbles."
       },
       {
         "title": "Divide & Preshape Cold",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Divide cold dough into 3 equal portions [{piece_weight|~315g}]. Letter-fold gently. Rest 20 min.",
-        "cues": "Cold firm dough handles easily without sticking."
+        "text": "Divide cold dough directly from fridge into [{loaf_count}] equal portions ([{piece_weight}] each). Letter-fold gently into cylinders; rest 20 min covered.",
+        "cues": "Cold dough handles cleanly without tearing or sticking."
       },
       {
         "title": "Final Shaping",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Shape into 36cm baguettes with gentle hand rolling.",
-        "cues": "Taut gluten sheath, sharp tapered tips."
+        "text": "Shape carefully into 36 cm tapered baguettes with gentle outward palm rolling. Place seam-side UP in floured couche pleats.",
+        "cues": "Taut gluten sheath with sharp tapered tips."
       },
       {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof seam-side UP in linen couche pleats at 23°C.",
-        "cues": "Buoyant marshmallow feel."
+        "text": "FIRST, preheat oven to 245°C with baking stone and steam pan (50–60 min). Meanwhile, proof baguettes seam-side UP in couche at 23°C for 50–60 min.",
+        "cues": "Buoyant marshmallow feel; oven reaches full 245°C heat."
       },
       {
         "title": "Score & Steam Bake",
-        "time": "26m",
-        "timer_seconds": 1560,
-        "text": "5 cuts at 20° angle. Bake at 245°C with saturated steam for 10 min, vent oven, bake 16 min at 230°C.",
-        "cues": "Prominent grignes, dark reddish-brown crust."
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 overlapping cuts at 20° angle. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "16m",
+        "timer_seconds": 960,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 16 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -473,60 +536,81 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
+        "title": "Build Liquid Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
         "title": "Autolyse (60 min)",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix main flour [{flour_main|438g}] and base water [{water_base|268g}] only. Cover and rest for 60 min to fully hydrate T65 proteins.",
-        "cues": "Smooth cohesive dough, no dry flour clumps."
+        "text": "Mix Tradition flour [{flour_main}] and base water [{water_base}] only. Cover and rest 60 min to hydrate proteins thoroughly.",
+        "cues": "Smooth cohesive mass, zero dry flour clumps."
       },
       {
-        "title": "Pétrissage (Mixing)",
+        "title": "Pétrissage & Bassinage",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add liquid levain [{levain|125g}], fresh yeast [{yeast|3.5g}], and fine salt [{salt|11.5g}]. Mix 5 min on slow speed, 3 min on medium. Add bassinage water [{water_bassinage|30g}] in final 2 minutes.",
-        "cues": "Smooth, supple gluten sheet; glossy appearance."
+        "text": "Add liquid levain [{levain}], fresh yeast [{yeast}], and fine salt [{salt}]. Mix 5 min slow, 3 min medium, slowly dribbling in bassinage water [{water_bassinage}] during the final 2 minutes.",
+        "cues": "Glossy, smooth, supple gluten sheet detaching from bowl."
       },
       {
-        "title": "Pointage (Ambient Bulk)",
-        "time": "90m",
-        "timer_seconds": 5400,
-        "text": "Bulk at 24°C. Give one gentle fold (rabat) at the 45-minute mark.",
-        "cues": "Visible volume increase of ~25%, aerated core."
+        "title": "Pointage (Ambient Bulk + Rabat)",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment at 24°C for 45 min, perform one gentle envelope fold (rabat), then rest another 45 min.",
+        "cues": "~25% volume expansion with aerated core."
       },
       {
-        "title": "Blocage au Froid (Cold Retard)",
+        "title": "Pointage Rest (Before Cold)",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Allow folded dough to puff slightly at 24°C for 45 min before chilling so yeast activity carries into cold retard.",
+        "cues": "Visible micro-bubbles near edges."
+      },
+      {
+        "title": "Blocage au Froid (Cold Bulk)",
         "time": "15h",
         "timer_seconds": 54000,
         "text": "Cover in a sealed container and refrigerate at 4°C–6°C for 15 hours (Pointage au bac).",
-        "cues": "Firm cold dough, gas bubbles visible on base."
+        "cues": "Chilled firm dough with honeycomb bubbles visible through bottom."
       },
       {
         "title": "Division & Détente",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Divide cold dough into 3 pieces [{piece_weight|~325g}]. Shape into loose rolls. Rest 20 min covered.",
-        "cues": "Gluten network relaxes after gentle cut."
+        "text": "Divide cold dough into [{loaf_count}] pieces ([{piece_weight}] each). Roll into loose cylinders; bench rest 20 min covered.",
+        "cues": "Gluten relaxes cleanly after cold cut."
       },
       {
         "title": "Façonnage (Final Shaping)",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Classic French two-fold shaping, roll to 38cm on couche canvas.",
+        "text": "Classic French two-fold shaping: seal thumb seam, roll evenly to 38 cm, and transfer seam-side UP into floured couche pleats.",
         "cues": "Even cylindrical body with pointed extremities."
       },
       {
-        "title": "Apprêt (Couche Proof)",
+        "title": "Preheat Oven & Apprêt (Proof)",
         "time": "75m",
         "timer_seconds": 4500,
-        "text": "Rest seam-side up in couche pleats at 24°C.",
-        "cues": "Soft marshmallow aeration; slight bounce when touched."
+        "text": "FIRST, preheat oven to 250°C with baking stone and steam pan (50–60 min). Meanwhile, proof baguettes in couche at 24°C for 60–75 min.",
+        "cues": "Soft marshmallow aeration with gentle bounce."
       },
       {
-        "title": "Grignage & Cuisson (Bake)",
-        "time": "24m",
-        "timer_seconds": 1440,
-        "text": "5 slashes along axis. Bake at 250°C with heavy steam for 10 min, reduce to 230°C for 14 min.",
-        "cues": "Crisp ears with deep hazelnut crust color."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 tight slashes along central axis. Load onto hot baking stone at 250°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "14m",
+        "timer_seconds": 840,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 14 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "hybrid"
@@ -584,60 +668,67 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Poolish Ripening",
+        "title": "Build Overnight Poolish",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Mix equal parts flour and water with a tiny pinch of yeast to prepare poolish [{poolish|200g}]. Rest 12-14h at 18°C.",
-        "cues": "Domed, bubbly, wrinkled center on surface."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 18°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
-        "title": "Autolyse",
+        "title": "Autolyse with Poolish",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Mix main flour [{flour_main|400g}], poolish [{poolish|200g}], and base water [{water_base|225g}]. Rest 30 min.",
-        "cues": "Shaggy dough begins gluten hydration."
+        "text": "Mix flour [{flour_main}], poolish [{poolish}], and base water [{water_base}]. Rest covered 30 min.",
+        "cues": "Shaggy mass begins smooth gluten hydration."
       },
       {
         "title": "Mix & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add salt [{salt|11g}], fresh yeast [{yeast|2.5g}], and bassinage water [{water_bassinage|25g}]. Mix on medium speed to smooth elastic sheet.",
+        "text": "Add fine sea salt [{salt}], fresh yeast [{yeast}], and bassinage water [{water_bassinage}]. Mix to a smooth elastic dough sheet.",
         "cues": "Dough detaches cleanly from bowl edges."
       },
       {
-        "title": "Ambient Start (Pointage)",
+        "title": "Ambient Start (Pointage + Fold)",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Rest 45 min at room temp in lightly oiled plastic tub. Perform 1 strong envelope fold.",
-        "cues": "Gas bubbles begin forming in corners."
+        "text": "Rest 45 min at room temp in lightly oiled plastic tub, then perform 1 strong envelope fold.",
+        "cues": "First fermentation gas bubbles visible at corners."
       },
       {
         "title": "Pointage au Bac (Cold Bulk)",
         "time": "16h",
         "timer_seconds": 57600,
-        "text": "Seal tub and place in refrigerator at 4°C for 16 hours.",
-        "cues": "Chilled, cohesive structure with visible internal gas."
+        "text": "Seal tub tightly and refrigerate at 4°C for 16 hours.",
+        "cues": "Chilled cohesive dough with visible internal gas."
       },
       {
-        "title": "Divide Cold & Shape",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Directly divide cold dough into 3 portions [{piece_weight|~320g}]. Preshape gently, rest 15 min, roll to 38cm.",
-        "cues": "Cold dough requires minimal handling to prevent degassing."
+        "title": "Divide Cold, Preshape & Shape",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Divide cold dough into [{loaf_count}] portions ([{piece_weight}] each). Preshape gently, rest 15 min covered, roll to 38 cm, and set seam-side UP in couche.",
+        "cues": "Minimal degassing keeps airy open crumb."
       },
       {
-        "title": "Short Couche Proof",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Proof in couche for 45 min at ambient room temperature.",
-        "cues": "Slight surface inflation, light skinning."
+        "title": "Preheat Oven & Short Couche Proof",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "FIRST, preheat oven to 245°C with stone and steam tray (50 min). Simultaneously proof shaped baguettes in couche for 45–50 min at room temp.",
+        "cues": "Slight surface inflation and tender bounce."
       },
       {
-        "title": "Score & Bake",
-        "time": "24m",
-        "timer_seconds": 1440,
-        "text": "Score 5 slashes. Bake at 245°C with steam for 10 min, then 14 min dry.",
-        "cues": "Audible crackling crust upon cooling."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 clean overlapping slashes. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "14m",
+        "timer_seconds": 840,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 14 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -695,46 +786,81 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
+        "title": "Build Pâte Fermentée (Old Dough)",
+        "time": "14h",
+        "timer_seconds": 50400,
+        "text": "Mix flour [{pf_flour}], water [{pf_water}], fine salt [{pf_salt}], and yeast [{pf_yeast}] into a smooth ball ([{pate_fermentee}] total) — or use [{pate_fermentee}] saved bread dough from a previous bake. Ferment 1h at room temp, then chill covered at 4°C for 12–16h.",
+        "cues": "Puffy, fragrant fermented dough ball ready to cold-incorporate."
+      },
+      {
         "title": "Autolyse (45 min)",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Mix main flour [{flour_main|450g}] and base water [{water_base|275g}]. Rest 45 min.",
-        "cues": "Dough becomes soft and extensible."
+        "text": "Mix main flour [{flour_main}] and base water [{water_base}] until hydrated. Cover and rest 45 min.",
+        "cues": "Dough turns soft and extensible."
       },
       {
-        "title": "Gentle Hand Mix",
+        "title": "Gentle Hand Mix with Old Dough",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Incorporate old dough (pâte fermentée) [{pate_fermentee|100g}], fresh yeast [{yeast|2.5g}], fine salt [{salt|11g}], and bassinage water [{water_bassinage|50g}] with gentle Rubaud folding.",
-        "cues": "Wet dough builds cohesive silkiness."
+        "text": "Tear pâte fermentée [{pate_fermentee}] into small pieces over dough; add fresh yeast [{yeast}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Incorporate via gentle Rubaud folding.",
+        "cues": "High-hydration dough builds cohesive silkiness."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Bulk at 23°C. Perform 4 sets of gentle folds to build structural support.",
-        "cues": "Large alveoli visible through transparent container."
-      },
-      {
-        "title": "Divide & Rustic Shape",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Divide into 3 portions [{piece_weight|~330g}]. Stretch gently into slippers without degassing.",
-        "cues": "Rustic irregular shape, bubbly surface."
-      },
-      {
-        "title": "Couche Rest",
+        "title": "Bulk Fold #1 of 4",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Rest in well-floured linen couche.",
-        "cues": "Pillowy, tender dough pillows."
+        "text": "Ferment dough covered at 23°C. After 45 min, perform gentle stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Rustic Slash & Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Single long slash or 3 bold cuts. Bake at 245°C with steam 10 min, vent 15 min.",
-        "cues": "Highly irregular open crumb with caramelized crust."
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle stretch-and-fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Divide & Rustic Slipper Shape",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Invert carefully onto floured bench. Divide into [{loaf_count}] portions ([{piece_weight}] each) and stretch gently into rustic slippers without degassing; transfer to floured couche.",
+        "cues": "Bubbly rustic loaves retaining internal air."
+      },
+      {
+        "title": "Preheat Oven & Couche Rest",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "FIRST, preheat oven to 245°C with stone and steam pan (50 min). Meanwhile, rest rustic slippers in well-floured couche for 45–50 min.",
+        "cues": "Pillowy, airy cushions ready to slash."
+      },
+      {
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 1 long rustic slash or 3 bold cuts. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -794,60 +920,95 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Build Leaven & Poolish",
+        "title": "Build Overnight Poolish",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Set up poolish [{poolish|200g}] with pinch of yeast. Feed leaven [{levain|200g}]. Rest overnight at cool room temp (18°C–20°C).",
-        "cues": "Both preferments are bubbly and aromatic."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 18°C–20°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
-        "title": "Autolyse",
+        "title": "Build Young Sweet Leaven",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Autolyse with Dual Preferments",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Combine flour blend [{flour_main|300g}], warm base water [{water_base|170g}], poolish [{poolish|200g}], and young leaven [{levain|200g}]. Rest 40 min covered.",
-        "cues": "Enzymes activate; dough relaxes completely."
+        "text": "Combine flour blend [{flour_main}], warm base water [{water_base}], poolish [{poolish}], and young leaven [{levain}]. Mix just until combined; cover and rest 40 min.",
+        "cues": "Enzymes activate and gluten relaxes completely."
       },
       {
         "title": "Salt & Bassinage Addition",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Sprinkle fine sea salt [{salt|10g}] and add bassinage water [{water_bassinage|30g}]. Squeeze dough through fingers to incorporate.",
-        "cues": "Dough separates then forms a smooth elastic mass."
+        "text": "Sprinkle fine sea salt [{salt}] over dough and drizzle bassinage water [{water_bassinage}]. Squeeze dough through fingers and fold until fully emulsified.",
+        "cues": "Dough breaks apart briefly then re-forms a smooth elastic mass."
       },
       {
-        "title": "Bulk Fermentation & Turns",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Turn dough in bowl every 40 min for first 2 hours at 24°C–26°C.",
-        "cues": "Dough becomes billowy, aerated by 30%."
+        "title": "Bulk Fold #1 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Ferment dough covered at 24°C–26°C. After 40 min, perform gentle bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
+        "title": "Bulk Fold #2 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 24°C–26°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Billowy, aerated ~30% with fragrant lactic aroma."
+      },
+      {
+        "title": "Divide & Preshape",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Divide into 3 portions [{piece_weight|~330g}]. Fold into loose cylinders. Bench rest 25 min covered.",
-        "cues": "Dough relaxes without flattening completely."
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Fold into loose cylinders and bench rest 25 min covered.",
+        "cues": "Cylinders relax smoothly without puddling."
       },
       {
         "title": "Final Elongation",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Roll gently outward from center with light hands to avoid popping interior gas.",
-        "cues": "Taut outer surface, tapered ends."
+        "text": "Roll gently outward from center with light hands to 36 cm without popping gas, then transfer seam-side UP to floured linen couche.",
+        "cues": "Taut outer skin with tapered tips."
       },
       {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "75m",
         "timer_seconds": 4500,
-        "text": "Proof in floured linen couche canvas pleats at room temperature.",
-        "cues": "Light, aerated, passes gentle poke test."
+        "text": "FIRST, preheat oven to 245°C with stone and steam tray (60 min). Meanwhile, proof baguettes in floured couche pleats at room temp for 60–75 min.",
+        "cues": "Light aerated dough passes gentle poke test."
       },
       {
-        "title": "Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "5 swift slashes. Bake at 245°C with heavy saturated steam for 12 min; vent for 13 min.",
-        "cues": "Dark golden-brown blistered crust, airy interior."
+        "title": "Score & Steam Bake",
+        "time": "12m",
+        "timer_seconds": 720,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 swift shallow slashes. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 12 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "13m",
+        "timer_seconds": 780,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 13 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "hybrid"
@@ -899,74 +1060,95 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Sweet Levain Build",
+        "title": "Build Sweet Stiff-ish Levain",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Mix starter, flour, and warm water to build sweet levain [{levain|80g}]. Rest at 26°C until ripe, bubbly, and sweet.",
-        "cues": "Triple in volume, sweet lactic aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 26°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Combine flour [{flour_main|460g}] and base water [{water_base|270g}] only. Cover and rest 60 min.",
+        "text": "Combine unbleached bread flour [{flour_main}] and base water [{water_base}] only. Mix until no dry flour remains; rest 60 min covered.",
         "cues": "Extensible, smooth dough sheet."
       },
       {
         "title": "Incorporate Levain",
-        "time": "5m",
-        "timer_seconds": 300,
-        "text": "Spread sweet levain [{levain|80g}] on dough, knead by hand for 3-4 minutes. Rest 25 min.",
-        "cues": "Levain fully blended without streaks."
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Spread sweet levain [{levain}] over dough and knead/fold by hand for 3–4 min until uniform. Rest covered 25 min.",
+        "cues": "Levain blended completely with zero streaks."
       },
       {
         "title": "Salt & Bassinage Addition",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Add fine sea salt [{salt|9g}] and bassinage water [{water_bassinage|30g}]. Fold and squeeze until fully absorbed.",
+        "text": "Add fine sea salt [{salt}] and bassinage water [{water_bassinage}]. Pinch and fold until completely absorbed and dough feels taut.",
         "cues": "Supple, strong gluten matrix."
       },
       {
-        "title": "Bulk Fermentation (3 Coil Folds)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Perform 3 sets of coil folds spaced 45 minutes apart at 24°C.",
-        "cues": "Dough holds high dome in container."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform gentle coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 45 min of bulk fermentation until aerated.",
+        "cues": "Dough holds high dome and smells sweetly fermented."
       },
       {
         "title": "Cold Bulk Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate bulk dough overnight at 4°C (39°F).",
-        "cues": "Cold, stable dough ready for clean dividing."
+        "text": "Cover bulk tub tightly and refrigerate overnight (12–16h) at 4°C (39°F).",
+        "cues": "Chilled, stable dough ready for clean dividing."
       },
       {
-        "title": "Preshape & Relax",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide cold into 3 portions [{piece_weight|~310g}]. Letter fold into cylinders. Rest 20 min.",
-        "cues": "Holds cylindrical shape with relaxed skin."
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide cold into [{loaf_count}] portions ([{piece_weight}] each). Letter-fold into cylinders, rest 20 min, then gently shape into 36 cm baguettes and set in floured couche pleats.",
+        "cues": "Straight cylinders with taut outer skin and intact gas."
       },
       {
-        "title": "Final Shaping",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape carefully to preserve aeration. Place in floured couche pleats.",
-        "cues": "Straight 36cm cylinders with taut skin."
-      },
-      {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof seam-side UP at 24°C for 60 min.",
-        "cues": "Soft, aerated, buoyant."
+        "text": "FIRST, preheat oven to 245°C with baking stone and lava-rock steam pan (50–60 min). Meanwhile, proof baguettes seam-side UP at 24°C for 60 min.",
+        "cues": "Soft, aerated, buoyant to light fingertip touch."
       },
       {
-        "title": "Lava Rock Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "5 cuts at 25° angle. Bake on stone at 245°C with lava rock steam 10 min, vent 15 min.",
-        "cues": "Crisp ears, open irregular crumb."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 cuts at 25° angle. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -1024,53 +1206,74 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Poolish Fermentation",
+        "title": "Build Overnight Poolish",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Mix flour and water with a tiny pinch of yeast to build poolish [{poolish|410g}]. Rest 12-14h at 21°C.",
-        "cues": "Abundant small bubbles, wrinkled surface."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 21°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
-        "title": "Pincer Mix by Hand",
+        "title": "Pincer Mix & Bassinage",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Combine main flour [{flour_main|250g}], base water [{water_base|125g}], fine sea salt [{salt|10.5g}], instant yeast [{yeast|0.4g}], and poolish [{poolish|410g}] using Forkish's pincer method.",
-        "cues": "Pincer-cut dough pieces recombine smoothly."
+        "text": "Combine white bread flour [{flour_main}], base water [{water_base}], poolish [{poolish}], instant dry yeast [{yeast}], and fine sea salt [{salt}] using the pincer method. Slowly work in bassinage water [{water_bassinage}] and fold 3–4 min.",
+        "cues": "Pincer-cut pieces recombine into a smooth elastic ball."
       },
       {
-        "title": "Bulk Fermentation (3 Folds)",
-        "time": "2.5h",
-        "timer_seconds": 9000,
-        "text": "Perform 3 stretch-and-folds during the first 1.5 hours at 24°C.",
-        "cues": "Dough increases in volume by 2.5x."
+        "title": "Bulk Fold #1 of 3",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 24°C. After 30 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Divide & Preshape",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 3 pieces [{piece_weight|~330g}]. Fold into rectangles; rest 20 min.",
-        "cues": "Relaxed dough rectangles ready for rolling."
+        "title": "Bulk Fold #2 of 3",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Final Elongation",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into 36cm baguettes on lightly floured board.",
+        "title": "Bulk Fold #3 of 3",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Dough expands ~2.5x in volume with domed top."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] pieces ([{piece_weight}] each). Fold into rectangles, bench rest 20 min, then roll gently to 36 cm baguettes on a lightly floured board and set in couche.",
         "cues": "Taut skin with minimal degassing."
       },
       {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Rest in floured linen couche at room temperature.",
-        "cues": "Airy, soft cushions."
+        "text": "FIRST, preheat oven to 245°C with baking stone and cast-iron steam pan (50–60 min). Meanwhile, proof baguettes in floured linen couche at room temp for 50–60 min.",
+        "cues": "Airy cushions that rebound slowly when poked."
       },
       {
-        "title": "Bake on Hot Stone",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Bake at 245°C with cast iron steam pan for 10 min, vent 15 min.",
-        "cues": "Deep amber crust with toasted wheat aroma."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 overlapping slashes along center. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -1122,53 +1325,67 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Overnight Poolish",
+        "title": "Build Overnight Poolish",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Mix flour and water with a pinch of yeast to build poolish [{poolish|250g}]. Rest at room temp for 14 hours.",
-        "cues": "Very bubbly, sweet yeasty scent."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 14–14 hours at 21°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
-        "title": "Mix Dough",
+        "title": "Mix & Knead Dough",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Combine poolish [{poolish|250g}], remaining flour [{flour_main|375g}], base water [{water_base|215g}], instant yeast [{yeast|2g}], and fine salt [{salt|10g}]. Knead 5-7 min until smooth.",
-        "cues": "Smooth, satiny ball with good elasticity."
+        "text": "Combine poolish [{poolish}], King Arthur AP flour [{flour_main}], lukewarm base water [{water_base}], instant dry yeast [{yeast}], and fine sea salt [{salt}]. Knead 5–7 min until smooth and elastic.",
+        "cues": "Smooth, satiny dough ball with medium elasticity."
       },
       {
-        "title": "Bulk Fermentation (3 Folds)",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "Rest in oiled bowl. Perform 3 stretch-and-folds every 40 min.",
-        "cues": "Doubles in volume, airy interior."
+        "title": "Bulk Fold #1 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Ferment dough covered at 23°C–24°C. After 40 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Divide & Rest",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Divide into 3 pieces [{piece_weight|~310g}]. Letter fold and rest 15 min.",
-        "cues": "Dough relaxes for easier elongation."
+        "title": "Bulk Fold #2 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Shape Baguettes",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Roll out to 38cm on lightly floured surface.",
-        "cues": "Uniform cylinder with pointed ends."
+        "title": "Bulk Fold #3 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Proof in Couche",
+        "title": "Divide, Rest & Shape Baguettes",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Divide into [{loaf_count}] pieces ([{piece_weight}] each). Letter-fold loosely, rest 15 min, then roll out to 38 cm baguettes on a lightly floured surface and transfer to couche.",
+        "cues": "Uniform cylinders with tapered ends."
+      },
+      {
+        "title": "Preheat Oven & Couche Proof",
         "time": "50m",
         "timer_seconds": 3000,
-        "text": "Proof in couche for 45-50 min.",
-        "cues": "Puffy and light to the touch."
+        "text": "FIRST, preheat oven to 235°C with baking stone and steam pan (45–50 min). Meanwhile, proof shaped baguettes in couche for 45–50 min.",
+        "cues": "Puffy and light to gentle touch."
       },
       {
         "title": "Score & Steam Bake",
-        "time": "24m",
-        "timer_seconds": 1440,
-        "text": "3-5 cuts. Bake at 235°C with steam pan for 10 min, vent 14 min.",
-        "cues": "Crispy golden crust, tender creamy crumb."
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 3–5 long diagonal slashes. Load onto hot baking stone at 235°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "14m",
+        "timer_seconds": 840,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 225°C, and bake 14 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -1220,53 +1437,74 @@ const RECIPES_BAGUETTE = [
     ],
     "steps": [
       {
-        "title": "Stiff Starter Feed",
+        "title": "Feed Stiff Levain (60% Hydr)",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Feed stiff levain [{levain|100g}] with stoneground flour and water. Ferment at 24°C.",
-        "cues": "Dense, aromatic, domed starter ball."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (60% stiff hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
-        "title": "Fraisage (Hand Mix)",
+        "title": "Fraisage (Hand Mix) & Bassinage",
         "time": "12m",
         "timer_seconds": 720,
-        "text": "Combine stoneground T80 flour [{flour_main|440g}], spring water [{water_base|290g}], grey Guérande salt [{salt|10g}], and stiff levain [{levain|100g}]. Smear dough against bench using heel of hand (fraisage) to incorporate smoothly. Add bassinage water [{water_bassinage|20g}] if dough is stiff.",
-        "cues": "Smooth, completely homogeneous paste."
+        "text": "Combine stoneground T80 flour [{flour_main}], spring base water [{water_base}], Guérande salt [{salt}], and stiff levain [{levain}]. Smear dough with palm heel (fraisage), then fold in bassinage water [{water_bassinage}] until smooth.",
+        "cues": "Completely homogeneous, fragrant stoneground paste."
       },
       {
-        "title": "Pointage (Bulk Ferment)",
-        "time": "4h",
-        "timer_seconds": 14400,
-        "text": "Rest at 22°C. Turn every hour for the first 3 hours.",
-        "cues": "Slow swelling, distinct lactic tang."
+        "title": "Bulk Fold #1 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Ferment dough covered at 22°C. After 60 min, perform bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 3 portions [{piece_weight|~320g}]. Form cylinders; rest 25 min.",
-        "cues": "Rustic cylinders relax slightly."
+        "title": "Bulk Fold #2 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Rustic Shaping",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape with gentle tension, keeping natural rustic thickness.",
-        "cues": "Authentic Parisian rustic look."
+        "title": "Bulk Fold #3 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Couche Proof",
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 22°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Slow swelling with gentle lactic tang."
+      },
+      {
+        "title": "Divide, Preshape & Rustic Shape",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Form loose cylinders, rest 25 min, then shape with gentle tension into rustic Parisian baguettes; transfer to floured linen cloth.",
+        "cues": "Natural rustic thickness, unbroken surface."
+      },
+      {
+        "title": "Preheat Oven & Couche Proof",
         "time": "75m",
         "timer_seconds": 4500,
-        "text": "Proof in floured linen cloth for 75 min.",
-        "cues": "Aerated and soft."
+        "text": "FIRST, preheat oven to 240°C with baking stone and steam tray (60 min). Meanwhile, proof baguettes in floured linen couche for 60–75 min.",
+        "cues": "Aerated and soft with slight spring."
       },
       {
-        "title": "Traditional Hearth Bake",
-        "time": "26m",
-        "timer_seconds": 1560,
-        "text": "Single deep slash. Bake at 240°C with steam 10 min, vent 16 min.",
-        "cues": "Robust charred blisters, complex sourdough flavor."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 1 single deep slash along length. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "16m",
+        "timer_seconds": 960,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 225°C, and bake 16 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -1327,74 +1565,102 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Young Leaven Build",
+        "title": "Build Young Sweet Leaven",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Feed starter with flour blend and warm water to build ripe young leaven [{levain|100g}]. Rest 4-6h until bubbly and floating.",
-        "cues": "Passes float test in water, sweet fruity aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C–26°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Disperse young leaven [{levain|100g}] in base water [{water_base|270g}]. Add white bread flour [{flour_main|400g}] and whole wheat flour [{flour_ww|50g}] and mix until no dry bits remain. Rest 40 min covered.",
-        "cues": "Extensible, smooth dough sheet."
+        "text": "Disperse young leaven [{levain}] in base water [{water_base}]. Add white bread flour [{flour_white}] and whole wheat flour [{flour_ww}]; mix until no dry bits remain. Cover and rest 40 min.",
+        "cues": "Extensible, smooth shaggy mass."
       },
       {
         "title": "Salt & Bassinage Addition",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Sprinkle fine sea salt [{salt|10g}] and add bassinage water [{water_bassinage|55g}]. Squeeze dough through fingers to fully incorporate.",
-        "cues": "Dough tightens and becomes smooth and elastic."
+        "text": "Sprinkle fine sea salt [{salt}] and pour bassinage water [{water_bassinage}] over top. Squeeze dough through fingers and fold until fully absorbed.",
+        "cues": "Dough tightens and becomes glossy and elastic."
       },
       {
-        "title": "Bulk Fermentation (Turns every 30m)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Perform stretch-and-folds every 30 min for first 2.5 hours at 25°C–26°C. Handle gently toward end.",
-        "cues": "Increases 20-30% in volume, domed edges."
+        "title": "Bulk Fold #1 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C–26°C. After 30 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape into Round",
+        "title": "Bulk Fold #2 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 25°C–26°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "20–30% volume rise with rounded domed edges and jiggle."
+      },
+      {
+        "title": "Divide & Preshape Rounds",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Tip dough onto lightly floured surface. Divide into 2 equal loaves [{piece_weight|~443g}]. Work into loose rounds with bench knife. Rest 25 min uncovered (*détente*).",
-        "cues": "Forms a soft round with slight skin."
+        "text": "Tip dough onto lightly floured bench and divide into [{loaf_count}] equal loaves ([{piece_weight}] each). Work into loose rounds with bench knife; rest 25 min uncovered (détente).",
+        "cues": "Soft rounds forming light skin on top."
       },
       {
-        "title": "Final Shape (Boule or Bâtard)",
+        "title": "Final Shape (Boule / Bâtard)",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Flip seam-side up. Fold bottom up, sides in, roll top down. Cupped hands create surface tension. Invert into rice-floured banneton.",
-        "cues": "Taut outer skin, neat bottom seam."
+        "text": "Flip seam-side up, fold bottom up, sides in, roll top down, and drag gently with cupped hands for surface tension. Place seam-side UP into rice-floured bannetons.",
+        "cues": "Taut outer skin, neatly pinched seam."
       },
       {
         "title": "Cold Retardation",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Cover banneton with bag and refrigerate overnight at 3°C–5°C.",
-        "cues": "Cold, stable dough with slow blister formation."
+        "text": "Cover bannetons with bag and refrigerate overnight (12–16h) at 3°C–5°C.",
+        "cues": "Firm chilled dough ready for clean scoring."
       },
       {
-        "title": "Dutch Oven Pre-Heat",
+        "title": "Preheat Oven & heavy Dutch oven",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Preheat heavy Dutch oven with lid inside oven at 250°C for 60 minutes.",
-        "cues": "Radiating intense heat."
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 60–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
       },
       {
         "title": "Score & Bake (Lid ON)",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Tip cold loaf onto parchment. Single long crescent slash at 30° angle (10mm deep). Drop into pot; seal lid. Bake 20 min @ 245°C.",
-        "cues": "Steam trapped inside maximizes oven spring."
+        "text": "Invert cold dough onto parchment and make 1 long crescent slash at 30° angle (10mm deep). Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
       },
       {
-        "title": "Bake (Lid OFF)",
+        "title": "Finish Bake (Lid OFF) & Cool",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Remove lid. Continue baking at 225°C for 22-25 min until dark blistered mahogany.",
-        "cues": "Dark blistered crust, hollow sound when tapped."
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Dark blistered mahogany crust, hollow tap on base. Cool 60 min before slicing."
       }
     ],
     "leavening": "sourdough"
@@ -1452,60 +1718,109 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Extended Autolyse",
+        "title": "Build Young Leaven",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Extended Bran-Softening Autolyse",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix whole wheat flour [{flour_ww|225g}] and white bread flour [{flour_main|225g}] with base water [{water_base|280g}] and young leaven [{levain|100g}]. Rest 60 min to fully soften bran.",
-        "cues": "Bran softens, enzymatic hydration."
+        "text": "Mix stoneground whole wheat [{flour_ww}] and white bread flour [{flour_white}] with base water [{water_base}] and young leaven [{levain}]. Rest 60 min covered to hydrate coarse bran.",
+        "cues": "Bran softens and dough pulls smoothly."
       },
       {
         "title": "Salt & Bassinage",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Add fine sea salt [{salt|10g}] and bassinage water [{water_bassinage|50g}]. Work in thoroughly.",
-        "cues": "Elasticity recovers after initial wetness."
+        "text": "Sprinkle fine sea salt [{salt}] and trickle in bassinage water [{water_bassinage}]. Pinch and fold thoroughly until cohesive.",
+        "cues": "Elasticity snaps back cleanly."
       },
       {
-        "title": "Bulk Fermentation (6 Sets)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 6 sets of gentle turns spaced 30 min apart at 26°C.",
-        "cues": "Billowy, aerated structure."
+        "title": "Bulk Fold #1 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 26°C. After 30 min, perform gentle bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 portions [{piece_weight|~445g}]. Preshape into loose cylinders. Bench rest 25 min.",
-        "cues": "Dough relaxes for final shaping."
+        "title": "Bulk Fold #2 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Stitch-Shaping (Bâtard)",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Roll into tight cylinder, place seam-up in oval banneton, and stitch opposing sides together.",
-        "cues": "High surface tension, taut seam."
+        "title": "Bulk Fold #3 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #5 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #5 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #6 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #6 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 26°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Billowy whole-wheat dough holding tall rounded edges."
+      },
+      {
+        "title": "Divide, Preshape & Stitch Bâtard",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape loose cylinders, bench rest 25 min, roll taut, and stitch opposing seams together in oval bannetons.",
+        "cues": "High surface tension, sealed bottom seam."
       },
       {
         "title": "Cold Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate 14h in banneton at 4°C.",
+        "text": "Cover and refrigerate 14h in bannetons at 4°C.",
         "cues": "Chilled, easy-to-score skin."
       },
       {
-        "title": "Dutch Oven Bake (Lid ON)",
-        "time": "22m",
-        "timer_seconds": 1320,
-        "text": "Score single long crescent cut. Bake at 245°C lid ON for 22 min.",
-        "cues": "High oven spring and pronounced ear."
+        "title": "Preheat Oven & heavy Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
       },
       {
-        "title": "Bake (Lid OFF)",
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make 1 long crescent cut along upper shoulder. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Remove lid, bake 25 min at 225°C.",
-        "cues": "Deep reddish-brown crust, nutty aroma."
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Deep reddish-brown crust, nutty whole-grain aroma. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -1581,60 +1896,109 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
+        "title": "Build Young Leaven",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Prep Olives, Walnuts & Thyme",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Toast walnuts [{walnuts}] at 175°C for 8–10 min, cool completely, and chop coarsely. Drain pitted Calamata olives [{olives}], pat bone-dry on towels, and mince fresh thyme [{thyme}].",
+        "cues": "Walnuts fragrant and cool; olives completely surface-dry."
+      },
+      {
         "title": "Autolyse",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Mix white bread flour [{flour_main|360g}], whole wheat flour [{flour_ww|90g}], base water [{water_base|270g}], and young leaven [{levain|100g}]. Rest 40 min.",
+        "text": "Mix white bread flour [{flour_white}], whole wheat [{flour_ww}], base water [{water_base}], and young leaven [{levain}]. Rest 40 min covered.",
         "cues": "Cohesive shaggy dough."
       },
       {
         "title": "Salt & Bassinage",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Incorporate fine sea salt [{salt|9g}] and bassinage water [{water_bassinage|25g}].",
-        "cues": "Supple, extensible matrix."
+        "text": "Incorporate reduced fine sea salt [{salt}] (accounts for olive salinity) and bassinage water [{water_bassinage}]. Squeeze and fold until smooth.",
+        "cues": "Supple, extensible gluten matrix."
       },
       {
-        "title": "Fold in Inclusions (Fold #3)",
-        "time": "10m",
-        "timer_seconds": 600,
-        "text": "At the third turn, spread pitted Calamata olives [{olives|100g}], toasted walnuts [{walnuts|50g}], and fresh thyme [{thyme|5g}] over dough. Fold to laminate.",
-        "cues": "Inclusions evenly distributed in pockets."
+        "title": "Bulk Fold #1 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C. After 30 min, perform gentle stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Complete Bulk Fermentation",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "Continue bulk at 25°C with 2 gentle turns.",
-        "cues": "Aerated dough envelops inclusions."
+        "title": "Bulk Fold #2 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 portions [{piece_weight|~505g}]. Preshape into ovals. Bench rest 25 min.",
-        "cues": "Dough relaxes without tearing around olives."
+        "title": "Laminate Inclusions (Fold #3)",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Stretch dough gently, scatter drained olives [{olives}], cooled walnuts [{walnuts}], and minced thyme [{thyme}] evenly across the sheet, then fold and coil cleanly. Rest 30 min.",
+        "cues": "Inclusions sealed cleanly inside dough layers without tearing gluten."
       },
       {
-        "title": "Shape Bâtard",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight bâtards. Transfer to oval bannetons.",
-        "cues": "Clean outer surface with enclosed walnut pieces."
+        "title": "Bulk Fold #1 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C. After 30 min, perform gentle coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 45 min of bulk fermentation until aerated.",
+        "cues": "Aerated dough cradles inclusions with 25% rise."
+      },
+      {
+        "title": "Divide, Preshape & Shape Bâtards",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape into ovals, bench rest 25 min, then shape tight bâtards into oval bannetons.",
+        "cues": "Smooth skin enclosing olive and walnut pockets."
       },
       {
         "title": "Cold Retard",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Overnight cold retard at 4°C.",
-        "cues": "Cold firm dough."
+        "text": "Cover and refrigerate overnight at 4°C.",
+        "cues": "Cold, stable loaves."
       },
       {
-        "title": "Dutch Oven Steam Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Bake in hot Dutch oven: 20 min lid ON @ 245°C; 25 min lid OFF @ 225°C.",
-        "cues": "Purple-streaked crumb with rich herbal olive aroma."
+        "title": "Preheat Oven & heavy Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 diagonal crescent slash. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Purple-marbled crumb with roasted walnut & herbal aroma. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -1692,74 +2056,95 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Levain Build",
+        "title": "Build Ripe Levain (1:2:2)",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Build ripe levain [{levain|90g}] with active starter at 1:2:2 ratio. Use at peak.",
-        "cues": "Tripled in volume, aerated bubbles."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix bread flour [{flour_main|383g}], whole wheat flour [{flour_ww|67g}], and base water [{water_base|265g}] only. Rest 60 min covered.",
+        "text": "Mix unbleached bread flour [{flour_white}], whole wheat [{flour_ww}], and base water [{water_base}] only. Cover and rest 60 min.",
         "cues": "Smooth, extensible dough sheet."
       },
       {
         "title": "Add Levain",
-        "time": "5m",
-        "timer_seconds": 300,
-        "text": "Spread ripe levain [{levain|90g}] over dough and mix with wet hands for 3-4 minutes. Rest 25 min.",
-        "cues": "Homogeneous consistency."
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Spread ripe levain [{levain}] over dough and work in with wet hands for 3–4 min. Rest covered 25 min.",
+        "cues": "Homogeneous, streak-free consistency."
       },
       {
         "title": "Add Salt & Bassinage",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Add fine sea salt [{salt|10g}] and bassinage water [{water_bassinage|25g}]. Work in until dough is smooth.",
-        "cues": "Elasticity and surface shine."
+        "text": "Sprinkle fine sea salt [{salt}] and pour bassinage water [{water_bassinage}]. Fold and pinch until dough turns smooth and resilient.",
+        "cues": "Elasticity and clean bowl pull."
       },
       {
-        "title": "Bulk Fermentation (3 Sets Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 3 sets of stretch-and-folds spaced 45 minutes apart at 24°C–25°C.",
-        "cues": "Dough holds domed shape."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C–25°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 pieces [{piece_weight|~440g}]. Shape into loose rounds on floured bench. Rest 20 min uncovered.",
-        "cues": "Relaxed round rounds."
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Final Shape (Boule)",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Envelope fold and pull across un-floured bench to create surface tension. Place seam-up in round banneton.",
-        "cues": "Smooth tight sphere."
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "75m",
+        "timer_seconds": 4500,
+        "text": "Leave dough undisturbed covered at 24°C–25°C for the remaining 75 min of bulk fermentation until aerated.",
+        "cues": "High domed top, soft bubbles along container sides."
+      },
+      {
+        "title": "Divide, Preshape & Shape Boules",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] pieces ([{piece_weight}] each). Round loosely on floured bench, rest 20 min uncovered, then envelope-fold and pull into tight boules. Place seam-up in bannetons.",
+        "cues": "Smooth tight spheres with high surface tension."
       },
       {
         "title": "Cold Proof",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate 14-16 hours in sealed plastic bag.",
-        "cues": "Chilled, easy to score cleanly."
+        "text": "Cover bannetons in sealed bags and refrigerate 14–16 hours at 4°C.",
+        "cues": "Chilled, holds shape for crisp scoring."
       },
       {
-        "title": "Dutch Oven Steam (Lid ON)",
+        "title": "Preheat Oven & Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Score single crescent cut at 30° angle. Bake in Dutch oven @ 245°C with lid on for 20 min.",
-        "cues": "Maximum oven expansion."
+        "text": "Invert cold dough onto parchment and make 1 crescent cut at 30° angle. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
       },
       {
-        "title": "Vented Bake (Lid OFF)",
+        "title": "Finish Bake (Lid OFF) & Cool",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Remove lid, bake 25 min @ 225°C.",
-        "cues": "Golden chestnut crust, hollow resonance."
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Golden chestnut crust, hollow resonance. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -1817,60 +2202,95 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Whole Wheat Levain Build",
+        "title": "Build Whole-Grain Levain",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Prepare ripe whole wheat levain [{levain|75g}].",
-        "cues": "Bubbly, earthy whole grain scent."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Combine stoneground whole wheat [{flour_ww|213g}], bread flour [{flour_main|213g}], and base water [{water_base|280g}]. Autolyse 60 min.",
+        "text": "Combine whole wheat flour [{flour_ww}], bread flour [{flour_white}], and base water [{water_base}]. Autolyse 60 min covered.",
         "cues": "Hydrated bran, pliable matrix."
       },
       {
-        "title": "Mix Levain & Salt",
+        "title": "Mix Levain, Salt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add ripe levain [{levain|75g}], fine sea salt [{salt|10g}], and bassinage water [{water_bassinage|40g}]. Knead by hand until smooth.",
-        "cues": "Cohesive mass, salt dissolved."
+        "text": "Incorporate ripe levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Slap-and-fold or Rubaud mix until completely smooth.",
+        "cues": "Cohesive mass with dissolved salt."
       },
       {
-        "title": "Bulk Fermentation (4 Coil Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 4 gentle coil folds spaced 45 minutes apart at 25°C.",
-        "cues": "Aerated structure, domed edges."
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 25°C. After 45 min, perform gentle coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 loaves [{piece_weight|~445g}]. Preshape round; rest 20 min.",
-        "cues": "Soft rounds with relaxed gluten."
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Shape Boule or Bâtard",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight boules or bâtards. Invert into proofing baskets.",
-        "cues": "Taut skin under tension."
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle coil fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Aerated structure with domed perimeter."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each). Preshape round, rest 20 min, then shape tight boules or bâtards into proofing baskets.",
+        "cues": "Taut outer skin under tension."
       },
       {
         "title": "Cold Proof",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Cold retard overnight at 4°C.",
+        "text": "Cold retard overnight (12–16h) at 4°C.",
         "cues": "Firm chilled dough."
       },
       {
-        "title": "Bake in Combo Cooker",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Bake 20 min lid ON @ 245°C; 25 min lid OFF @ 220°C.",
-        "cues": "Rich hazelnut crust, tender open whole grain crumb."
+        "title": "Preheat Oven & cast-iron combo cooker",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place cast-iron combo cooker inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 sweeping crescent slash. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 220°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Rich hazelnut crust, tender open whole-grain crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -1934,74 +2354,109 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Cook Porridge & Cool",
+        "title": "Build Ripe Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Cook & Cool Oat Porridge",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Cook rolled oats in water and cool completely to prepare porridge [{oat_porridge|125g}].",
-        "cues": "Thick, creamy porridge at room temperature."
+        "text": "Simmer dry rolled oats [{oats_dry}] with water [{oats_water}] for 10–15 min stirring until thick and creamy ([{oat_porridge}] finished porridge). Spread on plate and cool completely to room temp.",
+        "cues": "Thick custard-like porridge, completely cool to touch."
       },
       {
         "title": "Autolyse",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Combine bread flour [{flour_main|360g}], whole wheat flour [{flour_ww|90g}], and base water [{water_base|270g}]. Autolyse 45 min.",
+        "text": "Mix bread flour [{flour_white}], whole wheat [{flour_ww}], and base water [{water_base}]. Rest 45 min covered.",
         "cues": "Shaggy dough hydrates smoothly."
       },
       {
         "title": "Add Levain",
-        "time": "5m",
-        "timer_seconds": 300,
-        "text": "Incorporate ripe levain [{levain|100g}] into dough. Rest 30 min.",
-        "cues": "Evenly mixed."
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Incorporate ripe levain [{levain}] into dough until smooth. Cover and rest 30 min.",
+        "cues": "Evenly mixed dough mass."
       },
       {
         "title": "Add Salt & Bassinage",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Add fine sea salt [{salt|10g}] and bassinage water [{water_bassinage|25g}]. Mix to full incorporation.",
+        "text": "Add fine sea salt [{salt}] and bassinage water [{water_bassinage}]. Squeeze and fold until fully absorbed.",
         "cues": "Supple, shiny dough."
       },
       {
+        "title": "Bulk Fold #1",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform coil fold #1 at 25°C to build initial dough strength; rest 30 min before laminating porridge.",
+        "cues": "Smooth gluten foundation ready to carry porridge."
+      },
+      {
         "title": "Laminate Oat Porridge (Fold #2)",
-        "time": "10m",
-        "timer_seconds": 600,
-        "text": "Laminate cooled oat porridge [{oat_porridge|125g}] into dough during fold #2.",
-        "cues": "Creamy oat swirls folded throughout."
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Spread cooled oat porridge [{oat_porridge}] evenly over stretched dough and fold carefully into layers. Rest 30 min.",
+        "cues": "Creamy oat ribbons encased inside gluten layers."
       },
       {
-        "title": "Complete Bulk Fermentation",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "2 gentle coil folds. Rest until puffy and aerated.",
-        "cues": "Voluminous, custard-like texture."
+        "title": "Bulk Fold #1 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C. After 30 min, perform gentle coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 pieces [{piece_weight|~490g}]. Preshape into loose boules. Bench rest 20 min.",
-        "cues": "Soft dough rounds relax."
+        "title": "Bulk Fold #2 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Shape & Oat Roll",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight boules. Roll damp top over raw rolled oats before placing in banneton.",
-        "cues": "Oat-encrusted top crust."
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Voluminous, custard-soft fermented mass."
+      },
+      {
+        "title": "Divide, Preshape & Oat-Coat Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] pieces ([{piece_weight}] each). Preshape loose boules, rest 20 min, shape tightly, mist top slightly, and roll in dry oats before setting seam-up in bannetons.",
+        "cues": "Even oat-encrusted top crust inside banneton."
       },
       {
         "title": "Cold Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate 14h in banneton.",
-        "cues": "Firm, chilled."
+        "text": "Refrigerate 14h in bannetons at 4°C.",
+        "cues": "Firm chilled loaves."
       },
       {
-        "title": "Dutch Oven Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Bake 20 min lid ON @ 245°C; 25 min lid OFF @ 225°C.",
-        "cues": "Toasted oat aroma, creamy custard crumb."
+        "title": "Preheat Oven & Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 diagonal crescent slash. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Toasted oat crust, ultra-creamy open crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -2065,53 +2520,81 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Levain Feeding",
+        "title": "Build Overnight-Blonde Levain",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Feed levain to produce mature levain [{levain|108g}]. Use when ripe and domed.",
-        "cues": "Bubbly, fragrant levain."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Mix white flour [{flour_main|351g}], whole wheat [{flour_ww|77g}], rye flour [{flour_rye|23g}], and warm water [{water_base|351g}]. Rest 30 min.",
-        "cues": "Rough, warm shaggy dough."
+        "text": "Mix white bread flour [{flour_white}], whole wheat [{flour_ww}], whole rye [{flour_rye}], and warm base water [{water_base}] (26°C–30°C). Rest 30 min.",
+        "cues": "Warm shaggy dough hydrated throughout."
       },
       {
-        "title": "Pincer Mix & Salt",
+        "title": "Pincer Mix Salt, Levain & Bassinage",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add mature levain [{levain|108g}], fine sea salt [{salt|11g}], and bassinage water [{water_bassinage|40g}]. Use Forkish's pincer method: cut through dough with fingers and fold.",
-        "cues": "Dough comes together smoothly."
+        "text": "Spread mature levain [{levain}] over dough, sprinkle fine sea salt [{salt}], and add bassinage water [{water_bassinage}]. Use Forkish pincer-and-fold method 5 min until cohesive.",
+        "cues": "Smooth, unified dough ball."
       },
       {
-        "title": "Overnight Ambient Bulk",
-        "time": "12h",
-        "timer_seconds": 43200,
-        "text": "Perform 3 folds in first 2 hours. Let ferment undisturbed overnight at cool room temp (18°C–20°C).",
-        "cues": "Tripled in volume, intensely airy."
+        "title": "Bulk Fold #1 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Ferment dough covered at 18°C–20°C. After 35 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Shape Seam-Down",
+        "title": "Bulk Fold #2 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Overnight Ambient Bulk Ferment",
+        "time": "10h",
+        "timer_seconds": 36000,
+        "text": "Cover tub tightly and let ferment undisturbed overnight (10–12h total from mix) at cool room temperature (18°C–20°C).",
+        "cues": "Nearly tripled in volume with lacy underside bubbles."
+      },
+      {
+        "title": "Divide & Shape Seam-Down",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Gently ease dough from tub. Divide into 2 equal loaves [{piece_weight|~530g}]. Shape into round boules. Proof in baskets seam-side DOWN (so it bakes seam-side UP!).",
-        "cues": "Aerated boules ready for natural burst."
+        "text": "Ease dough gently onto floured bench and divide into [{loaf_count}] equal loaves ([{piece_weight}] each). Shape round boules and proof in floured baskets seam-side DOWN (so seams bake UP).",
+        "cues": "Aerated boules ready for natural seam-up rupture."
       },
       {
-        "title": "Final Proof",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Proof at room temperature until puffy.",
-        "cues": "Slowly springs back when poked."
+        "title": "Preheat Dutch Oven & Final Proof",
+        "time": "180m",
+        "timer_seconds": 10800,
+        "text": "Proof at room temp for ~3–3.5 hours until finger poke dent rebounds slowly. With 50 min remaining, preheat heavy Dutch oven & lid at 245°C.",
+        "cues": "Puffy dome recovers slowly to fingertip indent; pot at 245°C."
       },
       {
-        "title": "Natural Rupture Bake",
-        "time": "50m",
-        "timer_seconds": 3000,
-        "text": "Invert directly into hot Dutch oven (seam-side UP - no scoring!). Bake 30m lid ON @ 245°C; 20m lid OFF @ 225°C.",
-        "cues": "Dramatic natural fissure opening, dark crust."
+        "title": "Score & Bake (Lid ON)",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Invert cold dough onto parchment and make NO scoring — invert gently seam-side UP so natural seams burst open. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 30 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Dramatic natural fissure opening and blistered crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -2175,46 +2658,88 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
+        "title": "Build Field-Blend Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
         "title": "Autolyse",
         "time": "35m",
         "timer_seconds": 2100,
-        "text": "Mix white flour [{flour_main|338g}], whole wheat [{flour_ww|68g}], rye flour [{flour_rye|45g}], and base water [{water_base|325g}]. Rest 35 min.",
-        "cues": "Dark shaggy mass hydrates."
+        "text": "Mix white bread flour [{flour_white}], whole wheat [{flour_ww}], whole rye [{flour_rye}], and warm base water [{water_base}]. Cover and rest 35 min.",
+        "cues": "Earthy, dark shaggy mass hydrates."
       },
       {
-        "title": "Pincer Mix",
+        "title": "Pincer Mix & Bassinage",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add ripe levain [{levain|100g}], fine sea salt [{salt|10.5g}], and bassinage water [{water_bassinage|40g}]. Work through fingers until incorporated.",
-        "cues": "Homogeneous dough mass."
+        "text": "Add ripe levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Pincer-cut and fold thoroughly for 5 min until integrated.",
+        "cues": "Homogeneous, smooth multi-grain mass."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Bulk at 24°C with 4 stretch-and-folds during the first 3 hours.",
-        "cues": "Dough increases 2.5x in volume."
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Shape & Basket Proof",
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Dough expands ~2.5x in volume."
+      },
+      {
+        "title": "Divide & Basket Shape (Seam-Down)",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Divide into 2 loaves [{piece_weight|~513g}]. Shape into round boules. Proof in cane baskets seam-side down.",
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each). Shape taut round boules and place seam-side DOWN in cane bannetons.",
         "cues": "Puffy round boules."
       },
       {
-        "title": "Proof (Ambient or Cold)",
-        "time": "3h",
+        "title": "Preheat Dutch Oven & Final Proof",
+        "time": "180m",
         "timer_seconds": 10800,
-        "text": "Proof until finger poke dent slowly recovers.",
-        "cues": "Light, aerated cushions."
+        "text": "Proof at room temp ~3 hours (or refrigerate 12h at 4°C). With 50 min to go, preheat Dutch oven & lid at 245°C.",
+        "cues": "Poke test dent springs back slowly; Dutch oven blazing hot."
       },
       {
-        "title": "Dutch Oven Bake",
-        "time": "50m",
-        "timer_seconds": 3000,
-        "text": "Invert seam-side UP into hot pot. Bake 30m lid ON @ 245°C; 20m lid OFF @ 225°C.",
-        "cues": "Deep rye caramel aroma, wild rustic bloom."
+        "title": "Score & Bake (Lid ON)",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Invert cold dough onto parchment and make NO score if proofed seam-down (or 1 bold cross cut if seam-up). Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 30 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Deep rye-caramel aroma with wild rustic bloom. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -2261,43 +2786,64 @@ const RECIPES_BOULE = [
         "title": "Autolyse",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Mix unbleached white bread flour [{flour_main|500g}] and warm water [{water_base|360g}] (35°C / 95°F). Rest 25 min.",
+        "text": "Mix unbleached white bread flour [{flour_main}] and warm water [{water_base}] (35°C / 95°F) until no dry spots remain. Rest 25 min.",
         "cues": "Warm, extensible dough."
       },
       {
         "title": "Pincer Mix Salt & Yeast",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Sprinkle fine sea salt [{salt|10.5g}] and instant dry yeast [{yeast|2g}] over dough. Pincer cut with fingers and fold 5 min.",
-        "cues": "Elastic dough sheet forms."
+        "text": "Sprinkle fine sea salt [{salt}] and instant dry yeast [{yeast}] evenly across top. Pincer-cut with fingers and fold 5 min until completely smooth.",
+        "cues": "Elastic dough ball with tight outer skin."
       },
       {
-        "title": "Bulk Fermentation (2 Folds)",
-        "time": "5h",
-        "timer_seconds": 18000,
-        "text": "Perform 2 folds in the first 90 minutes. Rest undisturbed until tripled in volume.",
-        "cues": "Giant airy dough with domes."
-      },
-      {
-        "title": "Shape Round Boule",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Gently shape into 2 round boules [{piece_weight|~436g}]. Place seam-side DOWN in floured proofing baskets.",
-        "cues": "Light handling to save internal bubbles."
-      },
-      {
-        "title": "Final Proof",
-        "time": "75m",
-        "timer_seconds": 4500,
-        "text": "Proof at room temperature for 1 to 1.25 hours.",
-        "cues": "Puffy, springs back slowly."
-      },
-      {
-        "title": "Dutch Oven Bake",
+        "title": "Bulk Fold #1 of 2",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Invert seam-side UP into scorching Dutch oven. Bake 30m lid ON @ 245°C; 15m lid OFF @ 225°C.",
-        "cues": "Craggy natural crevices, ultra-crispy blistered crust."
+        "text": "Ferment dough covered at 24°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 2",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "210m",
+        "timer_seconds": 12600,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 210 min of bulk fermentation until aerated.",
+        "cues": "Tripled in volume with giant dome and bubbly surface."
+      },
+      {
+        "title": "Divide & Shape Boules",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Ease gently onto floured bench, divide into [{loaf_count}] equal loaves ([{piece_weight}] each), shape softly into round boules, and place seam-side DOWN in floured bannetons.",
+        "cues": "Gentle handling preserves airy honeycomb bubbles."
+      },
+      {
+        "title": "Preheat Dutch Oven & Final Proof",
+        "time": "70m",
+        "timer_seconds": 4200,
+        "text": "FIRST, start preheating Dutch oven & lid at 245°C (takes 50–60 min). Meanwhile, proof boules at room temp for 60–75 min until puffy.",
+        "cues": "Dough springs back slowly from fingertip; pot reaches 245°C."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Invert cold dough onto parchment and make seam-side UP natural rupture (no slash needed). Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 30 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 15 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Craggy golden crevices and shatteringly crisp blistered crust. Cool 45 min."
       }
     ],
     "leavening": "yeast"
@@ -2355,53 +2901,88 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Levain Preparation",
+        "title": "Build Liquid Levain (100% Hydr)",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Prepare mature liquid levain [{levain|100g}] at 100% hydration.",
-        "cues": "Peak fermentation, buoyant."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Mix bread flour [{flour_main|383g}], whole wheat [{flour_ww|67g}], and base water [{water_base|270g}] to a shaggy mass. Autolyse 40 min.",
-        "cues": "Hydrated flour mass."
+        "text": "Mix unbleached bread flour [{flour_white}], whole wheat [{flour_ww}], and base water [{water_base}] into a shaggy mass. Autolyse 40 min covered.",
+        "cues": "Hydrated, cohesive flour mass."
       },
       {
-        "title": "Mix & Bassinage",
+        "title": "Mix Levain, Salt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add levain [{levain|100g}], fine sea salt [{salt|10g}], and bassinage water [{water_bassinage|40g}]. Mix on medium speed to medium gluten development.",
+        "text": "Add liquid levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Mix on medium or Rubaud-fold to medium gluten development.",
         "cues": "Smooth, extensible dough sheet."
       },
       {
-        "title": "Bulk Fermentation (3 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 3 four-edge folds at 45 min intervals. Check for full gluten development.",
-        "cues": "Holds high domed shape in bowl."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform four-edge fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Final Shape",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 portions [{piece_weight|~435g}]. Preshape into boules; rest 20 min. Final shape into tight spheres with continuous surface tension.",
-        "cues": "Seamless sphere with taut skin."
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform four-edge fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Final Proof",
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform four-edge fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "75m",
+        "timer_seconds": 4500,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 75 min of bulk fermentation until aerated.",
+        "cues": "Holds tall domed shape with smooth skin."
+      },
+      {
+        "title": "Divide, Preshape & Shape Spheres",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape rounds, bench rest 20 min, then shape into tight spheres and transfer seam-up into rice-floured bannetons.",
+        "cues": "Seamless boules with high surface tension."
+      },
+      {
+        "title": "Cold Proof",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Proof in rice-floured banneton in refrigerator at 4°C.",
+        "text": "Cover and refrigerate overnight (12–16h) at 4°C.",
         "cues": "Chilled, firm dough."
       },
       {
-        "title": "Score & Combo Cooker Bake",
-        "time": "42m",
-        "timer_seconds": 2520,
-        "text": "Score box or crescent cut 10mm deep. Bake in combo cooker @ 245°C with lid on for 22 min; remove lid and bake @ 220°C for 20 min.",
-        "cues": "Majestic ear opening, dark blistered crust."
+        "title": "Preheat Oven & cast-iron combo cooker",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place cast-iron combo cooker inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make box or crescent cut 10mm deep. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 220°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Majestic ear opening with dark blistered crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -2459,46 +3040,74 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Prepare Stiff Starter",
+        "title": "Prepare Stiff Levain (60% Hydr)",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Feed stiff levain [{levain|100g}] with stoneground flour. Ferment at 22°C.",
-        "cues": "Dense, domed, lactic aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (60% stiff hydration) to yield [{levain}] of active levain. Ferment at 22°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
-        "title": "Fraisage (Hand Smearing)",
+        "title": "Fraisage (Hand Smearing) & Bassinage",
         "time": "12m",
         "timer_seconds": 720,
-        "text": "Combine stoneground T80 flour [{flour_main|350g}], white bread flour [{flour_white|90g}], spring water [{water_base|280g}], coarse Guérande salt [{salt|10g}], and stiff levain [{levain|100g}]. Work with heels of hands against bench (fraisage). Add bassinage water [{water_bassinage|20g}] if dough is stiff.",
-        "cues": "Smooth, completely homogeneous paste."
+        "text": "Combine stoneground T80 flour [{flour_t80}], white bread flour [{flour_white}], spring base water [{water_base}], coarse Guérande salt [{salt}], and stiff levain [{levain}]. Smear firmly across bench (fraisage), adding bassinage water [{water_bassinage}] until homogeneous.",
+        "cues": "Smooth, dense aromatic paste with zero unmixed starter lumps."
       },
       {
-        "title": "Pointage (Ambient Bulk)",
-        "time": "4h",
-        "timer_seconds": 14400,
-        "text": "Bulk at 21°C–22°C. Turn every 60 min for first 3 hours.",
-        "cues": "Slow swelling, distinct lactic tang."
+        "title": "Bulk Fold #1 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Ferment dough covered at 21°C–22°C. After 60 min, perform bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Boule Shaping for Large Miche",
+        "title": "Bulk Fold #2 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 21°C–22°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Slow swelling with gentle lactic tang."
+      },
+      {
+        "title": "Divide & Shape Large Miche",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Divide into 2 loaves [{piece_weight|~475g}] (or shape as 1 large miche [{total_dough|~950g}]). Place seam-side UP in large linen-lined wicker basket.",
-        "cues": "Large round boule with taut skin."
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each) — or keep whole as 1 grand master miche ([{total_dough}]). Round tightly and set seam-side UP in large linen-lined wicker baskets.",
+        "cues": "Round tight boule with heavy rustic heft."
       },
       {
-        "title": "Final Proof",
-        "time": "2h",
+        "title": "Preheat Hearth Stone & Final Proof",
+        "time": "120m",
         "timer_seconds": 7200,
-        "text": "Proof at room temperature in basket.",
-        "cues": "Aerated and soft."
+        "text": "Proof at room temp ~2 hours until aerated. With 60 min remaining, preheat baking stone/steel to 240°C with an empty metal steam pan below.",
+        "cues": "Soft buoyant bounce; hearth stone blazing hot at 240°C."
       },
       {
-        "title": "Signature 'P' Slash & Hearth Bake",
-        "time": "55m",
-        "timer_seconds": 3300,
-        "text": "Score signature Poilâne 'P' or cross. Bake on baking stone with steam: 30 min @ 240°C, then 25 min @ 215°C.",
-        "cues": "Robust charred blisters, complex sourdough flavor."
+        "title": "Score & Steam Bake",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Roll baguettes gently onto floured peel or parchment and make signature Poilâne \"P\" or deep cross slash. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 30 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 215°C, and bake 25 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -2556,53 +3165,74 @@ const RECIPES_BOULE = [
     ],
     "steps": [
       {
-        "title": "Starter Feeding",
+        "title": "Feed Lower-Hydration Starter (75%)",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Feed starter [{levain|100g}] at slightly lower hydration (75%) to stimulate heterofermentative bacteria.",
-        "cues": "Sharp acetic, tangy aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (75% tangy hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
-        "title": "Mix & Knead",
+        "title": "Mix, Salt & Bassinage Knead",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Combine bread flour [{flour_main|400g}], whole wheat [{flour_ww|50g}], base water [{water_base|270g}], starter [{levain|100g}], fine sea salt [{salt|10g}], and bassinage water [{water_bassinage|20g}]. Knead 6-8 minutes.",
+        "text": "Combine bread flour [{flour_white}], whole wheat [{flour_ww}], base water [{water_base}], active starter [{levain}], and fine sea salt [{salt}]. Knead 6–8 min while working in bassinage water [{water_bassinage}].",
         "cues": "Smooth, resilient dough."
       },
       {
-        "title": "Warm Start",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "Bulk at 24°C for 2 hours with 2 folds.",
-        "cues": "Fermentation awakens."
-      },
-      {
-        "title": "Extended Cold Bulk Retard",
-        "time": "24h",
-        "timer_seconds": 86400,
-        "text": "Transfer covered container to cold refrigerator (3°C / 37°F) for full 24 hours.",
-        "cues": "Strong acetic acid development."
-      },
-      {
-        "title": "Preshape & Shape Cold",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 loaves [{piece_weight|~475g}]. Shape directly from fridge into round boules. Invert into bannetons.",
-        "cues": "Cold firm dough shapes cleanly."
-      },
-      {
-        "title": "Final Warm Proof",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Proof at room temperature until buoyant.",
-        "cues": "Marshmallow feel, buoyant poke."
-      },
-      {
-        "title": "Score & Dutch Oven Bake",
+        "title": "Bulk Fold #1 of 2",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Deep crescent score. Bake 20 min lid ON @ 245°C; 25 min lid OFF @ 225°C.",
-        "cues": "Intense San Francisco sour flavor profile with blisters."
+        "text": "Ferment dough covered at 24°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 2",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Fermentation visibly awakens before cold retard."
+      },
+      {
+        "title": "Extended 24h Cold Bulk Retard",
+        "time": "24h",
+        "timer_seconds": 86400,
+        "text": "Cover container tightly and refrigerate at 3°C (37°F) for a full 24 hours to build classic San Francisco tang.",
+        "cues": "Strong acetic tang, firm chilled dough."
+      },
+      {
+        "title": "Divide & Shape Cold",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Divide cold dough directly from fridge into [{loaf_count}] loaves ([{piece_weight}] each). Shape tightly into round boules and invert seam-up into floured bannetons.",
+        "cues": "Cold dough shapes cleanly with taut skin."
+      },
+      {
+        "title": "Preheat Dutch Oven & Final Warm Proof",
+        "time": "180m",
+        "timer_seconds": 10800,
+        "text": "Proof at warm room temp ~3 hours until buoyant and puffed. With 50 min remaining, preheat Dutch oven & lid at 245°C.",
+        "cues": "Marshmallow feel, slow finger rebound; pot at 245°C."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make deep crescent score. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Intense SF sour profile with dark blistered crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -2672,74 +3302,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Toasted Corn Prep",
+        "title": "Build Overnight Poolish",
+        "time": "12h",
+        "timer_seconds": 43200,
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 18°C–20°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
+      },
+      {
+        "title": "Build Liquid Levain (100% Hydr)",
+        "time": "4h",
+        "timer_seconds": 14400,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Toast Corn Flour & Cool",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Toast finely milled corn flour [{corn_flour|11.3g}] in a 175°C (350°F) oven for 20 minutes until golden brown. Cool completely.",
-        "cues": "Rich hazelnut aroma."
+        "text": "Toast finely milled corn flour [{corn_flour}] at 175°C (350°F) for 20 min until golden brown and fragrant. Cool completely.",
+        "cues": "Rich toasted hazelnut aroma, cool to touch."
       },
       {
         "title": "Autolyse",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Combine bread flour [{flour_main|409g}], toasted corn flour [{corn_flour|11.3g}], base water [{water_base|229g}], poolish [{poolish|75g}], and liquid levain [{levain|108g}]. Rest 30 min covered.",
-        "cues": "Shaggy dough mass."
+        "text": "Combine bread flour [{flour_main}], toasted corn flour [{corn_flour}], base water [{water_base}], poolish [{poolish}], and liquid levain [{levain}]. Rest 30 min covered.",
+        "cues": "Rough shaggy mass, zero dry flour."
       },
       {
         "title": "Mix & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add fine salt [{salt|10g}], instant yeast [{yeast|2.5g}], and bassinage water [{water_bassinage|32.5g}]. Mix gently until water is completely absorbed and dough pulls away from bowl.",
-        "cues": "Smooth, elastic sheet."
+        "text": "Add fine salt [{salt}], instant dry yeast [{yeast}], and bassinage water [{water_bassinage}]. Mix gently until water is completely emulsified and dough pulls away from bowl.",
+        "cues": "Smooth elastic gluten sheet."
       },
       {
-        "title": "Bulk Fermentation (Fold 1)",
+        "title": "Bulk Fold #1 of 3",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Bulk ferment at 21°C. Perform a 4-edge stretch and fold.",
-        "cues": "Gluten resistance increases."
+        "text": "Ferment dough covered at 21°C. After 45 min, perform 4-edge stretch and fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Bulk Fermentation (Fold 2)",
+        "title": "Bulk Fold #2 of 3",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Perform second stretch and fold. Dough will feel lighter and hold shape.",
-        "cues": "Surface blister development."
+        "text": "Perform 4-edge stretch and fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Bulk Fermentation (Fold 3)",
+        "title": "Bulk Fold #3 of 3",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Perform final gentle coil fold. Rest remaining bulk time.",
-        "cues": "Aerated by ~35%."
+        "text": "Perform 4-edge stretch and fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Preshape into Cylinders",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 3 portions [{piece_weight|~320g}]. Gently letter fold into loose cylinders. Bench rest 20 min covered.",
-        "cues": "Dough relaxes for elongation."
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 21°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Aerated by ~35% with domed top."
       },
       {
-        "title": "Final Shaping",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Fold top down 1/3, bottom up 1/3, seal seam with palm heel, roll out to 36cm with pointed tips.",
-        "cues": "Taut gluten skin."
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Letter-fold into cylinders, bench rest 20 min, then roll out to 36 cm with pointed tips and place seam-up in floured couche.",
+        "cues": "Taut gluten skin and even cylinder thickness."
       },
       {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof seam-side UP in floured linen couche at 21°C.",
-        "cues": "Buoyant and airy."
+        "text": "FIRST, preheat oven to 240°C with baking stone and steam pan (50–60 min). Meanwhile, proof baguettes seam-side UP in floured couche at 21°C for 50–60 min.",
+        "cues": "Buoyant marshmallow feel; stone fully heat-soaked."
       },
       {
         "title": "Score & Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "5 cuts at 25° angle. Bake on stone @ 240°C with steam for 10 min. Vent oven completely; bake 15 min dry at 230°C.",
-        "cues": "Crisp ears, golden blisters."
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 overlapping slashes at 25° angle. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "hybrid"
@@ -2788,67 +3439,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Young Levain Build",
+        "title": "Build Young Levain (1:2.5:2.5)",
         "time": "4h",
         "timer_seconds": 14400,
-        "text": "Feed levain at 1:2.5:2.5 ratio with bread flour to produce mature levain [{levain|100g}]. Use when bubbly, domed, and sweet.",
-        "cues": "Bubbly, passes float test."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Mix bread flour [{flour_main|450g}] and base water [{water_base|260g}] only. Rest 45 min covered.",
+        "text": "Mix bread flour [{flour_main}] and base water [{water_base}] only. Rest 45 min covered.",
         "cues": "Extensible dough matrix."
       },
       {
-        "title": "Mix Levain & Bassinage",
+        "title": "Mix Levain, Salt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Incorporate liquid levain [{levain|100g}], fine sea salt [{salt|10g}], and bassinage water [{water_bassinage|50g}]. Work until water is fully absorbed.",
-        "cues": "Smooth cohesive paste."
+        "text": "Incorporate liquid levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Work until water is fully absorbed.",
+        "cues": "Smooth, glossy cohesive dough."
       },
       {
-        "title": "Bulk Fermentation (4 Coil Folds)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Perform 4 sets of coil folds at 24°C spaced 45 min apart.",
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 30 min of bulk fermentation until aerated.",
         "cues": "Pillowy aerated structure."
       },
       {
         "title": "Cold Retard (Pointage au Bac)",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Place bulk tub in refrigerator at 4°C overnight.",
-        "cues": "Firm chilled mass."
+        "text": "Place covered bulk tub in refrigerator at 4°C overnight (12–16h).",
+        "cues": "Firm chilled dough mass."
       },
       {
-        "title": "Divide & Preshape Cold",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide cold into 3 portions [{piece_weight|~315g}]. Letter fold loosely; rest 20 min.",
-        "cues": "Cold firm dough handles easily."
+        "title": "Divide, Preshape & Elongate",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide cold into [{loaf_count}] portions ([{piece_weight}] each). Letter-fold loosely, rest 20 min, then roll gently to 36 cm and set seam-up in floured couche.",
+        "cues": "Cold dough handles easily with sharp tapered tips."
       },
       {
-        "title": "Final Elongation",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Roll out gently to 36cm on couche cloth.",
-        "cues": "Taut skin with pointed ends."
-      },
-      {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof seam-side UP at 23°C for 60 min.",
-        "cues": "Marshmallow bounce."
+        "text": "FIRST, preheat oven to 245°C with stone and steam tray (50–60 min). Meanwhile, proof baguettes seam-side UP at 23°C for 60 min.",
+        "cues": "Marshmallow bounce; stone blazing hot."
       },
       {
-        "title": "Steam Bake & Vent",
-        "time": "26m",
-        "timer_seconds": 1560,
-        "text": "5 slashes at 20° angle. Bake @ 245°C with steam 10 min, vent 16 min.",
-        "cues": "Blistered reddish-brown crust."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 slashes at 20° angle. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "16m",
+        "timer_seconds": 960,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 16 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -2903,53 +3582,88 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Levain Feeding",
+        "title": "Build Liquid Levain (100% Hydr)",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Feed levain to produce ripe levain [{levain|90g}] and ferment at 24°C until domed.",
-        "cues": "Bubbly, sweet lactic aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Mix bread flour [{flour_main|382.5g}], whole wheat flour [{flour_ww|67.5g}], and base water [{water_base|270g}]. Autolyse 40 min.",
+        "text": "Mix bread flour [{flour_white}], whole wheat [{flour_ww}], and base water [{water_base}]. Autolyse 40 min covered.",
         "cues": "Hydrated flour mass."
       },
       {
-        "title": "Mix & Bassinage",
+        "title": "Mix Levain, Salt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add levain [{levain|90g}], fine sea salt [{salt|9g}], and bassinage water [{water_bassinage|36g}]. Mix to medium development.",
-        "cues": "Smooth, extensible sheet."
+        "text": "Add levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Mix to medium development.",
+        "cues": "Smooth, extensible gluten sheet."
       },
       {
-        "title": "Bulk Fermentation (3 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 3 four-edge folds at 45 min intervals.",
-        "cues": "Dough holds high domed shape."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform four-edge fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Final Shape",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 portions [{piece_weight|~428g}]. Preshape round; rest 20 min. Final shape into tight spheres.",
-        "cues": "Seamless sphere with taut skin."
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform four-edge fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform four-edge fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Dough holds tall domed shape."
+      },
+      {
+        "title": "Divide, Preshape & Shape Spheres",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape rounds, bench rest 20 min, then shape tight spheres into rice-floured bannetons.",
+        "cues": "Seamless boules with taut skin."
       },
       {
         "title": "Banneton Cold Retard",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Proof in rice-floured banneton in refrigerator at 4°C.",
+        "text": "Cover bannetons and proof overnight (12–16h) in refrigerator at 4°C.",
         "cues": "Firm chilled dough."
       },
       {
-        "title": "Combo Cooker Bake",
-        "time": "42m",
-        "timer_seconds": 2520,
-        "text": "Score single crescent cut. Bake in combo cooker @ 245°C lid ON for 22 min; lid OFF for 20 min.",
-        "cues": "Pronounced ear, golden blisters."
+        "title": "Preheat Oven & cast-iron combo cooker",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place cast-iron combo cooker inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make 1 single crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 220°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Pronounced ear, golden blistered crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -2998,46 +3712,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Warm Autolyse",
+        "title": "Build Whole-Wheat Liquid Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Warm Autolyse (30°C)",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix stoneground whole wheat flour [{flour_main|394g}] with warm water [{water_base|288g}] (30°C). Rest 60 min.",
-        "cues": "Bran softens, pliable mass."
+        "text": "Mix stoneground whole wheat [{flour_ww}] with warm base water [{water_base}] (30°C). Cover and rest 60 min.",
+        "cues": "Coarse bran softens, pliable mass."
       },
       {
-        "title": "Incorporate Levain & Salt",
+        "title": "Incorporate Levain, Salt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add whole wheat levain [{levain|112.5g}], fine sea salt [{salt|9.5g}], and bassinage water [{water_bassinage|45g}]. Knead gently 6 min.",
-        "cues": "Supple whole wheat matrix."
+        "text": "Add whole wheat levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Knead gently 6 min until homogeneous.",
+        "cues": "Supple whole-wheat gluten matrix."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 4 gentle folds at 25°C.",
-        "cues": "Aerated and lighter."
+        "title": "Bulk Fold #1 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Ferment dough covered at 25°C. After 40 min, perform gentle fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Shape",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 loaves [{piece_weight|~425g}]. Preshape round; rest 20 min. Final shape into tight boules.",
+        "title": "Bulk Fold #2 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 45 min of bulk fermentation until aerated.",
+        "cues": "Aerated, noticeably lighter whole-grain mass."
+      },
+      {
+        "title": "Divide, Preshape & Shape Boules",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each). Preshape rounds, rest 20 min, then shape into tight boules and set in bannetons.",
         "cues": "Tight surface tension."
       },
       {
         "title": "Cold Retard",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Refrigerate 12h in banneton at 4°C.",
+        "text": "Refrigerate 12h in bannetons at 4°C.",
         "cues": "Cold firm dough."
       },
       {
-        "title": "Dutch Oven Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Bake in hot pot: 22 min lid ON @ 245°C; 23 min lid OFF @ 225°C.",
-        "cues": "Nutty roasted whole wheat crust."
+        "title": "Preheat Oven & heavy Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make 1 bold diagonal slash. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "23m",
+        "timer_seconds": 1380,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 23 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Nutty roasted whole-wheat crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -3098,46 +3861,116 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
+        "title": "Build High-Percentage Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Toast Wheat Bran & Cool",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Toast wheat bran [{wheat_bran}] at 175°C (or in dry skillet) for 6–8 min until nutty and aromatic. Cool completely.",
+        "cues": "Warm cereal fragrance, cooled before mixing."
+      },
+      {
         "title": "Autolyse",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Combine bread flour [{flour_main|480g}] and base water [{water_base|315g}]. Autolyse at room temp 30 min.",
+        "text": "Combine bread flour [{flour_main}] and base water [{water_base}]. Rest 30 min covered.",
         "cues": "Extensible shaggy mass."
       },
       {
-        "title": "Mix Levain & Salt",
+        "title": "Mix Levain, Bran, Malt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add liquid levain [{levain|195g}], fine salt [{salt|10g}], wheat bran [{wheat_bran|10g}], diastatic malt [{malt|1g}], and bassinage water [{water_bassinage|28g}]. Mix by hand or machine to low-medium development.",
-        "cues": "Cohesive, glossy dough."
+        "text": "Add liquid levain [{levain}], fine sea salt [{salt}], cooled toasted wheat bran [{wheat_bran}], diastatic malt [{malt}], and bassinage water [{water_bassinage}]. Mix to low-medium gluten development.",
+        "cues": "Cohesive, speckled glossy dough."
       },
       {
-        "title": "Bulk Fermentation (6 Folds)",
-        "time": "4h",
-        "timer_seconds": 14400,
-        "text": "Ferment at 24°C for 4 hours total. Perform 6 four-edge folds: 1 fold every 30 minutes after the first hour. Rest 30 min after final fold.",
-        "cues": "Very bubbly and buoyant."
+        "title": "Bulk Fold #1 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 24°C. After 30 min, perform four-edge fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Shape",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 portions [{piece_weight|~520g}]. Preshape round; rest 20 min. Final shape into tight boules or bâtards.",
-        "cues": "Taut skin under tension."
+        "title": "Bulk Fold #2 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform four-edge fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform four-edge fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform four-edge fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #5 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform four-edge fold #5 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #6 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform four-edge fold #6 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Very bubbly, buoyant 4h bulk development."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape round, rest 20 min, and shape tightly into boules or bâtards in bannetons.",
+        "cues": "Taut outer skin."
       },
       {
         "title": "Cold Retard Proof",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Transfer bannetons into plastic bags and refrigerate overnight at 4°C.",
-        "cues": "Chilled, holding form."
+        "text": "Seal bannetons inside bags and refrigerate overnight at 4°C.",
+        "cues": "Chilled, holding crisp contour."
       },
       {
-        "title": "Dutch Oven Steam Bake",
-        "time": "44m",
-        "timer_seconds": 2640,
-        "text": "Score 10mm deep crescent cut. Bake in Dutch oven: 22 min @ 245°C lid ON; 22 min @ 225°C lid OFF.",
-        "cues": "Singed ears, blistered crust, open crumb."
+        "title": "Preheat Oven & Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place Dutch oven & lid inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make 10mm deep crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 22 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Singed ears, blistered crust, open crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -3204,53 +4037,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Autolyse",
+        "title": "Build Liquid Levain (100% Hydr)",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Autolyse with Vital Gluten & Polydextrose",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Combine bread flour [{flour_main|465g}], vital wheat gluten [{vital_gluten|14g}], polydextrose [{polydextrose|5g}], and base water [{water_base|305g}]. Autolyse 30 min.",
-        "cues": "Strong gluten matrix begins formation."
+        "text": "Whisk bread flour [{flour_main}], vital wheat gluten [{vital_gluten}], and polydextrose [{polydextrose}] thoroughly, then mix with base water [{water_base}]. Autolyse 30 min.",
+        "cues": "High-strength gluten matrix forms cleanly."
       },
       {
-        "title": "Mix Levain & Bassinage",
+        "title": "Mix Levain, Malt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add liquid levain [{levain|188g}], fine salt [{salt|10g}], diastatic malt [{malt|1g}], and bassinage water [{water_bassinage|29g}]. Mix to full development.",
-        "cues": "Very smooth, translucent windowpane."
+        "text": "Add liquid levain [{levain}], fine sea salt [{salt}], diastatic malt [{malt}], and bassinage water [{water_bassinage}]. Mix to full windowpane development.",
+        "cues": "Very smooth, translucent windowpane without tearing."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Ferment at 25°C for 3.5 hours with 4 four-edge folds spaced 40 min apart.",
-        "cues": "High dome, pillowy volume."
+        "title": "Bulk Fold #1 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Ferment dough covered at 25°C. After 40 min, perform four-edge fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Divide & Preshape",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 loaves [{piece_weight|~509g}]. Preshape round. Rest 20 min.",
-        "cues": "Smooth skin, relaxed gluten."
+        "title": "Bulk Fold #2 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform four-edge fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Final Shape & Banneton",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight boules; place in rice-floured bannetons.",
+        "title": "Bulk Fold #3 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform four-edge fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform four-edge fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 50 min of bulk fermentation until aerated.",
+        "cues": "High dome with pillowy aeration."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each). Preshape round, rest 20 min, then shape tight boules into rice-floured bannetons.",
         "cues": "High surface tension."
       },
       {
         "title": "Cold Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Proof at 4°C overnight.",
-        "cues": "Firm, ready for crisp scoring."
+        "text": "Proof covered at 4°C overnight.",
+        "cues": "Firm chilled dough."
       },
       {
-        "title": "Dutch Oven Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Score cross or crescent. Bake @ 245°C lid ON 22 min; lid OFF 23 min @ 225°C.",
-        "cues": "Maximized volume and airy open crumb."
+        "title": "Preheat Oven & Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place Dutch oven & lid inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make 1 cross or crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "23m",
+        "timer_seconds": 1380,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 23 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Maximized oven spring and ultra-airy open crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -3317,46 +4192,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Autolyse",
+        "title": "Build Country Liquid Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Multi-Grain Autolyse",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Mix high-gluten flour [{flour_main|345g}], whole wheat [{flour_ww|85g}], dark rye [{flour_rye|85g}], diastatic malt [{malt|2.4g}], and base water [{water_base|295g}]. Autolyse 30 min.",
-        "cues": "Rustic multi-grain mass hydrates."
+        "text": "Mix high-gluten flour [{flour_white}], whole wheat [{flour_ww}], dark rye [{flour_rye}], diastatic malt [{malt}], and base water [{water_base}]. Autolyse 30 min covered.",
+        "cues": "Rustic multi-grain mass hydrates evenly."
       },
       {
-        "title": "Mix Levain & Salt",
+        "title": "Mix Levain, Salt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add liquid levain [{levain|140g}], fine salt [{salt|11g}], and bassinage water [{water_bassinage|47g}]. Mix to medium development.",
-        "cues": "Supple dough, slight rye stickiness."
+        "text": "Add liquid levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Mix to medium development.",
+        "cues": "Supple dough with light rye tack."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Ferment at 24°C. Perform 4 sets of four-edge folds spaced 45 min apart.",
-        "cues": "Light aerated multi-grain dough."
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform four-edge fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Shape",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 portions [{piece_weight|~505g}]. Preshape round. Rest 20 min. Shape into round boules.",
-        "cues": "Round balls with smooth skin."
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform four-edge fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Proof in Bannetons",
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform four-edge fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform four-edge fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Aerated multi-grain dome."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape round, rest 20 min, shape tightly into boules, and place in floured bannetons.",
+        "cues": "Round loaves with smooth outer skin."
+      },
+      {
+        "title": "Banneton Cold Proof",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Proof in round bannetons overnight in refrigerator at 4°C.",
+        "text": "Proof covered overnight in refrigerator at 4°C.",
         "cues": "Cold firm dough."
       },
       {
-        "title": "Dutch Oven Hearth Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Score box or cross pattern. Bake @ 245°C lid ON 25 min; lid OFF 20 min @ 220°C.",
-        "cues": "Deep rye caramel crust, open moist crumb."
+        "title": "Preheat Oven & Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place Dutch oven & lid inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Invert cold dough onto parchment and make box or cross pattern. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 25 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 220°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Deep rye caramel crust and moist open crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -3405,53 +4329,109 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Starter Refreshment",
+        "title": "Build Active Liquid Levain",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Feed levain to produce mature levain [{levain|96g}].",
-        "cues": "Highly active, bubbly."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
-        "title": "Autolyse",
-        "time": "60m",
-        "timer_seconds": 3600,
-        "text": "Mix high-gluten flour [{flour_main|450g}], toasted bran [{wheat_bran|20g}], and chilled water [{water_base|407g}] (15°C). Autolyse 60 min.",
-        "cues": "Very wet dough slowly gains cohesion."
-      },
-      {
-        "title": "Rubaud Mixing",
+        "title": "Toast Bran & Cool",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add liquid levain [{levain|96g}] and fine sea salt [{salt|11.3g}]. Perform Rubaud mixing for 8-10 minutes to whip air into high-hydration matrix.",
-        "cues": "Slick dough transforms into glossy, cohesive batter."
+        "text": "Toast wheat/oat bran [{wheat_bran}] at 175°C for 6–8 min until aromatic; cool completely.",
+        "cues": "Toasted nutty aroma."
       },
       {
-        "title": "Bulk Fermentation (5 Coil Folds)",
-        "time": "4h",
-        "timer_seconds": 14400,
-        "text": "Ferment at 24°C. Perform 5 gentle coil folds every 40 min with wet hands.",
-        "cues": "Structure builds, dough begins holding high dome."
+        "title": "Chilled-Water Autolyse (15°C)",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Mix high-gluten flour [{flour_main}], cooled toasted bran [{wheat_bran}], and chilled water [{water_base}] (15°C). Autolyse 60 min.",
+        "cues": "Very wet batter-like dough slowly gains cohesion."
+      },
+      {
+        "title": "Rubaud Aeration Mix",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Add liquid levain [{levain}] and fine sea salt [{salt}]. Whip using Rubaud scooping for 8–10 min until dough turns glossy and pulls strands cleanly.",
+        "cues": "Slick mass transforms into glossy, elastic, cohesive matrix."
+      },
+      {
+        "title": "Bulk Fold #1 of 5",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Ferment dough covered at 24°C. After 40 min, perform gentle coil fold (wet hands) #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 5",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle coil fold (wet hands) #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 5",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle coil fold (wet hands) #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 5",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle coil fold (wet hands) #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #5 of 5",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform gentle coil fold (wet hands) #5 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 40 min of bulk fermentation until aerated.",
+        "cues": "Dough holds tall dome despite 90% hydration."
       },
       {
         "title": "Divide & Gentle Shape",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Divide cold into 2 portions [{piece_weight|~492g}]. Handle gently with wet hands; shape into boules with bench knife.",
-        "cues": "Handle like a water balloon; do not degas."
+        "text": "Divide carefully into [{loaf_count}] portions ([{piece_weight}] each). Gently cradle with wet hands and bench knife into round boules inside well-floured bannetons.",
+        "cues": "Handle like water balloons without popping internal gas."
       },
       {
         "title": "Cold Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Proof in well-floured bannetons overnight at 3°C–4°C.",
-        "cues": "Cold firm surface."
+        "text": "Proof in bannetons overnight at 3°C–4°C.",
+        "cues": "Cold, stabilized surface."
       },
       {
-        "title": "Dutch Oven Blast Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Invert directly into scorching Dutch oven. Single fast slash. Bake 25 min lid ON @ 250°C; 20 min lid OFF @ 225°C.",
-        "cues": "Giant custard-like alveoli, paper-thin blistered crust."
+        "title": "Preheat Oven & heavy Dutch oven",
+        "time": "55m",
+        "timer_seconds": 3300,
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 55–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Invert cold dough onto parchment and make 1 fast confident slash. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 25 min at 250°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Giant custard-like alveoli and paper-thin blistered crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -3500,53 +4480,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Levain Feeding",
+        "title": "Build Liquid Levain (100% Hydr)",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Feed levain to produce mature liquid levain [{levain|125g}].",
-        "cues": "Sweet, lactic aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Combine artisan bread flour [{flour_main|250g}], ancient grain blend [{ancient_grains|250g}], and warm water [{water_base|370g}]. Autolyse 45 min.",
-        "cues": "Rich earthy grain aroma."
+        "text": "Combine artisan bread flour [{flour_white}], ancient grain blend [{ancient_grains}], and warm water [{water_base}] (26°C). Rest 45 min covered.",
+        "cues": "Earthy spelt & buckwheat fragrance."
       },
       {
         "title": "Incorporate Levain & Salt",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Incorporate liquid levain [{levain|125g}] and fine sea salt [{salt|10.5g}]. Squeeze and fold to incorporate.",
-        "cues": "Dough becomes cohesive."
+        "text": "Spread liquid levain [{levain}] and fine sea salt [{salt}] over dough. Squeeze and fold gently until completely incorporated.",
+        "cues": "Soft, cohesive multi-grain mass."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 4 gentle folds spaced 45 min apart at 25°C.",
-        "cues": "Aerated, soft texture."
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 25°C. After 45 min, perform gentle fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Shape",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 portions [{piece_weight|~503g}]. Preshape gently. Bench rest 20 min. Final shape into boules.",
-        "cues": "Gentle handling preserves tender ancient grain structure."
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Aerated, tender texture."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape gently, rest 20 min, then shape cleanly into boules in floured bannetons.",
+        "cues": "Gentle shaping protects fragile ancient-grain gluten."
       },
       {
         "title": "Cold Retard",
         "time": "12h",
         "timer_seconds": 43200,
         "text": "Proof in bannetons overnight at 4°C.",
-        "cues": "Cold firm dough."
+        "cues": "Firm chilled dough."
       },
       {
-        "title": "Combo Cooker Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Score single crescent cut. Bake @ 245°C lid ON 22 min; lid OFF 23 min @ 220°C.",
-        "cues": "Deep rustic grain flavor with complex caramelized crust."
+        "title": "Preheat Oven & cast-iron combo cooker",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place cast-iron combo cooker inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make 1 sweeping crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "23m",
+        "timer_seconds": 1380,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 220°C, and bake uncovered 23 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Deep rustic grain flavor and caramelized crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -3598,64 +4620,85 @@ const OG_RECIPES = [
         "title": "Reserve Salt & Water",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Stir fine salt [{salt|12g}] into reserved water [{water_reserved|20g}] and set aside.",
-        "cues": "Salt crystals dissolve into clear solution."
+        "text": "Stir fine salt [{salt}] into reserved water [{water_reserved}] until dissolved ([{salt_solution}] brine solution) and set aside.",
+        "cues": "Clear brine with dissolved salt."
       },
       {
-        "title": "Direct Mix & Autolyse",
+        "title": "Direct Yeast Dissolve & Autolyse",
         "time": "35m",
         "timer_seconds": 2100,
-        "text": "Dissolve instant yeast [{yeast|4.1g}] in main water [{water_main|380g}]. Add bread flour [{flour_main|585g}] and mix to a shaggy mass. Autolyse 30 min (20–30 min if machine mixing).",
-        "cues": "Shaggy mass with no dry flour streaks."
+        "text": "Dissolve instant dry yeast [{yeast}] in main water [{water_main}]. Add bread flour [{flour_main}] and mix just to a shaggy mass. Cover and autolyse 30 min (20–30 min if machine mixing).",
+        "cues": "Shaggy mass with zero dry flour streaks."
       },
       {
         "title": "Bassinage Salt Incorporation",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add the salt-and-water solution [{salt_solution|32g}] to the dough. Squeeze and fold to incorporate until completely smooth.",
-        "cues": "Dough tightens and becomes smooth, silky and elastic."
+        "text": "Pour reserved salt-and-water solution [{salt_solution}] over the autolysed dough. Squeeze and fold 6–8 min until smooth, silky, and elastic.",
+        "cues": "Dough tightens and develops smooth windowpane."
       },
       {
-        "title": "Bulk Fermentation (3-4 Folds)",
-        "time": "2.5h",
-        "timer_seconds": 9000,
-        "text": "Bulk at 21°C–23°C for 2 to 2.5 hours. Perform 3 or 4 sets of stretch-and-folds spaced 30–45 min apart.",
-        "cues": "Dough expands by ~40-50%, rounded domed edges."
+        "title": "Bulk Fold #1 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Ferment dough covered at 21°C–23°C. After 35 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Optional Cold Retard",
+        "title": "Bulk Fold #2 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Leave dough undisturbed covered at 21°C–23°C for the remaining 35 min of bulk fermentation until aerated.",
+        "cues": "40–50% rise with rounded domed edges."
+      },
+      {
+        "title": "Optional Cold Retard (Or Skip)",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Optionally refrigerate bulk dough in an oiled tub overnight at 4°C for deeper flavor, or proceed directly to dividing.",
-        "cues": "Chilled dough firms up significantly."
+        "text": "OPTIONAL: Chill bulk dough overnight in an oiled tub at 4°C for deeper aroma — OR skip this timer (Next Step) to bake same day.",
+        "cues": "If chilled, dough firms up cleanly."
       },
       {
-        "title": "Divide & Preshape",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide dough into 3 equal portions [{piece_weight|~334g}] (or 2 bâtards/boules). Letter-fold gently. Rest 20 min covered.",
-        "cues": "Smooth seam on bottom, relaxed gluten."
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide dough into [{loaf_count}] equal portions ([{piece_weight}] each). Letter-fold gently, bench rest 20 min, then roll to 36 cm tapered baguettes (or tight boules) and transfer to floured couche.",
+        "cues": "Uniform shape with taut surface skin."
       },
       {
-        "title": "Final Shaping",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into 36cm baguettes with pointed ends (or round boules). Transfer seam-side UP into floured couche pleats.",
-        "cues": "Uniform cylinder with taut outer sheath."
-      },
-      {
-        "title": "Proof in Couche",
+        "title": "Preheat Oven & Proof in Couche",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof at 21°C for 45–60 min (or retard shaped loaves 8–12h at 4°C).",
-        "cues": "Marshmallow bounce; indentation slowly rebounds halfway."
+        "text": "FIRST, preheat oven to 240°C with baking stone and steam tray (50–60 min). Meanwhile, proof shaped loaves at 21°C for 45–60 min.",
+        "cues": "Marshmallow bounce; finger indent returns halfway slowly."
       },
       {
         "title": "Score & Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Score 5 overlapping slashes along central axis. Bake on preheated stone at 240°C with heavy steam for 10 min. Vent steam, bake 15 min dry at 230°C.",
-        "cues": "Blistered crust, golden ears, hollow sound when tapped."
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 overlapping slashes along central axis. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -3731,64 +4774,92 @@ const OG_RECIPES = [
         "title": "Reserve Salt & Water",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Stir fine salt [{salt|12g}] into reserved water [{water_reserved|25g}]; set aside.",
+        "text": "Stir fine salt [{salt}] into reserved water [{water_reserved}] ([{salt_solution}] brine) and set aside.",
         "cues": "Salt dissolves completely."
       },
       {
         "title": "Mix Flours, Yeast & Autolyse",
         "time": "35m",
         "timer_seconds": 2100,
-        "text": "Dissolve instant yeast [{yeast|3g}] in main water [{water_main|445g}]; add flours (high-gluten flour [{flour_main|420g}], whole wheat [{flour_ww|90g}], dark rye [{flour_rye|90g}]), diastatic malt [{malt|2.5g}], and ascorbic acid [{ascorbic_acid|1.25g}]; mix to a shaggy mass. Autolyse 20–30 min.",
-        "cues": "Multi-grain shaggy mass begins hydration."
+        "text": "Dissolve instant yeast [{yeast}] in main water [{water_main}]. Add high-gluten flour [{flour_white}], whole wheat [{flour_ww}], dark rye [{flour_rye}], diastatic malt [{malt}], and ascorbic acid [{ascorbic_acid}]; mix shaggy and autolyse 25–30 min.",
+        "cues": "Multi-grain shaggy dough begins hydration."
       },
       {
         "title": "Incorporate Salt Solution",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add the salt-and-water solution [{salt_solution|37g}] to the dough. Squeeze and fold to incorporate until dough is smooth.",
-        "cues": "Gluten tightens, supple and elastic."
+        "text": "Add salt-and-water solution [{salt_solution}] over dough. Squeeze and fold 6–8 min until smooth and supple.",
+        "cues": "Gluten tightens and becomes elastic."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Bulk ferment at 22°C–24°C with 4 four-edge folds spaced 30–45 min apart.",
-        "cues": "Dough increases 50% in volume, domed edges."
+        "title": "Bulk Fold #1 of 4",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Ferment dough covered at 22°C–24°C. After 35 min, perform four-edge fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Optional Cold Retard",
+        "title": "Bulk Fold #2 of 4",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform four-edge fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform four-edge fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform four-edge fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Leave dough undisturbed covered at 22°C–24°C for the remaining 40 min of bulk fermentation until aerated.",
+        "cues": "50% rise with domed edges."
+      },
+      {
+        "title": "Optional Cold Retard (Or Skip)",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Optionally chill bulk dough at 4°C for 12–16 hours to enhance organic acid development.",
-        "cues": "Chilled dough handles easily."
+        "text": "OPTIONAL: Refrigerate bulk tub 12–16h at 4°C for extra organic acids — OR skip directly to Dividing for same-day country loaves.",
+        "cues": "Chilled dough handles crisply."
       },
       {
-        "title": "Divide & Preshape",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide dough into 2 equal loaves [{piece_weight|~544g}] (or 3 baguettes). Preshape into loose cylinders or rounds; rest 20 min.",
-        "cues": "Relaxed gluten ready for tensioning."
-      },
-      {
-        "title": "Final Shape & Banneton Proof",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight boules or bâtards. Place seam-side UP in floured bannetons.",
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each). Preshape rounds/cylinders, rest 20 min, then shape tightly and set seam-up in floured bannetons.",
         "cues": "Taut outer surface tension."
       },
       {
-        "title": "Final Proof",
+        "title": "Preheat Dutch Oven & Final Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof at 22°C for 45–60 min (or cold retard shaped loaves).",
-        "cues": "Puffy, airy, finger dent slowly returns."
+        "text": "FIRST, preheat Dutch oven & lid at 245°C for 50–60 min. Meanwhile, proof shaped loaves covered at 22°C for 45–60 min.",
+        "cues": "Puffy, airy; poke dent slowly rebounds; pot blazing hot."
       },
       {
-        "title": "Score & Dutch Oven Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Score box cut or long crescent cut. Bake at 245°C lid ON for 22 min; remove lid, bake 20–23 min dry at 225°C.",
-        "cues": "Deep reddish-brown crust, bold ears, open moist crumb."
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make box cut or long crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 22 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Deep reddish-brown crust, bold ears, open crumb. Cool 60 min."
       }
     ],
     "leavening": "yeast"
@@ -3843,60 +4914,74 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
+        "title": "Build Liquid Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
         "title": "Autolyse (60 min)",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix Farine T65 [{flour_main|437.5g}] and base water [{water_base|267.5g}]. Autolyse 60 min.",
-        "cues": "Smooth cohesive dough."
+        "text": "Mix Farine T65 [{flour_main}] and base water [{water_base}] only. Cover and autolyse 60 min.",
+        "cues": "Smooth, extensible dough."
       },
       {
-        "title": "Pétrissage (Mixing)",
+        "title": "Pétrissage & Bassinage",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add liquid levain [{levain|125g}], fresh yeast [{yeast|3.5g}], and fine salt [{salt|11.5g}]. Mix 5 min on slow, 3 min on medium. Add bassinage water [{water_bassinage|30g}] in final 2 minutes.",
-        "cues": "Glossy surface, smooth gluten sheet."
+        "text": "Add liquid levain [{levain}], fresh yeast [{yeast}], and fine salt [{salt}]. Mix 5 min slow, 3 min medium, slowly adding bassinage water [{water_bassinage}] in final 2 minutes.",
+        "cues": "Glossy smooth gluten sheet."
       },
       {
-        "title": "Pointage (Ambient Bulk)",
-        "time": "90m",
-        "timer_seconds": 5400,
-        "text": "Bulk at 24°C with 1 rabat (fold) at 45 min.",
-        "cues": "25% volume expansion."
+        "title": "Pointage (Ambient Bulk + Rabat)",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Rest at 24°C for 45 min, give 1 rabat (fold), and allow another 45 min ambient fermentation.",
+        "cues": "Visible micro-bubbles and ~25% rise."
       },
       {
-        "title": "Blocage au Froid",
+        "title": "Pointage Second Rest",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Complete final 45 min ambient rest at 24°C before chilling.",
+        "cues": "Aerated and springy."
+      },
+      {
+        "title": "Blocage au Froid (Cold Bulk)",
         "time": "15h",
         "timer_seconds": 54000,
-        "text": "Refrigerate at 4°C–6°C for 15 hours.",
-        "cues": "Cold firm dough mass."
+        "text": "Cover container and refrigerate at 4°C–6°C for 15 hours.",
+        "cues": "Firm cold dough with gas bubbles beneath."
       },
       {
-        "title": "Division & Détente",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide cold into 3 portions [{piece_weight|~325g}]. Preshape loosely. Rest 20 min covered.",
-        "cues": "Gluten relaxes."
+        "title": "Division, Détente & Façonnage",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Divide cold into [{loaf_count}] portions ([{piece_weight}] each). Preshape loosely, rest 20 min covered, then shape two-fold to 38 cm in couche canvas.",
+        "cues": "Even thickness and pointed tips."
       },
       {
-        "title": "Façonnage (Final Shaping)",
-        "time": "10m",
-        "timer_seconds": 600,
-        "text": "Two-fold classic shaping, roll to 38cm on couche canvas.",
-        "cues": "Even thickness with tapered ends."
-      },
-      {
-        "title": "Apprêt (Couche Proof)",
+        "title": "Preheat Oven & Apprêt (Proof)",
         "time": "75m",
         "timer_seconds": 4500,
-        "text": "Rest in couche at 24°C.",
+        "text": "FIRST, preheat oven to 250°C with baking stone and steam pan (50–60 min). Meanwhile, proof baguettes in couche at 24°C for 60–75 min.",
         "cues": "Soft marshmallow bounce."
       },
       {
-        "title": "Grignage & Cuisson",
-        "time": "24m",
-        "timer_seconds": 1440,
-        "text": "5 slashes along axis. Bake at 250°C with steam 10 min, then 14 min at 230°C.",
-        "cues": "Prominent ears, hazelnut crust color."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 tight slashes along central axis. Load onto hot baking stone at 250°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "14m",
+        "timer_seconds": 840,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 14 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "hybrid"
@@ -3951,60 +5036,67 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Poolish Ripening",
+        "title": "Build Overnight Poolish",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Mix flour and water with a tiny pinch of yeast to ripen poolish [{poolish|200g}]. Rest 12-14h at 18°C.",
-        "cues": "Bubbly surface, wrinkled dome."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 18°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
         "title": "Autolyse",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Mix Farine T65 [{flour_main|400g}], poolish [{poolish|200g}], and base water [{water_base|225g}]. Rest 30 min.",
+        "text": "Mix Farine T65 [{flour_main}], poolish [{poolish}], and base water [{water_base}]. Rest 30 min covered.",
         "cues": "Hydrated shaggy mass."
       },
       {
         "title": "Mix & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add fine salt [{salt|11g}], fresh yeast [{yeast|2.5g}], and bassinage water [{water_bassinage|25g}]. Mix to smooth elastic sheet.",
-        "cues": "Dough pulls away from bowl."
+        "text": "Add fine salt [{salt}], fresh yeast [{yeast}], and bassinage water [{water_bassinage}]. Mix to smooth elastic sheet.",
+        "cues": "Dough pulls cleanly away from bowl."
       },
       {
-        "title": "Ambient Start (Pointage)",
+        "title": "Ambient Start (Pointage + Fold)",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Rest 45 min at room temp in tub. 1 strong envelope fold.",
-        "cues": "Gas bubbles appear."
+        "text": "Rest 45 min at room temp in oiled tub, then perform 1 strong envelope fold.",
+        "cues": "First fermentation gas pockets appear."
       },
       {
         "title": "Pointage au Bac (Cold Bulk)",
         "time": "16h",
         "timer_seconds": 57600,
-        "text": "Refrigerate tub at 4°C for 16 hours.",
-        "cues": "Chilled firm mass with internal pockets."
+        "text": "Seal tub and refrigerate at 4°C for 16 hours.",
+        "cues": "Chilled firm mass with honeycomb pockets."
       },
       {
         "title": "Divide Cold & Shape",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Directly divide cold dough into 3 portions [{piece_weight|~320g}]. Preshape gently, rest 15 min, roll to 38cm.",
-        "cues": "Cold handling prevents degassing."
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Divide cold dough directly into [{loaf_count}] portions ([{piece_weight}] each). Preshape gently, rest 15 min, roll to 38 cm, and place in couche.",
+        "cues": "Minimal handling avoids degassing."
       },
       {
-        "title": "Short Couche Proof",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Proof in couche for 45 min at ambient room temp.",
-        "cues": "Slight surface aeration."
+        "title": "Preheat Oven & Short Couche Proof",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "FIRST, preheat oven to 245°C with stone and steam pan (50 min). Meanwhile, proof baguettes in couche 45–50 min at ambient temp.",
+        "cues": "Slight inflation and gentle bounce."
       },
       {
-        "title": "Score & Bake",
-        "time": "24m",
-        "timer_seconds": 1440,
-        "text": "Score 5 slashes. Bake at 245°C with steam 10 min, then 14 min dry.",
-        "cues": "Golden crackled crust."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 overlapping slashes. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "14m",
+        "timer_seconds": 840,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 14 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -4059,46 +5151,81 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
+        "title": "Build Pâte Fermentée (Old Dough)",
+        "time": "14h",
+        "timer_seconds": 50400,
+        "text": "Mix flour [{pf_flour}], water [{pf_water}], fine salt [{pf_salt}], and yeast [{pf_yeast}] into a smooth ball ([{pate_fermentee}] total) — or use [{pate_fermentee}] saved bread dough from a previous bake. Ferment 1h at room temp, then chill covered at 4°C for 12–16h.",
+        "cues": "Puffy, fragrant fermented dough ball ready to cold-incorporate."
+      },
+      {
         "title": "Autolyse (45 min)",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Mix Farine T65 [{flour_main|450g}] and base water [{water_base|275g}]. Rest 45 min.",
+        "text": "Mix Farine T65 [{flour_main}] and base water [{water_base}]. Rest 45 min covered.",
         "cues": "Extensible, smooth dough."
       },
       {
-        "title": "Gentle Hand Mix",
+        "title": "Gentle Hand Mix with Pâte Fermentée",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Incorporate pâte fermentée [{pate_fermentee|100g}], fresh yeast [{yeast|2.5g}], fine salt [{salt|11g}], and bassinage water [{water_bassinage|50g}].",
-        "cues": "Silky, cohesive matrix."
+        "text": "Incorporate torn pâte fermentée [{pate_fermentee}], fresh yeast [{yeast}], fine salt [{salt}], and bassinage water [{water_bassinage}] via gentle Rubaud folding.",
+        "cues": "Silky, cohesive high-hydration matrix."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Bulk at 23°C. 4 gentle folds spaced 45 min apart.",
-        "cues": "Large alveoli visible."
-      },
-      {
-        "title": "Cut & Rustic Shape",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Cut into 3 portions [{piece_weight|~330g}]. Handle with wet hands.",
-        "cues": "Rustic slipper shapes."
-      },
-      {
-        "title": "Couche Rest",
+        "title": "Bulk Fold #1 of 4",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Rest in well-floured linen couche.",
-        "cues": "Soft, aerated cushions."
+        "text": "Ferment dough covered at 23°C. After 45 min, perform gentle fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Rustic Slash & Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Single long slash. Bake at 245°C with steam 10 min, vent 15 min.",
-        "cues": "Wild open crumb, blistered crust."
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Cut & Rustic Slipper Shape",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Cut gently with wet bench knife into [{loaf_count}] portions ([{piece_weight}] each). Handle with wet hands onto floured linen couche without degassing.",
+        "cues": "Rustic bubbly slipper shapes."
+      },
+      {
+        "title": "Preheat Oven & Couche Rest",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "FIRST, preheat oven to 245°C with baking stone and steam pan (50 min). Meanwhile, rest dough slippers in well-floured couche for 45–50 min.",
+        "cues": "Soft, aerated dough cushions."
+      },
+      {
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 1 bold long slash. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -4159,53 +5286,88 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Autolyse (60 min)",
+        "title": "Build Liquid Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Toast & Soak Seed Blend",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix Farine T65 [{flour_main|450g}] and base water [{water_base|270g}]. Rest 60 min.",
-        "cues": "Cohesive flour dough."
+        "text": "Toast dry seeds [{seeds_dry}] (flax, sesame, sunflower, poppy) in dry pan 3 min, then pour over boiling water [{seeds_water}] and soak 1h until completely absorbed and cooled ([{seeds}] soaked blend).",
+        "cues": "Gel-coated hydrated seeds, cool to touch."
       },
       {
-        "title": "Pétrissage & Bassinage",
+        "title": "Autolyse with Rye",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Mix Farine T65 [{flour_main}], rye flour [{flour_rye}], and base water [{water_base}]. Cover and autolyse 60 min.",
+        "cues": "Cohesive T65 + rye dough."
+      },
+      {
+        "title": "Pétrissage & Seed Incorporation",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add liquid levain [{levain|100g}], fresh yeast [{yeast|2.5g}], and fine salt [{salt|10.5g}]. Mix 5 min slow, 3 min fast. Add bassinage water [{water_bassinage|25g}] in final 2 minutes.",
-        "cues": "Supple, strong gluten sheet."
+        "text": "Add liquid levain [{levain}], fresh yeast [{yeast}], and fine sea salt [{salt}]. Mix 5 min slow, 3 min medium until elastic, then mix in soaked seed blend [{seeds}] slowly for 1 min until dispersed.",
+        "cues": "Strong glossy sheet evenly studded with seeds."
       },
       {
-        "title": "Seed Blend Inclusion",
-        "time": "3m",
-        "timer_seconds": 180,
-        "text": "Add toasted seed blend [{seeds|75g}] (sesame, flax, sunflower) on slow speed for 1 minute until evenly dispersed.",
-        "cues": "Seeds distributed homogeneously."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform gentle fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform gentle fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
         "title": "Pointage au Bac (Cold Bulk)",
-        "time": "15h",
-        "timer_seconds": 54000,
-        "text": "Bulk at 24°C with 3 folds spaced 45 min apart, then refrigerate at 4°C overnight.",
-        "cues": "Chilled dough with toasted seed aroma."
+        "time": "14h",
+        "timer_seconds": 50400,
+        "text": "Cover container tightly and refrigerate at 4°C overnight (12–16h).",
+        "cues": "Chilled dough with fragrant toasted seed aroma."
       },
       {
-        "title": "Division & Shaping",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 3 portions [{piece_weight|~310g}]. Preshape cylinders; rest 15 min. Roll out to 36cm, damp surface, roll in extra seeds.",
+        "title": "Divide, Shape & Seed Coat",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape cylinders, rest 15 min, roll to 36 cm, mist lightly, roll in extra dry seeds, and transfer to couche.",
         "cues": "Heavily seed-crusted baguettes."
       },
       {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof seam-side UP in linen couche canvas at 24°C.",
-        "cues": "Buoyant, aerated."
+        "text": "FIRST, preheat oven to 240°C with baking stone and steam pan (50–60 min). Meanwhile, proof baguettes seam-up in couche at 24°C for 50–60 min.",
+        "cues": "Buoyant, aerated loaves."
       },
       {
         "title": "Score & Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Score 5 slashes. Bake at 240°C with steam 10 min, vent 15 min.",
-        "cues": "Toasted nutty aroma, crunchy seeded crust."
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 clean slashes. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 225°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "hybrid"
@@ -4260,60 +5422,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Build Leaven & Poolish",
+        "title": "Build Overnight Poolish",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Build poolish [{poolish|200g}] with pinch of yeast. Feed leaven [{levain|200g}]. Rest overnight.",
-        "cues": "Sweet, aromatic preferments."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 18°C–20°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
-        "title": "Autolyse",
+        "title": "Build Young Leaven",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Autolyse (AP + Bread Blend)",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Combine flour blend [{flour_main|300g}], warm base water [{water_base|170g}], poolish [{poolish|200g}], and young leaven [{levain|200g}]. Rest 40 min covered.",
+        "text": "Combine All-Purpose flour [{flour_ap}], Bread flour [{flour_white}], cool water [{water_base}] (23°C–24°C), poolish [{poolish}], and young leaven [{levain}]. Mix shaggy and rest 40 min covered.",
         "cues": "Smooth, relaxed shaggy mass."
       },
       {
-        "title": "Salt & Bassinage Addition",
+        "title": "Salt Incorporation",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Sprinkle fine sea salt [{salt|10g}] and add bassinage water [{water_bassinage|30g}]. Squeeze through fingers to incorporate.",
-        "cues": "Dough tightens and becomes elastic."
+        "text": "Sprinkle fine sea salt [{salt}] evenly over dough (wetting fingers slightly to aid incorporation). Squeeze and fold 5 min until smooth and elastic.",
+        "cues": "Dough tightens into glossy elastic mass."
       },
       {
-        "title": "Bulk Fermentation & Turns",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Turn dough in bowl every 40 min for first 2 hours at 24°C–26°C.",
-        "cues": "Aerated by ~30%."
+        "title": "Bulk Fold #1 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Ferment dough covered at 24°C–26°C. After 40 min, perform bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
+        "title": "Bulk Fold #2 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 24°C–26°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Aerated ~30% with lively fermentation."
+      },
+      {
+        "title": "Divide & Preshape",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Divide into 3 or 4 portions [{piece_weight|~330g}]. Fold into loose cylinders. Bench rest 25 min covered.",
-        "cues": "Relaxed cylinders."
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Fold into loose cylinders and bench rest 25 min covered.",
+        "cues": "Relaxed cylinders ready to elongate."
       },
       {
         "title": "Final Elongation",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Roll gently outward from center with light hands to avoid popping interior gas.",
-        "cues": "Uniform cylinder with taut outer sheath."
+        "text": "Roll gently outward from center with light hands to 36 cm without popping gas, then transfer seam-up to floured linen couche.",
+        "cues": "Uniform cylinder with taut outer skin."
       },
       {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "75m",
         "timer_seconds": 4500,
-        "text": "Proof in floured linen couche canvas pleats at room temperature.",
-        "cues": "Puffy, aerated pillows."
+        "text": "FIRST, preheat oven to 245°C with stone and steam tray (60 min). Meanwhile, proof baguettes in floured couche pleats at room temp for 60–75 min.",
+        "cues": "Puffy, aerated dough cushions."
       },
       {
-        "title": "Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "5 swift slashes. Bake at 245°C with heavy saturated steam for 12 min; vent for 13 min.",
-        "cues": "Dark blistered crust, airy interior."
+        "title": "Score & Steam Bake",
+        "time": "12m",
+        "timer_seconds": 720,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 swift slashes. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 12 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "13m",
+        "timer_seconds": 780,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 13 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "hybrid"
@@ -4368,60 +5565,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Young Leaven Build",
+        "title": "Build Young Sweet Leaven",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Feed 1 tbsp starter with 50g 50/50 blend and 50g warm water to yield young leaven [{levain|200g}].",
-        "cues": "Bubbly, passes float test."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C–26°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Disperse young leaven [{levain|200g}] in warm water [{water_base|700g}] (reserving 50g for later). Add white bread flour [{flour_white|900g}] and whole wheat flour [{flour_ww|100g}]. Rest 40 min covered.",
+        "text": "Disperse young leaven [{levain}] in warm base water [{water_base}] (reserving [{water_reserved}] water for salt step). Add white bread flour [{flour_white}] and whole wheat [{flour_ww}]; rest 40 min covered.",
         "cues": "Smooth, extensible dough sheet."
       },
       {
         "title": "Salt & Reserved Water Addition",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Sprinkle fine sea salt [{salt|20g}] and add reserved water [{water_reserved|50g}]. Squeeze dough through fingers to fully incorporate.",
+        "text": "Sprinkle fine sea salt [{salt}] and pour reserved water [{water_reserved}] over dough. Squeeze through fingers and fold until completely incorporated.",
         "cues": "Dough tightens and becomes smooth and elastic."
       },
       {
-        "title": "Bulk Fermentation (Turns every 30m)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Turn dough in bowl every 30 min for first 2.5 hours at 25°C–26°C.",
-        "cues": "Increases 20-30% in volume, aerated."
+        "title": "Bulk Fold #1 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C–26°C. After 30 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape into Rounds",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide dough into 2 equal loaves [{piece_weight|~985g}]. Preshape into loose rounds with bench knife. Rest 25 min.",
-        "cues": "Soft rounds with slight skin."
+        "title": "Bulk Fold #2 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Final Shape & Banneton",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight boules or bâtards. Invert into floured proofing baskets.",
-        "cues": "Taut skin under tension."
+        "title": "Bulk Fold #3 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 25°C–26°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "20–30% volume rise with rounded edges."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Divide into [{loaf_count}] equal loaves ([{piece_weight}] each). Preshape loose rounds, bench rest 25 min uncovered, then shape tight boules/bâtards into floured bannetons.",
+        "cues": "Taut outer skin under tension."
       },
       {
         "title": "Cold Retardation",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate baskets overnight at 4°C.",
-        "cues": "Cold firm dough."
+        "text": "Cover baskets in bags and refrigerate overnight at 4°C.",
+        "cues": "Firm chilled dough."
       },
       {
-        "title": "Dutch Oven Steam Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Score single crescent cut. Bake in Dutch oven: 20 min lid ON @ 245°C; 25 min lid OFF @ 225°C.",
-        "cues": "Mahogany blistered crust, open creamy crumb."
+        "title": "Preheat Oven & heavy Dutch oven",
+        "time": "55m",
+        "timer_seconds": 3300,
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 55–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 sweeping crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Mahogany blistered crust and open creamy crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -4476,53 +5708,109 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
+        "title": "Build Young Leaven",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
         "title": "Extended Autolyse",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix whole wheat flour [{flour_ww|500g}] and bread flour [{flour_main|500g}] with water [{water_base|720g}] and young leaven [{levain|200g}]. Rest 60 min.",
-        "cues": "Bran softens, enzymatic hydration."
+        "text": "Mix whole wheat flour [{flour_ww}] and bread flour [{flour_white}] with warm base water [{water_base}] and young leaven [{levain}]. Rest 60 min covered.",
+        "cues": "Coarse bran softens cleanly."
       },
       {
         "title": "Salt & Bassinage",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Add fine sea salt [{salt|20g}] and bassinage water [{water_bassinage|80g}]. Work in thoroughly.",
-        "cues": "Elasticity recovers."
+        "text": "Add fine sea salt [{salt}] and reserved water [{water_bassinage}]. Squeeze and fold thoroughly.",
+        "cues": "Elasticity snaps back."
       },
       {
-        "title": "Bulk Fermentation (6 Sets)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 6 sets of gentle turns spaced 30 min apart at 26°C.",
-        "cues": "Billowy aerated structure."
+        "title": "Bulk Fold #1 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 26°C. After 30 min, perform gentle bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 equal loaves [{piece_weight|~1010g}]. Preshape into loose cylinders. Bench rest 25 min.",
-        "cues": "Gluten relaxes."
+        "title": "Bulk Fold #2 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Stitch-Shaping (Bâtard)",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Roll into tight cylinders, place seam-up in oval bannetons, and stitch opposing sides together.",
+        "title": "Bulk Fold #3 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #5 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #5 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #6 of 6",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle bowl turn #6 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 26°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Billowy whole-grain dough holding shape."
+      },
+      {
+        "title": "Divide, Preshape & Stitch Bâtard",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Divide into [{loaf_count}] equal loaves ([{piece_weight}] each). Preshape loose cylinders, rest 25 min, then stitch into tight bâtards in oval bannetons.",
         "cues": "High surface tension."
       },
       {
         "title": "Cold Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate 14h in banneton at 4°C.",
+        "text": "Refrigerate 14h in bannetons at 4°C.",
         "cues": "Cold firm dough."
       },
       {
-        "title": "Dutch Oven Bake",
-        "time": "47m",
-        "timer_seconds": 2820,
-        "text": "Score single long crescent cut. Bake at 245°C lid ON for 22 min; 25 min lid OFF at 225°C.",
-        "cues": "Rich whole grain aroma, dark blistered crust."
+        "title": "Preheat Oven & heavy Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "22m",
+        "timer_seconds": 1320,
+        "text": "Invert cold dough onto parchment and make 1 single long crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 22 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Rich whole-grain aroma, dark blistered crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -4595,60 +5883,109 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
+        "title": "Build Young Sweet Leaven",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Prep Olives, Walnuts & Thyme",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Toast walnuts [{walnuts}] at 175°C for 8–10 min, cool completely, and chop coarsely. Drain pitted Calamata olives [{olives}] and pat dry; finely mince fresh thyme [{thyme}].",
+        "cues": "Walnuts fragrant and cool; olives dry."
+      },
+      {
         "title": "Autolyse",
         "time": "40m",
         "timer_seconds": 2400,
-        "text": "Mix white bread flour [{flour_white|800g}], whole wheat flour [{flour_ww|200g}], water [{water_base|700g}], and young leaven [{levain|200g}]. Rest 40 min.",
-        "cues": "Shaggy dough hydrates."
+        "text": "Mix white bread flour [{flour_white}], whole wheat [{flour_ww}], base water [{water_base}], and young leaven [{levain}]. Rest 40 min.",
+        "cues": "Shaggy hydrated dough."
       },
       {
         "title": "Salt & Bassinage",
         "time": "6m",
         "timer_seconds": 360,
-        "text": "Incorporate fine sea salt [{salt|18g}] and bassinage water [{water_bassinage|50g}].",
+        "text": "Incorporate reduced fine sea salt [{salt}] and bassinage water [{water_bassinage}] until cohesive.",
         "cues": "Supple, extensible matrix."
       },
       {
+        "title": "Bulk Fold #1 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C. After 30 min, perform gentle turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
         "title": "Laminate Inclusions (Fold #3)",
-        "time": "10m",
-        "timer_seconds": 600,
-        "text": "At the third turn, spread pitted Calamata olives [{olives|200g}], toasted walnuts [{walnuts|100g}], and fresh thyme [{thyme|10g}] over dough. Fold to laminate.",
-        "cues": "Inclusions evenly distributed."
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Spread olives [{olives}], cooled walnuts [{walnuts}], and minced thyme [{thyme}] over stretched dough; fold to laminate cleanly and rest 30 min.",
+        "cues": "Inclusions sealed evenly inside layers."
       },
       {
-        "title": "Complete Bulk Fermentation",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "Continue bulk at 25°C with 2 gentle turns.",
-        "cues": "Aerated dough envelops inclusions."
+        "title": "Bulk Fold #1 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C. After 30 min, perform gentle fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 2 equal loaves [{piece_weight|~1039g}]. Preshape into ovals; rest 25 min.",
-        "cues": "Relaxed dough ovals."
+        "title": "Bulk Fold #2 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Shape Bâtards",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight bâtards. Transfer to oval bannetons.",
-        "cues": "Clean outer surface."
+        "title": "Bulk Fermentation Final Rest",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 45 min of bulk fermentation until aerated.",
+        "cues": "Aerated dough cradles inclusions cleanly."
+      },
+      {
+        "title": "Divide, Preshape & Shape Bâtards",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Divide into [{loaf_count}] equal loaves ([{piece_weight}] each). Preshape ovals, bench rest 25 min, then shape tight bâtards into oval bannetons.",
+        "cues": "Clean outer surface enclosing walnuts & olives."
       },
       {
         "title": "Cold Retard",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Overnight cold retard at 4°C.",
+        "text": "Overnight cold retard in fridge at 4°C.",
         "cues": "Firm chilled dough."
       },
       {
-        "title": "Dutch Oven Steam Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Bake in hot Dutch oven: 20 min lid ON @ 245°C; 25 min lid OFF @ 225°C.",
-        "cues": "Fragrant roasted walnut and olive crust."
+        "title": "Preheat Oven & heavy Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place heavy Dutch oven & lid inside the oven on the lower-middle rack and preheat to 250°C (482°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 250°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 diagonal crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Fragrant walnut, olive & thyme crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -4697,39 +6034,60 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Sweet Levain Build",
+        "title": "Build Sweet Stiff-ish Levain",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Mix starter, flour, and warm water to build sweet levain [{levain|80g}]. Rest at 26°C until ripe, bubbly, and sweet.",
-        "cues": "Tripled in volume, sweet lactic aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 26°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
-        "title": "Autolyse",
+        "title": "Autolyse (26°C)",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Combine bread flour [{flour_main|460g}] and base water [{water_base|270g}] only. Cover and rest 60 min.",
+        "text": "Combine unbleached bread flour [{flour_main}] and base water [{water_base}] only. Cover and rest 60 min.",
         "cues": "Extensible, smooth dough sheet."
       },
       {
         "title": "Incorporate Levain",
-        "time": "5m",
-        "timer_seconds": 300,
-        "text": "Spread sweet levain [{levain|80g}] over dough, knead by hand for 3-4 minutes. Rest 25 min.",
-        "cues": "Homogeneous consistency."
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Spread sweet levain [{levain}] over dough, knead/fold by hand for 3–4 min until uniform, then rest 25 min covered.",
+        "cues": "Homogeneous, streak-free dough."
       },
       {
         "title": "Salt & Bassinage Addition",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Add fine sea salt [{salt|9g}] and bassinage water [{water_bassinage|30g}]. Fold and squeeze until fully absorbed.",
+        "text": "Add fine sea salt [{salt}] and bassinage water [{water_bassinage}]. Fold and pinch until fully absorbed.",
         "cues": "Supple, strong gluten matrix."
       },
       {
-        "title": "Bulk Fermentation (3 Coil Folds)",
-        "time": "3h",
-        "timer_seconds": 10800,
-        "text": "Perform 3 sets of coil folds spaced 45 minutes apart at 24°C.",
-        "cues": "Dough holds high dome."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 45 min of bulk fermentation until aerated.",
+        "cues": "Dough holds tall dome cleanly."
       },
       {
         "title": "Cold Bulk Retard",
@@ -4739,32 +6097,32 @@ const OG_RECIPES = [
         "cues": "Cold, stable dough."
       },
       {
-        "title": "Preshape & Relax",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide cold into 3 portions [{piece_weight|~310g}]. Letter fold into cylinders. Rest 20 min.",
-        "cues": "Holds cylindrical shape."
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide cold into [{loaf_count}] portions ([{piece_weight}] each). Letter-fold into cylinders, rest 20 min, then roll gently to 36 cm baguettes into floured couche pleats.",
+        "cues": "Straight cylinders with taut outer skin."
       },
       {
-        "title": "Final Shaping",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape carefully to preserve aeration. Place in floured couche pleats.",
-        "cues": "Straight 36cm cylinders with taut skin."
-      },
-      {
-        "title": "Couche Proof",
+        "title": "Preheat Oven & Couche Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof seam-side UP at 24°C for 60 min.",
-        "cues": "Soft, aerated, buoyant."
+        "text": "FIRST, preheat oven to 245°C with stone and lava-rock steam pan (50–60 min). Meanwhile, proof baguettes seam-up at 24°C for 60 min.",
+        "cues": "Soft, aerated, buoyant to touch."
       },
       {
-        "title": "Lava Rock Steam Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "5 cuts at 25° angle. Bake on stone at 245°C with lava rock steam 10 min, vent 15 min.",
-        "cues": "Crisp ears, open irregular crumb."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 cuts at 25° angle. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -4819,74 +6177,95 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Levain Build",
+        "title": "Build Ripe Levain (1:2:2)",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Build ripe levain [{levain|90g}] with active starter at 1:2:2 ratio. Use at peak.",
-        "cues": "Tripled in volume, aerated bubbles."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Autolyse",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Mix bread flour [{flour_white|382.5g}], whole wheat flour [{flour_ww|67.5g}], and base water [{water_base|290g}] only. Rest 60 min covered.",
+        "text": "Mix bread flour [{flour_white}], whole wheat [{flour_ww}], and base water [{water_base}] only. Cover and rest 60 min.",
         "cues": "Smooth extensible dough sheet."
       },
       {
         "title": "Add Levain",
-        "time": "5m",
-        "timer_seconds": 300,
-        "text": "Spread levain [{levain|90g}] over dough and mix with wet hands for 3-4 minutes. Rest 25 min.",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Spread levain [{levain}] over dough, mix with wet hands 3–4 min, and rest covered 25 min.",
         "cues": "Homogeneous consistency."
       },
       {
         "title": "Add Salt & Bassinage",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Add fine sea salt [{salt|10g}] and bassinage water [{water_bassinage|25g}]. Work in until dough is smooth.",
-        "cues": "Elasticity and surface shine."
+        "text": "Add fine sea salt [{salt}] and bassinage water [{water_bassinage}]. Work in until dough is smooth and elastic.",
+        "cues": "Elasticity and surface sheen."
       },
       {
-        "title": "Bulk Fermentation (3 Sets Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 3 sets of stretch-and-folds spaced 45 minutes apart at 24°C–25°C.",
-        "cues": "Dough holds domed shape."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C–25°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 pieces [{piece_weight|~433g}]. Shape into loose rounds on floured bench. Rest 20 min uncovered.",
-        "cues": "Relaxed rounds."
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Final Shape (Boule)",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Envelope fold and pull across un-floured bench to create surface tension. Place seam-up in round banneton.",
-        "cues": "Smooth tight sphere."
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "75m",
+        "timer_seconds": 4500,
+        "text": "Leave dough undisturbed covered at 24°C–25°C for the remaining 75 min of bulk fermentation until aerated.",
+        "cues": "Dough holds tall rounded dome."
+      },
+      {
+        "title": "Divide, Preshape & Shape Boules",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] pieces ([{piece_weight}] each). Round loosely on floured bench, rest 20 min uncovered, then envelope-fold tightly into bannetons.",
+        "cues": "Smooth tight spheres."
       },
       {
         "title": "Cold Proof",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate 14-16 hours in sealed plastic bag.",
-        "cues": "Chilled, easy to score cleanly."
+        "text": "Refrigerate 14–16 hours in sealed bags at 4°C.",
+        "cues": "Chilled, holds shape for crisp scoring."
       },
       {
-        "title": "Dutch Oven Steam (Lid ON)",
+        "title": "Preheat Oven & Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place Dutch oven & lid inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Score single crescent cut at 30° angle. Bake in Dutch oven @ 245°C with lid on for 20 min.",
-        "cues": "Maximum oven expansion."
+        "text": "Invert cold dough onto parchment and make 1 crescent cut at 30° angle. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
       },
       {
-        "title": "Vented Bake (Lid OFF)",
+        "title": "Finish Bake (Lid OFF) & Cool",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Remove lid, bake 25 min @ 225°C.",
-        "cues": "Golden chestnut crust, hollow resonance."
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Golden chestnut crust, hollow resonance. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -4905,13 +6284,13 @@ const OG_RECIPES = [
       {
         "name": "Stoneground Whole Wheat (50%)",
         "weight": "225g",
-        "pct": 42.5,
+        "pct": 45,
         "note": "Stoneground wheat"
       },
       {
         "name": "Bread Flour (50%)",
         "weight": "225g",
-        "pct": 42.5,
+        "pct": 45,
         "note": "Bread flour"
       },
       {
@@ -4941,46 +6320,67 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Whole Wheat Levain Build",
+        "title": "Build Ripe Levain",
         "time": "5h",
         "timer_seconds": 18000,
-        "text": "Prepare ripe whole wheat levain [{levain|75g}].",
-        "cues": "Bubbly, earthy whole grain scent."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
-        "title": "Autolyse",
+        "title": "Autolyse (50/50 Blend)",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Combine stoneground whole wheat [{flour_ww|225g}], bread flour [{flour_main|225g}], and base water [{water_base|315g}]. Autolyse 60 min.",
+        "text": "Combine stoneground whole wheat [{flour_ww}], bread flour [{flour_white}], and base water [{water_base}]. Autolyse 60 min covered.",
         "cues": "Hydrated bran, pliable matrix."
       },
       {
-        "title": "Mix Levain & Salt",
+        "title": "Mix Levain, Salt & Bassinage",
         "time": "8m",
         "timer_seconds": 480,
-        "text": "Add ripe levain [{levain|75g}], fine sea salt [{salt|10g}], and bassinage water [{water_bassinage|40g}]. Knead by hand until smooth.",
+        "text": "Add ripe levain [{levain}], fine sea salt [{salt}], and bassinage water [{water_bassinage}]. Knead/fold until completely smooth.",
         "cues": "Cohesive mass, salt dissolved."
       },
       {
-        "title": "Bulk Fermentation (4 Coil Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Perform 4 gentle coil folds spaced 45 minutes apart at 25°C.",
-        "cues": "Aerated structure, domed edges."
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 25°C. After 45 min, perform coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 loaves [{piece_weight|~445g}]. Preshape round; rest 20 min.",
-        "cues": "Soft rounds with relaxed gluten."
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Shape Boule or Bâtard",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight boules or bâtards. Invert into proofing baskets.",
-        "cues": "Taut skin under tension."
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform coil fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Aerated structure with domed perimeter."
+      },
+      {
+        "title": "Divide, Preshape & Shape",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each). Preshape round, rest 20 min, then shape tight boules/bâtards into bannetons.",
+        "cues": "Taut outer skin."
       },
       {
         "title": "Cold Proof",
@@ -4990,11 +6390,25 @@ const OG_RECIPES = [
         "cues": "Firm chilled dough."
       },
       {
-        "title": "Bake in Combo Cooker",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Bake 20 min lid ON @ 245°C; 25 min lid OFF @ 220°C.",
-        "cues": "Rich hazelnut crust, open whole grain crumb."
+        "title": "Preheat Oven & cast-iron combo cooker",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place cast-iron combo cooker inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 crescent slash. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 220°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Rich hazelnut crust, open tender 50/50 crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -5049,74 +6463,109 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Cook Porridge & Cool",
+        "title": "Build Ripe Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 25°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Cook & Cool Oat Porridge",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Cook rolled oats in water and cool completely to prepare porridge [{oat_porridge|125g}].",
-        "cues": "Thick, creamy porridge at room temperature."
+        "text": "Simmer rolled oats [{oats_dry}] in water [{oats_water}] for 10–15 min until creamy ([{oat_porridge}] porridge total). Spread to cool completely.",
+        "cues": "Thick custard-like porridge at room temp."
       },
       {
         "title": "Autolyse",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Mix bread flour [{flour_white|360g}], whole wheat flour [{flour_ww|90g}], and base water [{water_base|300g}]. Autolyse 45 min.",
+        "text": "Mix bread flour [{flour_white}], whole wheat [{flour_ww}], and base water [{water_base}]. Autolyse 45 min covered.",
         "cues": "Shaggy dough hydrates smoothly."
       },
       {
-        "title": "Add Levain",
-        "time": "5m",
-        "timer_seconds": 300,
-        "text": "Incorporate ripe levain [{levain|100g}] into dough. Rest 30 min.",
-        "cues": "Evenly mixed."
+        "title": "Incorporate Levain",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Work ripe levain [{levain}] into dough until smooth, then rest covered 30 min.",
+        "cues": "Evenly blended."
       },
       {
-        "title": "Add Salt & Bassinage",
+        "title": "Incorporate Salt",
         "time": "5m",
         "timer_seconds": 300,
-        "text": "Add fine sea salt [{salt|10g}] and bassinage water [{water_bassinage|25g}]. Mix to full incorporation.",
+        "text": "Sprinkle fine sea salt [{salt}] with damp fingers and knead/fold 4–5 min until completely dissolved and taut.",
         "cues": "Supple, shiny dough."
       },
       {
+        "title": "Bulk Fold #1",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform coil fold #1 at 25°C to build initial dough strength; rest 30 min before laminating porridge.",
+        "cues": "Smooth gluten foundation."
+      },
+      {
         "title": "Laminate Oat Porridge (Fold #2)",
-        "time": "10m",
-        "timer_seconds": 600,
-        "text": "Laminate cooled oat porridge [{oat_porridge|125g}] into dough during fold #2.",
-        "cues": "Creamy oat swirls folded throughout."
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Spread cooled oat porridge [{oat_porridge}] evenly across dough and fold gently in layers. Rest 30 min.",
+        "cues": "Creamy oat swirls folded cleanly inside."
       },
       {
-        "title": "Complete Bulk Fermentation",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "2 gentle coil folds. Rest until puffy and aerated.",
-        "cues": "Voluminous, custard-like texture."
+        "title": "Bulk Fold #1 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 25°C. After 30 min, perform gentle coil fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 2 portions [{piece_weight|~505g}]. Preshape into loose rounds. Bench rest 20 min.",
-        "cues": "Soft dough rounds relax."
+        "title": "Bulk Fold #2 of 2",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform gentle coil fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Shape & Oat Roll",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into tight boules. Roll damp top over raw rolled oats before placing in banneton.",
-        "cues": "Oat-encrusted top crust."
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 25°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Voluminous, custard-soft fermented dough."
+      },
+      {
+        "title": "Divide, Shape & Oat Roll",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Preshape rounds, rest 20 min, shape tightly, mist top slightly, and roll in raw oats before setting in bannetons.",
+        "cues": "Even oat-crusted top surface."
       },
       {
         "title": "Cold Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate 14h in banneton at 4°C.",
-        "cues": "Firm, chilled."
+        "text": "Refrigerate 14h in bannetons at 4°C.",
+        "cues": "Firm chilled dough."
       },
       {
-        "title": "Dutch Oven Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Bake 20 min lid ON @ 245°C; 25 min lid OFF @ 225°C.",
-        "cues": "Toasted oat aroma, creamy custard crumb."
+        "title": "Preheat Oven & Dutch oven",
+        "time": "50m",
+        "timer_seconds": 3000,
+        "text": "Place Dutch oven & lid inside the oven on the lower-middle rack and preheat to 245°C (473°F) for 50–60 minutes to build deep thermal mass.",
+        "cues": "Thermometer stabilizes at 245°C; vessel is searing hot before loading cold dough."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 diagonal crescent cut. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Toasted oat crust, creamy custard crumb. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -5165,53 +6614,74 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Poolish Fermentation",
+        "title": "Build Overnight Poolish",
         "time": "12h",
         "timer_seconds": 43200,
-        "text": "Mix white bread flour [{poolish_flour|500g}], warm water [{poolish_water|500g}], and a tiny pinch of yeast [{poolish_yeast|0.4g}] to build poolish [{poolish|1000g}]. Rest 12-14h at 21°C.",
-        "cues": "Abundant small bubbles, wrinkled surface."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 12–14 hours at 21°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
         "title": "Pincer Mix by Hand",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Combine main bread flour [{flour_main|500g}], warm water [{water_base|250g}], fine sea salt [{salt|21g}], instant dry yeast [{yeast|0.8g}], and poolish [{poolish|1000g}] using Forkish's pincer method.",
-        "cues": "Pincer-cut dough pieces recombine smoothly."
+        "text": "Combine white bread flour [{flour_main}], warm water [{water_base}] (26°C), fine sea salt [{salt}], instant yeast [{yeast}], and ripe poolish [{poolish}] using Forkish pincer-and-fold method 5 min.",
+        "cues": "Pincer-cut pieces recombine into smooth elastic dough."
       },
       {
-        "title": "Bulk Fermentation (3 Folds)",
-        "time": "2.5h",
-        "timer_seconds": 9000,
-        "text": "Perform 3 stretch-and-folds during the first 1.5 hours at 24°C.",
-        "cues": "Dough increases in volume by 2.5x."
+        "title": "Bulk Fold #1 of 3",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Ferment dough covered at 24°C. After 30 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Divide & Preshape",
-        "time": "20m",
-        "timer_seconds": 1200,
-        "text": "Divide into 3 pieces [{piece_weight|~590g}] (or 6 smaller baguettes). Fold into rectangles; rest 20 min.",
-        "cues": "Relaxed dough rectangles ready for rolling."
+        "title": "Bulk Fold #2 of 3",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Final Elongation",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape into 36cm baguettes on lightly floured board.",
-        "cues": "Taut skin with minimal degassing."
+        "title": "Bulk Fold #3 of 3",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 30 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Couche Proof",
+        "title": "Bulk Fermentation Final Rest",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Rest in floured linen couche at room temperature.",
-        "cues": "Airy, soft cushions."
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Dough expands ~2.5x in volume."
       },
       {
-        "title": "Bake on Hot Stone",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Bake at 245°C with cast iron steam pan for 10 min, vent 15 min.",
-        "cues": "Deep amber crust with toasted wheat aroma."
+        "title": "Divide, Preshape & Elongate",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Divide into [{loaf_count}] pieces ([{piece_weight}] each). Fold into rectangles, bench rest 20 min, then roll to 36 cm baguettes and set in couche.",
+        "cues": "Taut outer skin with minimal degassing."
+      },
+      {
+        "title": "Preheat Oven & Couche Proof",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "FIRST, preheat oven to 245°C with stone and cast-iron steam pan (50–60 min). Meanwhile, proof baguettes in floured linen couche at room temp for 50–60 min.",
+        "cues": "Airy cushions rebound slowly to touch."
+      },
+      {
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 diagonal slashes. Load onto hot baking stone at 245°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 230°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -5266,53 +6736,81 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Levain Feeding",
+        "title": "Build Overnight-Blonde Levain",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Build levain to produce mature levain [{levain|108g}]. Use when ripe and domed.",
-        "cues": "Bubbly, fragrant levain."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
-        "title": "Autolyse",
+        "title": "Warm Autolyse (34°C)",
         "time": "30m",
         "timer_seconds": 1800,
-        "text": "Mix white flour [{flour_white|351g}], whole wheat [{flour_ww|76.5g}], whole rye [{flour_rye|22.5g}], and warm water [{water_base|351g}]. Rest 30 min.",
-        "cues": "Rough, warm shaggy dough."
+        "text": "Mix white flour [{flour_white}], whole wheat [{flour_ww}], whole rye [{flour_rye}], and warm water [{water_base}] (34°C). Cover and rest 30 min.",
+        "cues": "Warm, relaxed shaggy dough."
       },
       {
-        "title": "Pincer Mix & Salt",
+        "title": "Pincer Mix Levain & Salt",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add mature levain [{levain|108g}], fine sea salt [{salt|11g}], and warm bassinage water [{water_bassinage|40g}]. Use Forkish's pincer method: cut through dough with fingers and fold.",
-        "cues": "Dough comes together smoothly."
+        "text": "Add mature levain [{levain}] and fine sea salt [{salt}]. Use pincer method (wet hands lightly if needed) to cut and fold 5 min until integrated.",
+        "cues": "Smooth, unified dough ball."
       },
       {
-        "title": "Overnight Ambient Bulk",
-        "time": "12h",
-        "timer_seconds": 43200,
-        "text": "Perform 3 folds in first 2 hours. Let ferment undisturbed overnight at cool room temp (18°C–20°C).",
-        "cues": "Tripled in volume, intensely airy."
+        "title": "Bulk Fold #1 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Ferment dough covered at 18°C–20°C. After 35 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Shape Seam-Down",
+        "title": "Bulk Fold #2 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "35m",
+        "timer_seconds": 2100,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 35 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Overnight Ambient Bulk Ferment",
+        "time": "10h",
+        "timer_seconds": 36000,
+        "text": "Cover tub tightly and ferment undisturbed overnight (10–12h total from mix) at cool room temp (18°C–20°C).",
+        "cues": "Tripled in volume with lacy bubbles."
+      },
+      {
+        "title": "Divide & Shape Seam-Down",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Gently ease dough from tub. Divide into 2 equal loaves [{piece_weight|~530g}]. Shape into round boules. Proof in baskets seam-side DOWN (so it bakes seam-side UP!).",
-        "cues": "Aerated boules ready for natural burst."
+        "text": "Divide gently into [{loaf_count}] equal loaves ([{piece_weight}] each). Shape round boules and proof seam-side DOWN in floured bannetons.",
+        "cues": "Aerated boules ready for natural top rupture."
       },
       {
-        "title": "Final Proof",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Proof at room temperature until puffy.",
-        "cues": "Slowly springs back when poked."
+        "title": "Preheat Dutch Oven & Final Proof",
+        "time": "180m",
+        "timer_seconds": 10800,
+        "text": "Proof ~3–3.5 hours at room temp until puffy. With 50 min remaining, preheat heavy Dutch oven & lid at 245°C.",
+        "cues": "Slow poke rebound; pot blazing hot."
       },
       {
-        "title": "Natural Rupture Bake",
-        "time": "50m",
-        "timer_seconds": 3000,
-        "text": "Invert directly into hot Dutch oven (seam-side UP - no scoring!). Bake 30m lid ON @ 245°C; 20m lid OFF @ 225°C.",
-        "cues": "Dramatic natural fissure opening, dark crust."
+        "title": "Score & Bake (Lid ON)",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Invert cold dough onto parchment and make NO scoring — bake seam-side UP. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 30 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Dramatic natural fissure opening and dark blistered crust. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -5367,46 +6865,88 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Autolyse",
+        "title": "Build Field-Blend Levain",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (100% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
+        "title": "Warm Autolyse (34°C)",
         "time": "35m",
         "timer_seconds": 2100,
-        "text": "Mix white bread flour [{flour_white|337.5g}], whole wheat [{flour_ww|67.5g}], whole rye [{flour_rye|45g}], and warm water [{water_base|351g}]. Rest 35 min.",
+        "text": "Mix white bread flour [{flour_white}], whole wheat [{flour_ww}], whole rye [{flour_rye}], and warm water [{water_base}] (34°C). Rest 35 min covered.",
         "cues": "Dark shaggy mass hydrates."
       },
       {
-        "title": "Pincer Mix",
+        "title": "Pincer Mix Levain & Salt",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Add ripe levain [{levain|100g}], fine sea salt [{salt|10.5g}], and warm bassinage water [{water_bassinage|40g}]. Work through fingers using pincer method until incorporated.",
+        "text": "Add ripe levain [{levain}] and fine sea salt [{salt}]. Use pincer method with wet hands for 5 min until completely incorporated.",
         "cues": "Homogeneous dough mass."
       },
       {
-        "title": "Bulk Fermentation (4 Folds)",
-        "time": "3.5h",
-        "timer_seconds": 12600,
-        "text": "Bulk at 24°C with 4 stretch-and-folds during the first 3 hours.",
-        "cues": "Dough increases 2.5x in volume."
+        "title": "Bulk Fold #1 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Shape & Basket Proof",
+        "title": "Bulk Fold #2 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #4 of 4",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #4 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Dough expands ~2.5x in volume."
+      },
+      {
+        "title": "Divide & Basket Shape (Seam-Down)",
         "time": "15m",
         "timer_seconds": 900,
-        "text": "Divide into 2 equal loaves [{piece_weight|~526g}]. Shape into round boules. Proof in cane baskets seam-side down.",
+        "text": "Divide into [{loaf_count}] equal loaves ([{piece_weight}] each). Shape round boules and proof seam-side DOWN in cane baskets.",
         "cues": "Puffy round boules."
       },
       {
-        "title": "Proof (Ambient or Cold)",
-        "time": "3h",
+        "title": "Preheat Dutch Oven & Final Proof",
+        "time": "180m",
         "timer_seconds": 10800,
-        "text": "Proof until finger poke dent slowly recovers.",
-        "cues": "Light, aerated cushions."
+        "text": "Proof ~3h at room temp until poke dent slowly recovers (or retard cold 12h). Preheat Dutch oven & lid at 245°C for the final 50 min.",
+        "cues": "Light aerated cushions; pot at 245°C."
       },
       {
-        "title": "Dutch Oven Bake",
-        "time": "50m",
-        "timer_seconds": 3000,
-        "text": "Invert seam-side UP into hot pot. Bake 30m lid ON @ 245°C; 20m lid OFF @ 225°C.",
-        "cues": "Deep rye caramel aroma, wild rustic bloom."
+        "title": "Score & Bake (Lid ON)",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Invert cold dough onto parchment and make NO scoring if seam-down (or 1 bold cross cut). Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 30 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 20 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Deep rye-caramel aroma and wild bloom. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
@@ -5449,46 +6989,67 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Autolyse",
+        "title": "Warm Autolyse (35°C)",
         "time": "25m",
         "timer_seconds": 1500,
-        "text": "Mix unbleached white flour [{flour_main|500g}] and warm water [{water_base|360g}] (35°C / 95°F). Rest 25 min.",
+        "text": "Mix unbleached white flour [{flour_main}] and warm water [{water_base}] (35°C / 95°F). Rest 25 min covered.",
         "cues": "Warm, extensible dough."
       },
       {
         "title": "Pincer Mix Salt & Yeast",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Sprinkle fine sea salt [{salt|10.5g}] and instant dry yeast [{yeast|2g}] over dough. Pincer cut with fingers and fold 5 min.",
-        "cues": "Elastic dough sheet forms."
+        "text": "Sprinkle fine sea salt [{salt}] and instant dry yeast [{yeast}] evenly over dough. Pincer-cut with fingers and fold 5 min until smooth.",
+        "cues": "Elastic dough ball."
       },
       {
-        "title": "Bulk Fermentation (2 Folds)",
-        "time": "5h",
-        "timer_seconds": 18000,
-        "text": "Perform 2 folds in the first 90 minutes. Rest undisturbed until tripled in volume.",
-        "cues": "Giant airy dough with domes."
-      },
-      {
-        "title": "Shape Round Boule",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Divide into 2 equal loaves [{piece_weight|~436g}]. Gently shape into round boules. Place seam-side DOWN in floured proofing baskets.",
-        "cues": "Light handling to save internal bubbles."
-      },
-      {
-        "title": "Final Proof",
-        "time": "75m",
-        "timer_seconds": 4500,
-        "text": "Proof at room temperature for 1 to 1.25 hours.",
-        "cues": "Puffy, springs back slowly."
-      },
-      {
-        "title": "Dutch Oven Bake",
+        "title": "Bulk Fold #1 of 2",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Invert seam-side UP into scorching Dutch oven. Bake 30m lid ON @ 245°C; 15m lid OFF @ 225°C.",
-        "cues": "Craggy natural crevices, ultra-crispy blistered crust."
+        "text": "Ferment dough covered at 24°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 2",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "210m",
+        "timer_seconds": 12600,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 210 min of bulk fermentation until aerated.",
+        "cues": "Tripled in volume with giant bubbles."
+      },
+      {
+        "title": "Divide & Shape Boules",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Divide into [{loaf_count}] equal loaves ([{piece_weight}] each). Shape gently into round boules and place seam-side DOWN in floured baskets.",
+        "cues": "Light handling preserves interior gas."
+      },
+      {
+        "title": "Preheat Dutch Oven & Final Proof",
+        "time": "70m",
+        "timer_seconds": 4200,
+        "text": "FIRST, start preheating Dutch oven & lid at 245°C (50–60 min). Meanwhile, proof boules covered at room temp for 60–75 min.",
+        "cues": "Puffy, recovers slowly when poked; pot at 245°C."
+      },
+      {
+        "title": "Score & Bake (Lid ON)",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Invert cold dough onto parchment and make natural seam-up rupture (no slash needed). Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 30 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 15 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Craggy crevices and shatteringly crisp blistered crust. Cool 45 min."
       }
     ],
     "leavening": "yeast"
@@ -5531,53 +7092,74 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Stiff Starter Feed",
+        "title": "Feed Stiff Levain (60% Hydr)",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Feed stiff levain [{levain|100g}] with stoneground flour and water. Ferment at 24°C.",
-        "cues": "Dense, aromatic starter ball."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (60% stiff hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Fraisage (Hand Mix)",
         "time": "12m",
         "timer_seconds": 720,
-        "text": "Combine stoneground T80 flour [{flour_main|440g}], spring water [{water_base|310g}], grey Guérande salt [{salt|10g}], and stiff levain [{levain|100g}]. Smear dough against bench using heel of hand (fraisage) to incorporate smoothly.",
-        "cues": "Smooth, completely homogeneous paste."
+        "text": "Combine stoneground T80 flour [{flour_main}], spring water [{water_base}], Guérande grey salt [{salt}], and stiff levain [{levain}]. Smear dough firmly across bench with palm heel (fraisage) until smooth.",
+        "cues": "Smooth, completely homogeneous stoneground paste."
       },
       {
-        "title": "Pointage (Bulk Ferment)",
-        "time": "4h",
-        "timer_seconds": 14400,
-        "text": "Rest at 22°C. Turn every hour for the first 3 hours.",
-        "cues": "Slow swelling, distinct lactic tang."
+        "title": "Bulk Fold #1 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Ferment dough covered at 22°C. After 60 min, perform bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Preshape & Rest",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Divide into 3 portions [{piece_weight|~320g}]. Form cylinders; rest 25 min.",
-        "cues": "Rustic cylinders relax slightly."
+        "title": "Bulk Fold #2 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Rustic Shaping",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Shape with gentle tension, keeping natural rustic thickness.",
-        "cues": "Authentic Parisian rustic look."
+        "title": "Bulk Fold #3 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Couche Proof",
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 22°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Slow swelling with gentle lactic tang."
+      },
+      {
+        "title": "Divide, Preshape & Rustic Shape",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Divide into [{loaf_count}] portions ([{piece_weight}] each). Form cylinders, rest 25 min, then shape with gentle tension into floured linen couche.",
+        "cues": "Authentic Parisian rustic thickness."
+      },
+      {
+        "title": "Preheat Oven & Couche Proof",
         "time": "75m",
         "timer_seconds": 4500,
-        "text": "Proof in floured linen cloth for 75 min.",
-        "cues": "Aerated and soft."
+        "text": "FIRST, preheat oven to 240°C with baking stone and steam pan (60 min). Meanwhile, proof baguettes in floured linen cloth for 60–75 min.",
+        "cues": "Aerated and soft; stone heat-soaked."
       },
       {
-        "title": "Traditional Hearth Bake",
-        "time": "26m",
-        "timer_seconds": 1560,
-        "text": "Single deep slash. Bake at 240°C with steam 10 min, vent 16 min.",
-        "cues": "Robust charred blisters, complex sourdough flavor."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 1 single deep slash along top. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "16m",
+        "timer_seconds": 960,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 225°C, and bake 16 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -5626,46 +7208,74 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Prepare Stiff Starter",
+        "title": "Prepare Stiff Levain (60% Hydr)",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Feed stiff levain [{levain|200g}] with stoneground flour. Ferment at 22°C.",
-        "cues": "Dense, domed, lactic aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (60% stiff hydration) to yield [{levain}] of active levain. Ferment at 22°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Fraisage (Hand Smearing)",
         "time": "12m",
         "timer_seconds": 720,
-        "text": "Combine stoneground T80 flour [{flour_t80|720g}], white bread flour [{flour_white|180g}], spring water [{water_base|640g}], coarse Guérande salt [{salt|20g}], and stiff levain [{levain|200g}]. Work with heels of hands against bench (fraisage).",
-        "cues": "Smooth, completely homogeneous paste."
+        "text": "Combine stoneground T80 flour [{flour_t80}], white bread flour [{flour_white}], spring water [{water_base}], coarse Guérande salt [{salt}], and stiff levain [{levain}]. Work across bench with palm heels (fraisage).",
+        "cues": "Smooth, homogeneous paste with zero dry pockets."
       },
       {
-        "title": "Pointage (Ambient Bulk)",
-        "time": "4h",
-        "timer_seconds": 14400,
-        "text": "Bulk at 21°C–22°C. Turn every 60 min for first 3 hours.",
-        "cues": "Slow swelling, distinct lactic tang."
+        "title": "Bulk Fold #1 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Ferment dough covered at 21°C–22°C. After 60 min, perform bowl turn #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Boule Shaping for Large Miche",
+        "title": "Bulk Fold #2 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Perform bowl turn #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 60 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "60m",
+        "timer_seconds": 3600,
+        "text": "Leave dough undisturbed covered at 21°C–22°C for the remaining 60 min of bulk fermentation until aerated.",
+        "cues": "Slow swelling with distinct lactic aroma."
+      },
+      {
+        "title": "Divide & Shape Large Miche",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Shape into 1 giant master miche [{total_dough|~1760g}] (or divide into 2 loaves [{piece_weight|~880g}]). Place seam-side UP in large linen-lined wicker basket.",
-        "cues": "Giant round boule with taut skin."
+        "text": "Shape as 1 grand master miche ([{total_dough}]) — or divide into [{loaf_count}] smaller loaves ([{piece_weight}] each). Round tightly and set seam-up in linen-lined wicker basket(s).",
+        "cues": "Large round boule with taut outer skin."
       },
       {
-        "title": "Final Proof",
-        "time": "2h",
+        "title": "Preheat Hearth Stone & Final Proof",
+        "time": "120m",
         "timer_seconds": 7200,
-        "text": "Proof at room temperature in basket.",
-        "cues": "Aerated and soft."
+        "text": "Proof ~2 hours at room temp in basket. With 60 min remaining, preheat baking stone to 240°C with steam tray.",
+        "cues": "Aerated soft dome; hearth stone at 240°C."
       },
       {
-        "title": "Signature 'P' Slash & Hearth Bake",
-        "time": "55m",
-        "timer_seconds": 3300,
-        "text": "Score signature Poilâne 'P' or cross. Bake on baking stone with steam: 30 min @ 240°C, then 25 min @ 215°C.",
-        "cues": "Robust charred blisters, complex sourdough flavor."
+        "title": "Score & Steam Bake",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Roll baguettes gently onto floured peel or parchment and make signature Poilâne \"P\" or deep cross slash. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 30 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 215°C, and bake 25 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -5714,53 +7324,67 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Overnight Poolish",
+        "title": "Build Overnight Poolish",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Mix King Arthur AP flour [{poolish_flour|125g}], water [{poolish_water|125g}], and a pinch of yeast to build poolish [{poolish|250g}]. Rest at room temp for 14 hours.",
-        "cues": "Very bubbly, sweet yeasty scent."
+        "text": "Whisk flour [{poolish_flour}], water [{poolish_water}], and instant dry yeast [{poolish_yeast}] (a tiny pinch) to yield [{poolish}] of poolish. Cover and ferment 14–14 hours at 21°C.",
+        "cues": "Doubled/tripled, bubbly dome just beginning to flatten or wrinkle in the center."
       },
       {
-        "title": "Mix Dough",
+        "title": "Mix & Knead Dough",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Combine poolish [{poolish|250g}], remaining flour [{flour_main|250g}], lukewarm water [{water_base|90g}], instant dry yeast [{yeast|2g}], and fine salt [{salt|10g}]. Knead 5-7 min until smooth.",
+        "text": "Combine ripe poolish [{poolish}], King Arthur AP flour [{flour_main}], lukewarm water [{water_base}], instant dry yeast [{yeast}], and fine salt [{salt}]. Knead 5–7 min until smooth.",
         "cues": "Smooth, satiny ball with good elasticity."
       },
       {
-        "title": "Bulk Fermentation (3 Folds)",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "Rest in oiled bowl. Perform 3 stretch-and-folds every 40 min.",
-        "cues": "Doubles in volume, airy interior."
+        "title": "Bulk Fold #1 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Ferment dough covered at 23°C–24°C. After 40 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Divide & Rest",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Divide into 3 pieces [{piece_weight|~310g}]. Letter fold and rest 15 min.",
-        "cues": "Dough relaxes for easier elongation."
+        "title": "Bulk Fold #2 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
       },
       {
-        "title": "Shape Baguettes",
-        "time": "15m",
-        "timer_seconds": 900,
-        "text": "Roll out to 38cm on lightly floured surface.",
-        "cues": "Uniform cylinder with pointed ends."
+        "title": "Bulk Fold #3 of 3",
+        "time": "40m",
+        "timer_seconds": 2400,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 40 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
       },
       {
-        "title": "Proof in Couche",
+        "title": "Divide, Rest & Shape Baguettes",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Divide into [{loaf_count}] pieces ([{piece_weight}] each). Letter-fold, rest 15 min, roll out to 38 cm on lightly floured surface, and transfer to couche.",
+        "cues": "Uniform cylinders with tapered ends."
+      },
+      {
+        "title": "Preheat Oven & Proof in Couche",
         "time": "50m",
         "timer_seconds": 3000,
-        "text": "Proof in couche for 45-50 min.",
-        "cues": "Puffy and light to the touch."
+        "text": "FIRST, preheat oven to 235°C with baking stone and steam pan (45–50 min). Meanwhile, proof shaped baguettes in couche for 45–50 min.",
+        "cues": "Puffy and light to gentle touch."
       },
       {
         "title": "Score & Steam Bake",
-        "time": "24m",
-        "timer_seconds": 1440,
-        "text": "3-5 cuts. Bake at 235°C with steam pan for 10 min, vent 14 min.",
-        "cues": "Crispy golden crust, tender creamy crumb."
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 3–5 clean diagonal cuts. Load onto hot baking stone at 235°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "14m",
+        "timer_seconds": 840,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 225°C, and bake 14 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "yeast"
@@ -5803,53 +7427,88 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
+        "title": "Refresh Motherdough Starter (80% Hydr)",
+        "time": "5h",
+        "timer_seconds": 18000,
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (80% hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
+      },
+      {
         "title": "Autolyse",
         "time": "45m",
         "timer_seconds": 2700,
-        "text": "Mix bread flour [{flour_main|425g}] and base water [{water_base|275g}]. Rest 45 min.",
+        "text": "Mix bread flour [{flour_main}] and base water [{water_base}]. Rest 45 min covered.",
         "cues": "Extensible, smooth dough."
       },
       {
         "title": "Knead in Starter & Salt",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Knead in motherdough starter [{levain|120g}] and fine sea salt [{salt|10g}] until homogeneous.",
-        "cues": "Smooth and elastic."
+        "text": "Knead active motherdough starter [{levain}] and fine sea salt [{salt}] into autolysed dough for 5–7 min until homogeneous.",
+        "cues": "Smooth, strong and elastic."
       },
       {
-        "title": "Bulk Ferment & Folds",
-        "time": "2.5h",
-        "timer_seconds": 9000,
-        "text": "Perform 3 stretch and folds spaced 45 min apart.",
-        "cues": "Aerated and lighter."
+        "title": "Bulk Fold #1 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
+      },
+      {
+        "title": "Bulk Fold #2 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Noticeably smoother, stronger dome with fine surface bubbles."
+      },
+      {
+        "title": "Bulk Fold #3 of 3",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #3 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Aerated, noticeably lighter."
       },
       {
         "title": "Overnight Cold Retard",
         "time": "14h",
         "timer_seconds": 50400,
-        "text": "Refrigerate bulk dough overnight at 4°C.",
-        "cues": "Cold firm dough."
+        "text": "Cover bulk container and refrigerate overnight at 4°C.",
+        "cues": "Cold, firm dough."
       },
       {
-        "title": "Divide & Shape",
+        "title": "Divide & Shape Cold",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Divide into 3 portions [{piece_weight|~310g}]. Shape into baguettes; transfer to couche.",
+        "text": "Divide cold dough into [{loaf_count}] portions ([{piece_weight}] each). Roll gently into 36 cm baguettes and transfer seam-up to floured couche.",
         "cues": "Taut cylindrical shape."
       },
       {
-        "title": "Final Proof",
+        "title": "Preheat Oven & Final Proof",
         "time": "60m",
         "timer_seconds": 3600,
-        "text": "Proof at room temperature 60 min.",
-        "cues": "Pillowy and light."
+        "text": "FIRST, preheat oven to 240°C with stone and steam tray (50–60 min). Meanwhile, proof baguettes at room temp for 55–60 min.",
+        "cues": "Pillowy and buoyant."
       },
       {
-        "title": "Score & Bake",
-        "time": "25m",
-        "timer_seconds": 1500,
-        "text": "Score 5 slashes. Bake at 240°C with steam for 10 min, vent 15 min.",
-        "cues": "Singed ears, blistered crust."
+        "title": "Score & Steam Bake",
+        "time": "10m",
+        "timer_seconds": 600,
+        "text": "Roll baguettes gently onto floured peel or parchment and make 5 crisp diagonal slashes. Load onto hot baking stone at 240°C and immediately pour boiling water into preheated steam pan. Bake 10 min with saturated steam.",
+        "cues": "Rapid oven spring as slits bloom open before crust sets."
+      },
+      {
+        "title": "Vent Steam & Crisp Bake",
+        "time": "15m",
+        "timer_seconds": 900,
+        "text": "Open oven door briefly to vent steam, remove water tray, lower oven to 225°C, and bake 15 min dry until crisp and deeply golden. Cool on wire rack 30 min.",
+        "cues": "Crispy blistered ears, hazelnut brown crust, singing crackle as loaves cool."
       }
     ],
     "leavening": "sourdough"
@@ -5898,53 +7557,74 @@ const OG_RECIPES = [
     ],
     "steps": [
       {
-        "title": "Starter Feeding",
+        "title": "Feed Lower-Hydration Starter (75%)",
         "time": "6h",
         "timer_seconds": 21600,
-        "text": "Feed starter [{levain|100g}] at slightly lower hydration (75%) to stimulate heterofermentative bacteria.",
-        "cues": "Sharp acetic, tangy aroma."
+        "text": "Feed ripe starter [{levain_seed}] with flour [{levain_flour}] and water [{levain_water}] (75% tangy hydration) to yield [{levain}] of active levain. Ferment at 24°C until domed and bubbly.",
+        "cues": "Tripled in volume, aerated honeycomb bubbles, passes float test in room-temp water."
       },
       {
         "title": "Mix & Knead",
         "time": "10m",
         "timer_seconds": 600,
-        "text": "Combine bread flour [{flour_white|405g}], whole wheat flour [{flour_ww|45g}], base water [{water_base|285g}], starter [{levain|100g}], and fine sea salt [{salt|10g}]. Knead 6-8 minutes.",
+        "text": "Combine bread flour [{flour_white}], whole wheat [{flour_ww}], base water [{water_base}], starter [{levain}], and fine sea salt [{salt}]. Knead 6–8 min until smooth.",
         "cues": "Smooth, resilient dough."
       },
       {
-        "title": "Warm Start",
-        "time": "2h",
-        "timer_seconds": 7200,
-        "text": "Bulk at 24°C for 2 hours with 2 folds.",
-        "cues": "Fermentation awakens."
+        "title": "Bulk Fold #1 of 2",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Ferment dough covered at 24°C. After 45 min, perform stretch-and-fold #1 across all 4 edges with damp hands.",
+        "cues": "Slack dough begins building gluten elasticity."
       },
       {
-        "title": "Extended Cold Bulk Retard",
+        "title": "Bulk Fold #2 of 2",
+        "time": "45m",
+        "timer_seconds": 2700,
+        "text": "Perform stretch-and-fold #2 with damp hands, folding gently from all 4 sides until dough holds a taut mound, then cover and rest 45 min.",
+        "cues": "Strong cohesive pillow holding tension cleanly."
+      },
+      {
+        "title": "Bulk Fermentation Final Rest",
+        "time": "30m",
+        "timer_seconds": 1800,
+        "text": "Leave dough undisturbed covered at 24°C for the remaining 30 min of bulk fermentation until aerated.",
+        "cues": "Fermentation starts cleanly before cold retard."
+      },
+      {
+        "title": "Extended 24h Cold Bulk Retard",
         "time": "24h",
         "timer_seconds": 86400,
-        "text": "Transfer covered container to cold refrigerator (3°C / 37°F) for full 24 hours.",
-        "cues": "Strong acetic acid development."
+        "text": "Transfer covered container to cold refrigerator (3°C / 37°F) for a full 24 hours.",
+        "cues": "Strong acetic San Francisco tang."
       },
       {
-        "title": "Preshape & Shape Cold",
+        "title": "Divide & Shape Cold",
         "time": "20m",
         "timer_seconds": 1200,
-        "text": "Divide into 2 loaves [{piece_weight|~422g}]. Shape directly from fridge into round boules. Invert into bannetons.",
+        "text": "Divide into [{loaf_count}] loaves ([{piece_weight}] each). Shape directly from fridge into tight round boules and invert into floured bannetons.",
         "cues": "Cold firm dough shapes cleanly."
       },
       {
-        "title": "Final Warm Proof",
-        "time": "3h",
+        "title": "Preheat Dutch Oven & Final Warm Proof",
+        "time": "180m",
         "timer_seconds": 10800,
-        "text": "Proof at room temperature until buoyant.",
-        "cues": "Marshmallow feel, buoyant poke."
+        "text": "Proof at room temp ~3 hours until buoyant. With 50 min remaining, preheat heavy Dutch oven & lid at 245°C.",
+        "cues": "Marshmallow feel, slow finger rebound; pot at 245°C."
       },
       {
-        "title": "Score & Dutch Oven Bake",
-        "time": "45m",
-        "timer_seconds": 2700,
-        "text": "Deep crescent score. Bake 20 min lid ON @ 245°C; 25 min lid OFF @ 225°C.",
-        "cues": "Intense San Francisco sour flavor profile with blisters."
+        "title": "Score & Bake (Lid ON)",
+        "time": "20m",
+        "timer_seconds": 1200,
+        "text": "Invert cold dough onto parchment and make 1 deep crescent score. Carefully lower into preheated Dutch oven, cover tightly with hot lid, and bake 20 min at 245°C.",
+        "cues": "Sealed pot traps dough moisture as steam for maximum oven spring."
+      },
+      {
+        "title": "Finish Bake (Lid OFF) & Cool",
+        "time": "25m",
+        "timer_seconds": 1500,
+        "text": "Uncover Dutch oven carefully (watch for hot steam), reduce oven to 225°C, and bake uncovered 25 min until deeply caramelized. Transfer to a wire rack to cool 60 min.",
+        "cues": "Intense SF sour profile with dark blisters. Cool 60 min."
       }
     ],
     "leavening": "sourdough"
