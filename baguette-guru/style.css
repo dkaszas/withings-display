@@ -1,6 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
 :root {
+    color-scheme: dark;
+
     /* VoiceReader OLED Industrial Monochrome Palette */
     --bg-base: #000000;
     --bg-surface: #0D0D0F;
@@ -19,7 +21,6 @@
     --accent-primary: #FFFFFF;
     --on-primary: #000000;
     --accent-active: #4EA868;
-    --accent-warn: #C9A227;
     --accent-error: #D9534F;
     --error-bg: #261214;
     --error-text: #F2B8B5;
@@ -46,6 +47,7 @@ html, body {
     line-height: 1.5;
     min-height: 100vh;
     overflow-x: hidden;
+    overscroll-behavior-y: none;
     -webkit-font-smoothing: antialiased;
     font-variant-numeric: tabular-nums;
 }
@@ -92,7 +94,7 @@ html, body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 20px;
+    padding: calc(10px + env(safe-area-inset-top)) 20px 10px 20px;
     min-height: 54px;
     background-color: var(--bg-base);
     border-bottom: 1px solid var(--border-outline);
@@ -110,10 +112,10 @@ html, body {
 }
 
 .brand-logo {
-    width: 30px;
-    height: 30px;
+    width: 34px;
+    height: 34px;
     border-radius: var(--radius);
-    background-color: var(--bg-surface);
+    background-color: var(--bg-base);
     border: 1px solid var(--border-outline);
     color: var(--text-primary);
     display: flex;
@@ -1007,9 +1009,9 @@ button:disabled {
 }
 
 .zone-badge.zone-high {
-    color: var(--accent-warn);
-    border-color: rgba(201, 162, 39, 0.45);
-    background-color: rgba(201, 162, 39, 0.08);
+    color: #D0D4DA;
+    border-color: var(--border-hover);
+    background-color: var(--bg-elevated);
 }
 
 .zone-badge.zone-danger {
@@ -1372,7 +1374,7 @@ button:disabled {
     overflow-y: auto;
     display: flex;
     justify-content: center;
-    padding: 16px;
+    padding: calc(16px + env(safe-area-inset-top)) 16px 16px 16px;
 }
 
 .bm-container {
@@ -1893,7 +1895,7 @@ button:disabled {
 @media (max-width: 768px) {
     .app-header {
         flex-wrap: wrap;
-        padding: 10px 14px;
+        padding: calc(10px + env(safe-area-inset-top)) 14px 10px 14px;
         gap: 10px;
     }
 
