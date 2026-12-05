@@ -295,16 +295,16 @@
     }
 
     const LEAVEN_FILTERS = [
-        { id: 'all', label: 'Any leavening' },
-        { id: 'sourdough', label: '🫙 Sourdough only' },
-        { id: 'yeast', label: '🧪 Commercial yeast only' },
-        { id: 'hybrid', label: '🔀 Hybrid (both)' }
+        { id: 'all', label: 'Any' },
+        { id: 'sourdough', label: 'Sourdough' },
+        { id: 'yeast', label: 'Commercial Yeast' },
+        { id: 'hybrid', label: 'Hybrid' }
     ];
-    const LEAVEN_BADGE = { sourdough: '🫙 Sourdough', yeast: '🧪 Yeast', hybrid: '🔀 Hybrid' };
+    const LEAVEN_BADGE = { sourdough: 'Sourdough', yeast: 'Yeast', hybrid: 'Hybrid' };
 
     const SOURCE_FILTERS = [
         { id: 'all', label: 'All Sources' },
-        { id: 'master', label: '🌟 Master Methods' },
+        { id: 'master', label: 'Master Methods' },
         { id: 'modernist', label: 'Modernist Bread' },
         { id: 'tartine', label: 'Tartine Bread' },
         { id: 'lanio', label: 'All About Baguette' },
@@ -563,10 +563,9 @@
             btn.className = `recipe-pill-btn ${isActive ? 'active' : ''}`;
             btn.dataset.recipe = r.id;
 
-            const icon = r.is_master ? '🌟' : ((r.format === 'baguette') ? '🥖' : '🍞');
             const sourceTag = r.is_master ? 'Master' : (r.book || '');
             const leavenTag = LEAVEN_BADGE[r.leavening] || '';
-            btn.innerHTML = `${icon} <strong>${r.title}</strong> <small style="opacity: 0.8; font-size: 10px; margin-left: 4px;">(${sourceTag}${leavenTag ? ' · ' + leavenTag : ''})</small>`;
+            btn.innerHTML = `<strong>${r.title}</strong><span class="recipe-pill-meta">${sourceTag}${leavenTag ? ' · ' + leavenTag : ''}</span>`;
 
             btn.addEventListener('click', () => {
                 DOM.recipeSelectorPills.querySelectorAll('.recipe-pill-btn').forEach(t => t.classList.remove('active'));
@@ -1070,20 +1069,16 @@
 
         if (val < activeFlour.min_safe_hydration) {
             badge.textContent = `Zone 1: Stiff (< ${activeFlour.min_safe_hydration}%)`;
-            badge.style.backgroundColor = "rgba(100, 116, 139, 0.2)";
-            badge.style.color = "#94a3b8";
+            badge.className = 'zone-badge zone-stiff';
         } else if (val <= rec + 1.0 && val >= rec - 1.5) {
-            badge.textContent = `Sweet Spot (${rec}%) for ${activeFlour.name}`;
-            badge.style.backgroundColor = "rgba(16, 185, 129, 0.2)";
-            badge.style.color = "#34d399";
+            badge.textContent = `Sweet Spot (${rec}%) · ${activeFlour.name}`;
+            badge.className = 'zone-badge zone-optimal';
         } else if (val <= max) {
-            badge.textContent = `Zone 2: High Hydration (Late Bassinage Required)`;
-            badge.style.backgroundColor = "rgba(245, 158, 11, 0.2)";
-            badge.style.color = "#fbbf24";
+            badge.textContent = `Zone 2: High Hydration (Bassinage)`;
+            badge.className = 'zone-badge zone-high';
         } else {
-            badge.textContent = `Zone 3: Puddle Limit Exceeded (> ${max}%)`;
-            badge.style.backgroundColor = "rgba(239, 68, 68, 0.2)";
-            badge.style.color = "#f87171";
+            badge.textContent = `Zone 3: Limit Exceeded (> ${max}%)`;
+            badge.className = 'zone-badge zone-danger';
         }
     }
 
@@ -1151,9 +1146,10 @@
         const isLit = Boolean(wakeLockSentinel && bakingState.wakeLockPreferred);
         DOM.bmWakelockToggle.classList.toggle('active', bakingState.wakeLockPreferred);
         DOM.bmWakelockToggle.classList.toggle('inactive', !bakingState.wakeLockPreferred);
-        DOM.bmWakelockToggle.textContent = bakingState.wakeLockPreferred
-            ? (isLit ? '☀️ Screen Awake' : '☀️ Awake On')
-            : '🌙 Awake Off';
+        const wlText = bakingState.wakeLockPreferred
+            ? (isLit ? 'Awake' : 'Awake On')
+            : 'Awake Off';
+        DOM.bmWakelockToggle.innerHTML = `<span class="status-dot"></span><span>${wlText}</span>`;
     }
 
     function updateNotificationToggleUI() {
@@ -1165,15 +1161,15 @@
         DOM.bmNotifyToggle.classList.remove('hidden');
         const perm = Notification.permission;
         if (perm === 'granted') {
-            DOM.bmNotifyToggle.textContent = '🔔 Alerts On';
+            DOM.bmNotifyToggle.innerHTML = '<span class="status-dot"></span><span>Alerts On</span>';
             DOM.bmNotifyToggle.classList.add('active');
             DOM.bmNotifyToggle.classList.remove('inactive');
         } else if (perm === 'denied') {
-            DOM.bmNotifyToggle.textContent = '🔕 Alerts Blocked';
+            DOM.bmNotifyToggle.innerHTML = '<span class="status-dot"></span><span>Alerts Blocked</span>';
             DOM.bmNotifyToggle.classList.remove('active');
             DOM.bmNotifyToggle.classList.add('inactive');
         } else {
-            DOM.bmNotifyToggle.textContent = '🔔 Enable Alerts';
+            DOM.bmNotifyToggle.innerHTML = '<span class="status-dot"></span><span>Alerts</span>';
             DOM.bmNotifyToggle.classList.remove('active');
             DOM.bmNotifyToggle.classList.add('inactive');
         }
@@ -1188,15 +1184,16 @@
                 console.warn('Notification permission request failed:', err);
             }
         } else if (Notification.permission === 'denied') {
-            alert('Browser notifications are blocked in site settings. For reliable alarms while your phone sleeps, tap "Add Phone Alarm / Calendar Reminder (.ics)" below the timer.');
+            alert('Browser notifications are blocked in site settings. For reliable alarms while your phone sleeps, tap "Add Phone Alarm (.ics)" below the timer.');
         }
         updateNotificationToggleUI();
     }
 
     function updateSoundToggleUI() {
         if (!DOM.bmSoundToggle) return;
-        DOM.bmSoundToggle.style.opacity = bakingState.soundEnabled ? '1' : '0.45';
-        DOM.bmSoundToggle.textContent = bakingState.soundEnabled ? '🔊' : '🔇';
+        DOM.bmSoundToggle.classList.toggle('active', bakingState.soundEnabled);
+        DOM.bmSoundToggle.classList.toggle('inactive', !bakingState.soundEnabled);
+        DOM.bmSoundToggle.innerHTML = `<span class="status-dot"></span><span>${bakingState.soundEnabled ? 'Sound On' : 'Muted'}</span>`;
     }
 
     function formatIcsDateUTC(ms) {
@@ -1207,7 +1204,7 @@
 
     function buildIcsContent(step, recipe, startMs, endMs) {
         const clean = (str) => String(str || '').replace(/\r?\n/g, ' ').replace(/([,;\\])/g, '\\$1');
-        const summary = clean(`🥖 Bread Guru: ${step.title}`);
+        const summary = clean(`Bread Guru: ${step.title}`);
         const desc = clean(`${recipe.title} — ${step.cues || step.text || 'Check your dough now.'}`);
         const uid = `breadguru-${Date.now()}@dkaszas.github.io`;
         return [
@@ -1404,7 +1401,8 @@
         renderStepPills(recipe, idx);
 
         DOM.bmBtnPrev.disabled = (idx === 0);
-        DOM.bmBtnComplete.textContent = (idx === recipe.steps.length - 1) ? 'Finish Bake 🎉' : 'Complete & Next Step ▶';
+        DOM.bmBtnPrev.textContent = '← Previous';
+        DOM.bmBtnComplete.textContent = (idx === recipe.steps.length - 1) ? 'Finish Bake' : 'Next Step →';
 
         if (!preserveTimer) {
             stopAlarm();
@@ -1618,7 +1616,7 @@
 
     function sendTimerSystemNotification(step) {
         if (!('Notification' in window) || Notification.permission !== 'granted') return;
-        const title = `🥖 Bread Guru: ${step.title}`;
+        const title = `Bread Guru: ${step.title}`;
         const options = {
             body: step.cues || `Step ${bakingState.stepIndex + 1} timer finished for ${bakingState.recipe.title}.`,
             tag: 'bread-guru-step-alarm',
@@ -1727,7 +1725,7 @@
         if (bakingState.stepIndex < bakingState.recipe.steps.length - 1) {
             renderBakingStep(bakingState.stepIndex + 1);
         } else {
-            alert('🎉 Congratulations! You have completed this bake according to master artisanal methodology.');
+            alert('Bake complete. Cool loaves on a wire rack before slicing.');
             endBakingSession(true);
         }
     }

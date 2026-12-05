@@ -1,12 +1,12 @@
-// Baguette Guru LCARS Service Worker v10.0
-const CACHE_NAME = 'baguette-guru-v10.0';
+// Baguette Guru Industrial Service Worker v11.0
+const CACHE_NAME = 'baguette-guru-v11.0';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './style.css?v=10.0',
-  './app.js?v=10.0',
-  './knowledge_data.js?v=10.0'
+  './style.css?v=11.0',
+  './app.js?v=11.0',
+  './knowledge_data.js?v=11.0'
 ];
 
 self.addEventListener('install', (event) => {
