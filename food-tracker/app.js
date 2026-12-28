@@ -1318,7 +1318,77 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
     setupMic('mic-omni', 'omni-input', 'var(--lcars-dark-orange)', 'var(--lcars-red)');
     setupMic('mic-sport', 'sport-context', 'var(--lcars-gold)', 'var(--lcars-red)');
 
-    const hash = window.location.hash.replace('#', '');
-    if (['scanner', 'tricorder', 'databank', 'sports'].includes(hash)) openView(hash);
-    else openView('scanner');
+    const liveCameraBox = document.getElementById('live-camera-box');
+    const liveCameraVideo = document.getElementById('live-camera-video');
+    const liveCameraSnap = document.getElementById('live-camera-snap');
+    const liveCameraClose = document.getElementById('live-camera-close');
+
+    function stopLiveCamera() {
+        if (currentStream) {
+            currentStream.getTracks().forEach(t => t.stop());
+            currentStream = null;
+        }
+        if (liveCameraVideo) liveCameraVideo.srcObject = null;
+        if (liveCameraBox) liveCameraBox.classList.add('hidden');
+        if (currentBase64Images.length === 0) {
+            DOM.placeholder.style.display = 'flex';
+        }
+    }
+
+    async function startLiveCamera() {
+        if (!liveCameraBox || !liveCameraVideo || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            return;
+        }
+        try {
+            stopLiveCamera();
+            currentStream = await navigator.mediaDevices.getUserMedia({
+                video: { facingMode: { ideal: 'environment' } },
+                audio: false
+            });
+            liveCameraVideo.srcObject = currentStream;
+            DOM.placeholder.style.display = 'none';
+            DOM.preview.classList.add('hidden');
+            liveCameraBox.classList.remove('hidden');
+        } catch (err) {
+            console.warn('Live camera unavailable, falling back to manual selector:', err);
+            stopLiveCamera();
+        }
+    }
+
+    function captureLiveFrame() {
+        if (!liveCameraVideo || !liveCameraVideo.videoWidth) return;
+        const canvas = document.createElement('canvas');
+        canvas.width = liveCameraVideo.videoWidth;
+        canvas.height = liveCameraVideo.videoHeight;
+        canvas.getContext('2d').drawImage(liveCameraVideo, 0, 0);
+        canvas.toBlob((blob) => {
+            stopLiveCamera();
+            if (!blob) return;
+            const file = new File([blob], `meal_${Date.now()}.jpg`, {
+                type: 'image/jpeg',
+                lastModified: Date.now()
+            });
+            processImageSelection(file);
+        }, 'image/jpeg', 0.9);
+    }
+
+    if (liveCameraSnap) liveCameraSnap.addEventListener('click', captureLiveFrame);
+    if (liveCameraVideo) liveCameraVideo.addEventListener('click', captureLiveFrame);
+    if (liveCameraClose) liveCameraClose.addEventListener('click', stopLiveCamera);
+
+    const handleHashRoute = () => {
+        const hash = window.location.hash.replace('#', '');
+        if (hash === 'camera') {
+            openView('scanner');
+            startLiveCamera();
+        } else if (['scanner', 'tricorder', 'databank', 'sports', 'fast'].includes(hash)) {
+            stopLiveCamera();
+            openView(hash);
+        } else {
+            openView('scanner');
+        }
+    };
+
+    window.addEventListener('hashchange', handleHashRoute);
+    handleHashRoute();
 });
