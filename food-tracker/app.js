@@ -184,7 +184,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function openView(target) {
-        window.history.replaceState(null, null, '#' + target);
+        if (target !== 'scanner' && typeof stopLiveCamera === 'function') {
+            stopLiveCamera();
+        }
+        window.history.replaceState(null, '', window.location.pathname + '#' + target);
         DOM.scannerView.classList.add('hidden');
         DOM.tricorderView.classList.add('hidden');
         DOM.databankView.classList.add('hidden');
@@ -1323,7 +1326,13 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
     const liveCameraSnap = document.getElementById('live-camera-snap');
     const liveCameraClose = document.getElementById('live-camera-close');
 
+    let liveCameraIdleTimer = null;
+
     function stopLiveCamera() {
+        if (liveCameraIdleTimer) {
+            clearTimeout(liveCameraIdleTimer);
+            liveCameraIdleTimer = null;
+        }
         if (currentStream) {
             currentStream.getTracks().forEach(t => t.stop());
             currentStream = null;
@@ -1336,19 +1345,27 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
     }
 
     async function startLiveCamera() {
-        if (!liveCameraBox || !liveCameraVideo || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        if (document.hidden || !liveCameraBox || !liveCameraVideo || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
             return;
         }
         try {
             stopLiveCamera();
-            currentStream = await navigator.mediaDevices.getUserMedia({
+            const stream = await navigator.mediaDevices.getUserMedia({
                 video: { facingMode: { ideal: 'environment' } },
                 audio: false
             });
+            // Guard: if the user switched away while camera was initializing, release immediately
+            if (document.hidden) {
+                stream.getTracks().forEach(t => t.stop());
+                return;
+            }
+            currentStream = stream;
             liveCameraVideo.srcObject = currentStream;
             DOM.placeholder.style.display = 'none';
             DOM.preview.classList.add('hidden');
             liveCameraBox.classList.remove('hidden');
+            // Auto-release camera after 60s idle so hardware never stays hot
+            liveCameraIdleTimer = setTimeout(stopLiveCamera, 60000);
         } catch (err) {
             console.warn('Live camera unavailable, falling back to manual selector:', err);
             stopLiveCamera();
@@ -1376,18 +1393,29 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
     if (liveCameraVideo) liveCameraVideo.addEventListener('click', captureLiveFrame);
     if (liveCameraClose) liveCameraClose.addEventListener('click', stopLiveCamera);
 
+    // Immediately release camera hardware whenever the tab/app loses foreground focus
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stopLiveCamera();
+    });
+    window.addEventListener('pagehide', stopLiveCamera);
+    window.addEventListener('beforeunload', stopLiveCamera);
+    window.addEventListener('blur', stopLiveCamera);
+
     const handleHashRoute = () => {
         const params = new URLSearchParams(window.location.search);
         const queryAction = (params.get('action') || '').toLowerCase();
         const hash = window.location.hash.replace('#', '').toLowerCase();
         const route = queryAction || hash;
         if (route === 'camera') {
+            // Strip ?action=camera & #camera immediately so background tabs / reloads never re-trigger camera
+            window.history.replaceState(null, '', window.location.pathname + '#scanner');
             openView('scanner');
-            startLiveCamera();
+            if (!document.hidden) startLiveCamera();
         } else if (['scanner', 'tricorder', 'databank', 'sports', 'fast'].includes(route)) {
             stopLiveCamera();
             openView(route);
         } else {
+            stopLiveCamera();
             openView('scanner');
         }
     };
