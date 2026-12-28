@@ -1377,13 +1377,16 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
     if (liveCameraClose) liveCameraClose.addEventListener('click', stopLiveCamera);
 
     const handleHashRoute = () => {
-        const hash = window.location.hash.replace('#', '');
-        if (hash === 'camera') {
+        const params = new URLSearchParams(window.location.search);
+        const queryAction = (params.get('action') || '').toLowerCase();
+        const hash = window.location.hash.replace('#', '').toLowerCase();
+        const route = queryAction || hash;
+        if (route === 'camera') {
             openView('scanner');
             startLiveCamera();
-        } else if (['scanner', 'tricorder', 'databank', 'sports', 'fast'].includes(hash)) {
+        } else if (['scanner', 'tricorder', 'databank', 'sports', 'fast'].includes(route)) {
             stopLiveCamera();
-            openView(hash);
+            openView(route);
         } else {
             openView('scanner');
         }

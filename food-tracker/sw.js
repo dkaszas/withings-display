@@ -1,4 +1,4 @@
-const CACHE_NAME = 'macrolens-v87';
+const CACHE_NAME = 'macrolens-v88';
 const ASSETS = [
   './',
   './index.html',
@@ -22,11 +22,19 @@ self.addEventListener('activate', event => {
   );
 });
 
+// Network-first so PWA updates (like #camera live viewfinder) take effect immediately
 self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request).then(response => {
-      return response || fetch(event.request);
-    })
+    fetch(event.request)
+      .then(networkResp => {
+        if (networkResp && networkResp.ok && event.request.url.startsWith(self.location.origin)) {
+          const clone = networkResp.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+        }
+        return networkResp;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
 
@@ -41,4 +49,3 @@ self.addEventListener('notificationclick', event => {
     })
   );
 });
-

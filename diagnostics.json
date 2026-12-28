@@ -2,5 +2,30 @@
     "last_withings": "2026-12-28",
     "last_nutrition": "2026-12-06T12:41:30.788Z",
     "last_tasker": "2026-12-28T09:11:09.823130",
-    "tasker_stale": false
+    "tasker_stale": false,
+    "vitals": {
+        "sleep": {
+            "hours": 6.5,
+            "base_hours": 6.7,
+            "delta_hours": -0.2,
+            "score": 83,
+            "base_score": 82,
+            "date": "2026-12-28"
+        },
+        "bp": {
+            "sys": 136,
+            "dia": 86,
+            "base_sys": 132,
+            "base_dia": 85,
+            "delta_sys": 4,
+            "delta_dia": 1,
+            "date": "2026-12-05"
+        },
+        "hr": {
+            "bpm": 62,
+            "base_bpm": 62,
+            "delta_bpm": 0,
+            "date": "2026-12-22"
+        }
+    }
 }
