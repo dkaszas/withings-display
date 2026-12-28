@@ -452,27 +452,11 @@ document.addEventListener('DOMContentLoaded', () => {
             DOM.fastTestNotifyBtn.textContent = 'GENERATING...';
             DOM.fastTestNotifyBtn.disabled = true;
 
-            const topic = DOM.fastNtfyTopic ? DOM.fastNtfyTopic.value.trim() : (localStorage.getItem('ml_fast_ntfy_topic') || 'macrolens_kaszas');
-            
+            const startVal = localStorage.getItem('ml_fast_start') || '13:00';
+            const endVal = localStorage.getItem('ml_fast_end') || '20:00';
+
             try {
                 const summary = await generateAiSummary('test');
-                
-                let ntfyOk = false;
-                try {
-                    const res = await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
-                        method: 'POST',
-                        headers: {
-                            'Title': 'MacroLens Status Update',
-                            'Priority': 'high',
-                            'Click': 'https://dkaszas.github.io/withings-display/food-tracker/#fast',
-                            'Tags': 'bell,chart_with_upwards_trend'
-                        },
-                        body: summary.text
-                    });
-                    if (res.ok) ntfyOk = true;
-                } catch (e) {
-                    console.error("ntfy test push failed:", e);
-                }
 
                 let localOk = false;
                 if ('Notification' in window && Notification.permission === 'granted') {
@@ -494,7 +478,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     }
                 }
 
-                alert(`STATUS UPDATE PUSHED!\n\n"${summary.text}"\n\n• ntfy.sh Push: ${ntfyOk ? 'SUCCESS (' + topic + ')' : 'FAILED'}\n• Local Notification: ${localOk ? 'SUCCESS' : 'NOT GRANTED'}`);
+                alert(`STATUS UPDATE PUSHED!\n\n"${summary.text}"\n\n• Local Notification: ${localOk ? 'SUCCESS' : 'NOT GRANTED'}\n• Daily Recurring Alarms: OLED Hub (${startVal}–${endVal})`);
             } catch (err) {
                 alert("Test Push Error: " + err.message);
             } finally {
