@@ -391,12 +391,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (DOM.fastSaveBtn) {
         DOM.fastSaveBtn.addEventListener('click', async () => {
-            localStorage.setItem('ml_fast_start', DOM.fastStartInput.value);
-            localStorage.setItem('ml_fast_end', DOM.fastEndInput.value);
+            const startVal = DOM.fastStartInput.value || '13:00';
+            const endVal = DOM.fastEndInput.value || '20:00';
+            localStorage.setItem('ml_fast_start', startVal);
+            localStorage.setItem('ml_fast_end', endVal);
             if (DOM.fastNtfyTopic) localStorage.setItem('ml_fast_ntfy_topic', DOM.fastNtfyTopic.value.trim());
-            
-            await scheduleNtfyCloudPush();
-            alert(`FASTING WINDOW CONFIG SAVED: ${DOM.fastStartInput.value} TO ${DOM.fastEndInput.value}\nNTFY Cloud Push Scheduled!`);
+
+            if (/Android/i.test(navigator.userAgent)) {
+                const syncUrl = `oledhub://fasting?start=${encodeURIComponent(startVal)}&end=${encodeURIComponent(endVal)}&enabled=1`;
+                window.location.href = syncUrl;
+            } else {
+                alert(`FASTING WINDOW CONFIG SAVED: ${startVal} TO ${endVal}`);
+            }
             updateFastingTelemetryUI();
         });
     }
@@ -457,6 +463,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         method: 'POST',
                         headers: {
                             'Title': 'MacroLens Status Update',
+                            'Priority': 'high',
+                            'Click': 'https://dkaszas.github.io/withings-display/food-tracker/#fast',
                             'Tags': 'bell,chart_with_upwards_trend'
                         },
                         body: summary.text
@@ -1115,10 +1123,10 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
 
         let aiText = '';
         try {
-            const apiKey = localStorage.getItem('gemini_api_key') || (DOM.geminiApiKey ? DOM.geminiApiKey.value.trim() : '');
+            const apiKey = localStorage.getItem('ml_gemini_key') || (DOM.geminiKey ? DOM.geminiKey.value.trim() : '');
             if (!apiKey) throw new Error("Gemini Key missing");
             const primaryModel = selectedModel || 'gemini-2.5-flash';
-            const res = await queryGemini(primaryModel, prompt);
+            const res = await queryGemini(primaryModel, prompt, [], false);
             aiText = res.candidates[0].content.parts[0].text.trim().replace(/^["']|["']$/g, '');
         } catch(e) {
             console.warn("Gemini notification prompt failed, using fallback:", e);
@@ -1157,6 +1165,8 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
                 method: 'POST',
                 headers: {
                     'Title': 'Eating Window Opened',
+                    'Priority': 'high',
+                    'Click': 'https://dkaszas.github.io/withings-display/food-tracker/#fast',
                     'Tags': 'salad,clock1',
                     'Delay': `${startUnix}`
                 },
@@ -1169,6 +1179,8 @@ State current stage, calories & macros consumed, and registered workouts. Keep i
                 method: 'POST',
                 headers: {
                     'Title': 'Fasting Window Started',
+                    'Priority': 'high',
+                    'Click': 'https://dkaszas.github.io/withings-display/food-tracker/#fast',
                     'Tags': 'hourglass_flowing_sand,bell',
                     'Delay': `${endUnix}`
                 },

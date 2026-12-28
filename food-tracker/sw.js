@@ -1,4 +1,4 @@
-const CACHE_NAME = 'macrolens-v89';
+const CACHE_NAME = 'macrolens-v90';
 const ASSETS = [
   './',
   './index.html',
