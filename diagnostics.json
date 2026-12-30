@@ -8,7 +8,7 @@
             "hours": 5.5,
             "base_hours": 6.7,
             "delta_hours": -1.2,
-            "score": 58,
+            "score": 57,
             "base_score": 82,
             "date": "2026-12-30"
         },
@@ -22,9 +22,9 @@
             "date": "2026-12-30"
         },
         "hr": {
-            "bpm": 58,
+            "bpm": 60,
             "base_bpm": 62,
-            "delta_bpm": -4,
+            "delta_bpm": -2,
             "date": "2026-12-30"
         }
     }
