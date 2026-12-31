@@ -1,4 +1,4 @@
-const CACHE_NAME = 'macrolens-v91';
+const CACHE_NAME = 'macrolens-v92';
 const ASSETS = [
   './',
   './index.html',
@@ -22,13 +22,19 @@ self.addEventListener('activate', event => {
   );
 });
 
-// Network-first so PWA updates (like #camera live viewfinder) take effect immediately
+// Network-first so PWA updates take effect immediately; never cache live dashboards/diagnostics
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
+  const reqUrl = event.request.url;
+  const isLiveTelemetry = /(?:dashboard\.png|archive_dashboard\.png|sports_dashboard\.png|diagnostics\.json)/i.test(reqUrl);
+  if (isLiveTelemetry) {
+    event.respondWith(fetch(event.request, { cache: 'no-store' }));
+    return;
+  }
   event.respondWith(
     fetch(event.request)
       .then(networkResp => {
-        if (networkResp && networkResp.ok && event.request.url.startsWith(self.location.origin)) {
+        if (networkResp && networkResp.ok && reqUrl.startsWith(self.location.origin)) {
           const clone = networkResp.clone();
           caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
         }

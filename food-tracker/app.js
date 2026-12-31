@@ -215,6 +215,8 @@ document.addEventListener('DOMContentLoaded', () => {
             DOM.navBtn.textContent = 'SCANNER';
             DOM.navBtn.style.backgroundColor = 'var(--lcars-peach)';
             DOM.app.classList.add('tricorder-mode');
+            const dashImg = document.getElementById('tricorder-dashboard-img');
+            if (dashImg) dashImg.src = `../dashboard.png?v=${Date.now()}`;
             fetchDiagnostics();
         } else if (target === 'databank') {
             DOM.databankView.classList.remove('hidden');
@@ -266,6 +268,8 @@ document.addEventListener('DOMContentLoaded', () => {
             DOM.sportsNavBtn.style.backgroundColor = 'var(--lcars-peach)';
             
             fetchSportsTable();
+            const sportImg = document.getElementById('sports-dashboard-img');
+            if (sportImg) sportImg.src = `../sports_dashboard.png?v=${Date.now()}`;
             
             DOM.pillar1.textContent = 'TIME'; DOM.pillar1.className = 'lcars-bar lcars-bar-standard bg-cyan'; DOM.pillar1.style.cursor = 'pointer';
             DOM.pillar2.style.display = 'none';
@@ -671,7 +675,10 @@ document.addEventListener('DOMContentLoaded', () => {
         
         try {
             const cacheBuster = Date.now();
-            const res = await fetch(`https://raw.githubusercontent.com/dkaszas/withings-display/refs/heads/main/diagnostics.json?v=${cacheBuster}`);
+            let res = await fetch(`../diagnostics.json?v=${cacheBuster}`, { cache: 'no-store' });
+            if (!res.ok) {
+                res = await fetch(`https://raw.githubusercontent.com/dkaszas/withings-display/refs/heads/main/diagnostics.json?v=${cacheBuster}`, { cache: 'no-store' });
+            }
             if (!res.ok) throw new Error('Fetch failed');
             const data = await res.json();
             
@@ -685,17 +692,26 @@ document.addEventListener('DOMContentLoaded', () => {
                 return `${dy}/${mn} ${h}${m}`;
             };
 
+            const scoresLabel = data.last_scores_source === 'phone_vscreen' ? 'PHONE VSCREEN SCORES' : 'WITHINGS SCORES SYNC';
+            const hrvObj = data.vitals && data.vitals.hrv;
+            const hrvRow = hrvObj && hrvObj.ms != null ? `
+                <div class="diag-row">
+                    <span class="diag-label">HRV (LAST NIGHT)</span>
+                    <span class="diag-val">${hrvObj.ms} ms${hrvObj.base_ms != null ? ` (base ${hrvObj.base_ms})` : ''}</span>
+                </div>` : '';
+
             diagFooter.innerHTML = `
                 <div class="diag-row">
                     <span class="diag-label">WITHINGS SENSORS</span>
                     <span class="diag-val">${formatTime(data.last_withings)}</span>
                 </div>
+                ${hrvRow}
                 <div class="diag-row">
                     <span class="diag-label">NUTRITION LOG</span>
                     <span class="diag-val">${formatTime(data.last_nutrition)}</span>
                 </div>
                 <div class="diag-row">
-                    <span class="diag-label">CUSTOM TASKER PUSH</span>
+                    <span class="diag-label">${scoresLabel}</span>
                     <span class="diag-val" style="${data.tasker_stale ? 'color: var(--lcars-red);' : ''}">${formatTime(data.last_tasker)}</span>
                 </div>
             `;
