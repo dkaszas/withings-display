@@ -1,14 +1,15 @@
 {
     "last_withings": "2026-12-31",
     "last_nutrition": "2026-12-31T18:52:09.556Z",
-    "last_tasker": "2026-12-31T09:11:09.837859",
+    "last_tasker": "2026-12-31T07:15:39.187321",
+    "last_scores_source": "phone_vscreen",
     "tasker_stale": false,
     "vitals": {
         "sleep": {
-            "hours": 12.3,
-            "base_hours": 6.7,
-            "delta_hours": 5.6,
-            "score": 81,
+            "hours": 5.3,
+            "base_hours": 6.6,
+            "delta_hours": -1.3,
+            "score": 61,
             "base_score": 80,
             "date": "2026-12-31"
         },
@@ -28,9 +29,9 @@
             "date": "2026-12-31"
         },
         "hr": {
-            "bpm": 60,
+            "bpm": 59,
             "base_bpm": 62,
-            "delta_bpm": -2,
+            "delta_bpm": -3,
             "date": "2026-12-31"
         }
     }
