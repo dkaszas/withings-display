@@ -6,18 +6,18 @@
     "tasker_stale": false,
     "vitals": {
         "sleep": {
-            "hours": 5.3,
-            "base_hours": 6.6,
-            "delta_hours": -1.3,
-            "score": 83,
-            "base_score": 82,
+            "hours": 7.9,
+            "base_hours": 6.7,
+            "delta_hours": 1.2,
+            "score": 55,
+            "base_score": 80,
             "date": "2027-01-01"
         },
         "hrv": {
-            "ms": 42,
-            "base_ms": 40,
-            "delta_ms": 2,
-            "date": "2026-12-31"
+            "ms": 25,
+            "base_ms": 39,
+            "delta_ms": -14,
+            "date": "2027-01-01"
         },
         "bp": {
             "sys": 141,
@@ -29,10 +29,10 @@
             "date": "2026-12-31"
         },
         "hr": {
-            "bpm": 59,
+            "bpm": 72,
             "base_bpm": 62,
-            "delta_bpm": -3,
-            "date": "2026-12-31"
+            "delta_bpm": 10,
+            "date": "2027-01-01"
         }
     }
 }
