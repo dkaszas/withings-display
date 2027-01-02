@@ -1,23 +1,23 @@
 {
-    "last_withings": "2027-01-01",
+    "last_withings": "2027-01-02",
     "last_nutrition": "2027-01-01T19:09:28.142Z",
-    "last_tasker": "2027-01-01T07:16:17.969936",
+    "last_tasker": "2027-01-02T07:17:00.485519",
     "last_scores_source": "phone_vscreen",
     "tasker_stale": false,
     "vitals": {
         "sleep": {
-            "hours": 7.9,
+            "hours": 7.8,
             "base_hours": 6.7,
-            "delta_hours": 1.2,
-            "score": 55,
+            "delta_hours": 1.0,
+            "score": 78,
             "base_score": 80,
-            "date": "2027-01-01"
+            "date": "2027-01-02"
         },
         "hrv": {
-            "ms": 25,
+            "ms": 32,
             "base_ms": 39,
-            "delta_ms": -14,
-            "date": "2027-01-01"
+            "delta_ms": -7,
+            "date": "2027-01-02"
         },
         "bp": {
             "sys": 141,
@@ -29,10 +29,10 @@
             "date": "2026-12-31"
         },
         "hr": {
-            "bpm": 72,
+            "bpm": 61,
             "base_bpm": 62,
-            "delta_bpm": 10,
-            "date": "2027-01-01"
+            "delta_bpm": -1,
+            "date": "2027-01-02"
         }
     }
 }
